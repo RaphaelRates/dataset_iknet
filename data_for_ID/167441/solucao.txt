@@ -1,0 +1,7 @@
+FORAM ATENDIDOS POR:jorgival
+RAMAL:
+CTO:
+ETIQUETA:
+BAIRRO:Malvinas
+OBSERVAÇÕES: Instalação a cabo.
+Usados 35 m cabo utp, 2Rj45, 6fixa fios, 1fonte 48v, c20(8238)

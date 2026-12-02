@@ -1,0 +1,14 @@
+FORAM ATENDIDOS POR:
+SINDYA
+
+RAMAL: 02
+CTO: 03
+PORTA: 03
+ETIQUETA: 0230025
+BAIRRO: Alto da alegria 
+
+OBSERVAÇÕES:
+Instalação tranquila, pois a CTO ficava do lado da residência da cliente, só deu um pouco de trabalho por conta que a cliente queria que o roteador ficasse no meio do corredor da residência, então tivemos que ir fixando o drop próximo do fôrro da laje, pois era no andar de baixo a instalação e fomos fixando até o meio do corredor e a ONT Huawei ficou dividida no meio da casa.
+
+EQUIPE:
+Matias e Artur 

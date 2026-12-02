@@ -1,0 +1,10 @@
+FORAM ATENDIDOS POR: pelo mesmo
+RAMAL: 07
+CTO: 01
+ETIQUETA: 0230060
+BAIRRO: sitio solzin Arajara 
+OBSERVAÇÕES: No atendimento, foi realizada a análise técnica do percurso entre a CTO e a residência da cliente, sendo constatada a viabilidade para lançamento do drop, porém com elevado grau de dificuldade devido à grande quantidade de árvores e obstáculos existentes no trajeto. Para execução do lançamento e ancoragem do cabo, foi necessário utilizar vara de manobra e facão, possibilitando maior segurança e melhor direcionamento do drop durante o percurso.
+O drop foi lançado até a residência da cliente, sendo deixadas as respectivas sobras técnicas no poste e na entrada da residência. Não foi possível realizar as terminações no primeiro atendimento devido à falha no clivador, sendo necessário retornar posteriormente para conclusão do serviço.
+No retorno, foram realizadas as terminações do drop, instalação da ONT e conexão do equipamento. Em seguida, foi realizado acesso ao roteador para configuração completa dos parâmetros de rede e validação do funcionamento do serviço. Foram efetuados testes de conectividade, constatando-se sinal e conexão estáveis. Cliente conectado, serviço normalizado e testes realizados com sucesso.
+
+Gabriel e lohan

@@ -1,0 +1,12 @@
+FORAM ATENDIDOS POR: pelo mesmo
+RAMAL: 04
+CTO: 04
+ETIQUETA: 0228361
+BAIRRO: cirolandia 
+OBSERVAÇÕES: chegamos no cliente e foi realizada uma instalação de internet que contou com duas travessias, sendo observado que, em uma próxima ocorrência de rompimento, é recomendável realizar o serviço com outra pessoa e utilizando uma vara de manobra, garantindo maior segurança e eficiência. Durante a instalação, o cabo drop foi deixado bem esticado, sem apresentar riscos de rompimento. Em seguida, realizamos a emenda com o drop da Giga+, utilizando-o como guia para a passagem do cabo para dentro da residência. Após a passagem, acessamos a ONT Huawei, realizamos toda a configuração necessária e efetuamos os testes de conexão. Os testes foram concluídos com sucesso, apresentando uma conexão excelente. Cliente conectado e serviço funcionando normalmente. 
+TESTE IPV6 NÃO DETECTA NENHUM IPV6 MAIS ESTA HABILITADO 
+
+Materiais 
+06 fixa fio 02 apc 68m cabo drop 
+
+Gabriel e Lohan 

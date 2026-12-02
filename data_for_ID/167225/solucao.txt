@@ -1,0 +1,12 @@
+FORAM ATENDIDOS POR: pela mesma 
+RAMAL: 07
+CTO: 08
+ETIQUETA: 0228369 porta 4
+BAIRRO: sitio solzinho 
+OBSERVAÇÕES: chegamos na cliente e foiRealizada conferência de disponibilidade com Yan, devido à CTO estar com ocupação total. Conforme informado, o cliente foi provisionado na porta 04 da CTO 08 R07, após retirada da cliente anteriormente conectada na mesma porta. Informado também que Vinícius irá providenciar a expansão da CTO.
+Efetuado lançamento do cabo drop, realizando desvio de árvore existente no trajeto, com passagem até o ponto interno do cliente. Percurso realizado sem intercorrências. Realizado acesso, configuração e ativação da ONT. Efetuados testes de conectividade e sinal, com resultados OK. Conexão estabilizada e cliente conectado. NA CTO O DROP DA ANTIGA CLIENTE FICOU DENTRO DA CTO É O ÚNICO DROP QUE ESTÁ DENTRO DA CTO,NÃO TÍNHAMOS CANETA PRA FAZER A MARCAÇÃO 
+
+MATERIAIS 
+02 apc 03 fixa fio 63m cabo drop 
+
+Gabriel e Lohan 

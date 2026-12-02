@@ -1,0 +1,12 @@
+FORAM ATENDIDOS POR: pela mesma 
+RAMAL: 09
+CTO: 03
+ETIQUETA: 0228391
+BAIRRO: av Costa Cavalcante 
+OBSERVAÇÕES: chegamos na cliente e percebemos que já tinha um Drop passado, fizemos o conector APC conectamos na ONT e ligamos para yan para ver se ele enxergava a ONT e tinha dado pon,jogamos a lanterna e fomos identificar qual o Drop dela era na CTO, colocamos etiqueta tiramos a foto da documentação e pedimos para ir documentar, cliente conectada, testes OK, conexão OK e deixamos a senha com a mesma.
+
+Materiais 
+02 APC
+03 fixa fio
+
+Gabriel e lohan

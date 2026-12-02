@@ -1,0 +1,11 @@
+FORAM ATENDIDOS POR:
+RAMAL:
+CTO:
+ETIQUETA:
+BAIRRO:
+OBSERVAÇÕES: chegamos na cliente e já fomos passar o cabo utp,fizemos a ancoragem foi usado um esticador mais o esticador que foi usado estava em um cabo cortado e solto,então pegamos para facilitar nosso trabalho,ancoramos passamos o cabo utp,cliente era da mob mais já tinha cancelado,emendamos o cabo utp no drop da mob para fazer de guia,passamos o cabo para dentro,acessamos o roteador,configuramos por completo,testes ok,conexão ok cliente conectada e com a senha de sua preferência.
+
+Materiais
+06 fixa fio 02 rj 55m cabo utp 1 fita isolante 
+
+Gabriel e Lohan

@@ -1,0 +1,8 @@
+FORAM ATENDIDOS POR:Letícia
+RAMAL: 03
+CTO:08
+ETIQUETA:0228303
+BAIRRO:tupinambá 
+OBSERVAÇÕES: Nescessario ajuste de configuração no roteador pois o DNS estava invertido. 
+Não houve alteração no comodato
+Cézar/ermeson

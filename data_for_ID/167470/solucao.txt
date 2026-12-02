@@ -1,0 +1,8 @@
+FORAM ATENDIDOS POR:JANIELA
+RAMAL:01
+CTO:03
+ETIQUETA:0228305
+BAIRRO:Vila Usina
+OBSERVAÇÕES: Na residência na havia cabo. Foi reutilizado os conectores já existiam pois o sinal estava bom.
+Utilizados 8fixa fios, C20(8237) ONUThink (4724)
+Cézar/Ermeson

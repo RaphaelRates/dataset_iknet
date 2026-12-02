@@ -1,0 +1,9 @@
+FORAM ATENDIDOS POR: pelo mesmo
+RAMAL: 04
+CTO: 02
+ETIQUETA: 0228368 porta 05
+BAIRRO: barro vermelho 
+OBSERVAÇÕES: Percurso até a CTO apresentou elevado grau de dificuldade, devido à distância e às condições do trajeto, com presença de diversas árvores e postes localizados dentro de propriedades particulares, sendo necessária a solicitação de autorização para utilização. A passagem do drop demandou maior tempo e atenção devido às condições do percurso. Na CTO, foi realizada conferência com Kauan. Em seguida, o drop foi direcionado para o interior da residência do cliente, utilizando o percurso interno das linhas existentes. Acessamos a ONT, realizamos a configuração completa do equipamento e efetuamos os testes de conexão. Testes OK, conexão estável e cliente conectado.
+Materiais
+02 apc 04 fixa fio 203m cabo drop 
+Gabriel e Lohan 

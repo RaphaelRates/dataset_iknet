@@ -1,0 +1,26 @@
+FORAM ATENDIDOS POR: 
+Maurício e Yasmin 
+
+RAMAL: 09
+CTO: 06
+PORTA: 02
+ETIQUETA: 0230026
+
+BAIRRO: Alto da alegria
+
+OBSERVAÇÕES:
+Instalação tranquila com a CTO próxima a residência da cliente, a gente baixou a CTO para manter o padrão de organização, organizamos os drops com os cabos da CTO e estão na mesma medida, havia um drop conectado na porta 08 que era maior que os da CTO, então cortamos e refizemos o conector do mesmo e colocamos na porta 01 e passamos para Vinícius e o mesmo corrigiu a documentação, então seguimos nossa instalação após concluir a organização da CTO no poste puxamos o drop pra residência da cliente e após concluir mandamos para provisionamento e em seguida configuramos e realizamos os testes necessários estão todos anexados no ixc.
+Foi utilizado:
+01 ONT Huawei 
+02 conectores APC 
+60m de drop 
+06 fixa fios 
+
+SSID: 
+PAULO WILLKER 
+PAULO WILLKER 5G 
+SENHA:
+Myw@0922
+
+EQUIPE:
+Matias e Artur 

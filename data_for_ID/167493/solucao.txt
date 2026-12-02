@@ -1,0 +1,9 @@
+FORAM ATENDIDOS POR: pela mesma
+RAMAL: 01
+CTO: 04
+ETIQUETA: 0230051
+BAIRRO: cabeceiras
+OBSERVAÇÕES: Realizada instalação no cliente. Drop previamente passado, apresentando potência óptica de -18 dBm. Realizada identificação do drop na CTO com lanterna óptica, conferência e etiquetagem. Acessada a ONT, efetuada configuração completa e realizados testes de conectividade. Sinal e conexão OK, cliente conectado.
+Foi orientada a utilização de repetidor Wi-Fi, pois o roteador está instalado no piso superior e a cliente solicitou cobertura também no piso inferior. Foi explicado que, devido à distância e à estrutura do imóvel, o sinal pode apresentar redução de cobertura no piso inferior, sendo recomendado o uso de um repetidor para melhorar a distribuição do sinal.
+
+Gabriel e Lohan 

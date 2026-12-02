@@ -1,0 +1,8 @@
+FORAM ATENDIDOS POR:pela mesma 
+RAMAL: 07
+CTO: 08
+ETIQUETA: 0228366
+BAIRRO: alto da alegria 
+OBSERVAÇÕES: Realizada instalação de fibra óptica. Na CTO, não foi seguido o padrão IKNet devido à existência de drops com metragem inadequada. Efetuado lançamento do drop, com percurso de média complexidade devido à presença de diversas árvores, sendo recomendada a utilização de vara de manobra para facilitar a passagem. No endereço da cliente, o drop foi lançado até o interior do imóvel. Durante o acesso à ONT, foi constatado nível de potência óptica elevado e, mesmo após os ajustes, não houve normalização. Sendo assim, foi necessário realizar novo lançamento do drop, obtendo potência óptica final de -23 dBm. ONT acessada e configurada integralmente. Realizados testes de conectividade, todos OK. Serviço concluído com conexão normalizada. Possivelmente nossos equipamento com defeitos. Vamos verificar com Vinicius 
+
+Gabriel e Lohan 
