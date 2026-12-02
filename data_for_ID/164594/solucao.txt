@@ -1,0 +1,9 @@
+Atendidos:Valdenor 
+Diagnóstico:Instalação com ONT 
+PROCEDIMENTO:Chegamos no local, e cliente queria os equipamentos na sala, puxamos o cabo da cto até a residência.
+Equipe:Germano/Lohan 
+Material: 
+02 APC 
+01 ONT 
+52 M DE DROP 
+09 FIXA FIO 

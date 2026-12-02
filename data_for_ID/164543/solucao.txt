@@ -1,0 +1,8 @@
+Atendidos: Cilene
+Diagnóstico:Instalação com ROTEADOR 
+Procedimento: cliente queria colocar na sala da diretoria, puxamos da cto até a residência, livrando de algumas árvores.
+Equipe:Germano/Lohan 
+material:
+02 APC 
+113M de Drop 
+08Fixa fio

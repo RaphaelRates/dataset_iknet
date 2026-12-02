@@ -1,0 +1,22 @@
+*Laudo:*
+Por quem a equipe foi atendida.
+LYARA FERNANDA
+
+Qual foi o procedimento de correção efetuado.
+INSTALAÇÃO A CABO REALIZADA
+
+Quem fazia parte da equipe.
+MATIAS E ARTUR 
+
+Quais materiais foram utilizados.
+01 C20
+01 FONTE 48V 
+90M DE CABO UTP
+06 ESTICADORES 
+08 FIXA FIOS 
+
+*Anexos.* OK
+Teste de banda.
+Teste de ipv6.
+Equipamentos e local de instalação.
+TESTES ANEXADOS NO IXC.

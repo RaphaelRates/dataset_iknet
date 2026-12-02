@@ -1,0 +1,10 @@
+Ao chegar no local quando recebidos por Marina, ao perguntar onde queria o roteador fomos para CTO mais próxima, a cliente ficou no ramal 1 Cto 5 porta 7, Epon da conjunto nassau na rua seu Pedro, a etiqueta está nos anexos, após puxar o cabo e passar para dentro, fixamos os aparelhos e configuramos, após isso fizemos os testes necessários e a cliente subiu normalmente. 
+
+Foi utilizado 
+3 APC
+1 C20
+1 THINK
+110 metros de Drop 
+10 fixa fios
+
+José Ruy 

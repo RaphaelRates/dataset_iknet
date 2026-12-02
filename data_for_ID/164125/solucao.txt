@@ -1,0 +1,9 @@
+Atendidos: Alysson 
+Diagnóstico: Instalação com Roteador 
+Procedimento: Chegamos no local, e o cliente queria colocar no quarto para ficar próximo ao computador dele, começamos a puxar pelo PS até a residência, realizamos os testes e cliente ficou online. Tivemos que refazer a ponta do cabo.
+Equipe:Germano/Lohan 
+Material: 
+03 RJ45 
+65 M DE CABO UTP 
+01 FONTE 48w 
+07 FIXA FIO 

@@ -1,0 +1,14 @@
+FORAM ATENDIDOS POR: Luana
+RAMAL: 01
+CTO: 01
+ETIQUETA: 0233011
+BAIRRO: Cidade kariris
+OBSERVAÇÕES: a CTO ficava ao lado do consultório,conectamos e passamos o drop por dentro do forro,dentro do consultório tinha duas sala passamos uma para dentro retirando as lâmpadas e por dentro do forro, passamos o drop para a sala principal por dentro de uma tomada telefônica onde roteador iria ficar. "Embaixo da mesa",conectamos a ONT e deu certo
+
+Obs: dados do wi-fi 
+
+Nome : SALA 101
+Senha : Sala101@
+
+Nome : SALA 101_5G
+Senha : Sala 101@

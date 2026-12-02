@@ -1,0 +1,9 @@
+Atendidos:Maria 
+Diagnóstico:instalação com ONT 
+PROCEDIMENTO: chegamos no local, e cliente queria os equipamentos na sala, puxamos da Cto até a residência.
+Equipe:Germano/Lohan 
+material:
+02 APC 
+10 FIXA FIO 
+01 ONT HUAWEI 
+54 M DE DROP 

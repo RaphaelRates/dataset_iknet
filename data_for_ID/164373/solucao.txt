@@ -1,0 +1,9 @@
+Atendidos: José 
+Diagnóstico:instalação com ONT
+Procedimento: Chegamks no local e cliente queria colocar na sala, puxamos da cto até a residência do cliente, passamos o cabo pelo muro e abrimos um buraco no forro.
+Equipe:Germano/Lohan 
+Material:
+02 APC 
+145 DROP 
+01 ONT 
+06 FIXA FIO 

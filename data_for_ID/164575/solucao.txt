@@ -1,0 +1,11 @@
+
+Atendidos por: José 
+Diagnóstico: Instalação com ONT 
+Procedimento: Ligamos para o supervisor Vinícius para saber a cto com portas livres mais próxima da cliente, após verificamos, realizamos a passagem do cabo até a residência da cliente. 
+Equipe:Germano/Lohan 
+Material: 
+02 APC 
+08 FIXA FIO 
+01 ONU THINK 
+01 ROTEADOR c20 
+55 M de Drop

@@ -1,0 +1,9 @@
+Troca de equipamento realizada com sucesso.
+A gente foi atendido pela Ariane e a mesma havia aumentado o plano e a gente veio instalar a ONT Huawei no lugar do C20 e da datacom DM, após a substituição e o provisionamento a gente realizou os testes de velocidade e IPv6 e está tudo correto e anexado.
+Foi utilizado:
+01 ONT Huawei 
+04 fixa fios 
+Foi retirado:
+01 C20 
+01 datacom DM 
+Matias e Artur 

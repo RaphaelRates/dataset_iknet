@@ -1,0 +1,9 @@
+Atendidos: Pedro 
+Diagnóstico:Instalação com ONT
+Procedimento:Chegamos no local, e cliente queria colocar na sala, puxamos da cto até a residência, cortamos o cabo para jogar por cima de uma árvore, no qual acarretou um aumento de sinal, mas ainda nos padrões da empresa.
+Equipe:Germano/Lohan 
+Material: 
+02 APC 
+01 ONT HUAWEI 
+192 DROP 
+05 FIXA FIO 

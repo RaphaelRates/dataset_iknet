@@ -1,0 +1,9 @@
+Atendidos:Maria 
+Diagnóstico:Instalação com ONT 
+Procedimento: Chegamos no local, e cliente tinha deixado a chave na vizinha, ao chegamos perguntamos onde cliente queria os equipamentos, ela pediu para analisamos e colocasse no melhor local, colocamos na sala. puxamos da cto até a residência.
+Equipe:Germano/Lohan 
+Material: 
+02 APC 
+89 DROP 
+06 FIXA FIO 
+01 ONT HUAWEI 8060

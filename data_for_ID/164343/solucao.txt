@@ -1,0 +1,8 @@
+FORAM ATENDIDOS POR: a mesma
+RAMAL: 01
+CTO: 06, sinal -18dBm 
+ETIQUETA: 0228092
+BAIRRO: Caldas
+OBSERVAÇÕES: dados do Wi-Fi no IXC. Cliente já tinha drop passado; só foi preciso fazer o conector na residência.
+
+Romão/Gabriel

@@ -1,0 +1,9 @@
+Atendidos: ROBERT 
+Diagnóstico:Instalação com ONT 
+PROCEDIMENTO: Chegamso no local, cliente queria colocar na sala, foi necessário passar o Drop pelo muro e ir fixando, fizemos os teste e cliente ficou online.
+Equipe:Germano/Lohan 
+Material:
+15 Fixa fio
+01 ONT HUAWEI 
+02 APC 
+67 DROP 

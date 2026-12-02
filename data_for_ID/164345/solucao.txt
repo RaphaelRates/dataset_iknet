@@ -1,0 +1,9 @@
+Atendidos: Anny 
+Diagnóstico:Instalação com ONT 
+Procedimento: cliente queria o equipamento no quarto, tivemos que fixar o cabo no muro e destelhar até chegar a residência do cliente. 
+Equipe:Germano/Lohan
+Material:
+115 M de Drop 
+02 APC 
+13 FIXA FIO 
+01 ONT Huawei 

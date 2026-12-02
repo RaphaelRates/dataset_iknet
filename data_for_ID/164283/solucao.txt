@@ -1,0 +1,10 @@
+Atendido: LEANIA 
+diagnóstico: Instalação com ROTEADOR 
+Procedimento: CHEGAMOS no local, e a cliente queria colocar na sala, após isso, começamos a puxar da cto até a casa do cliente, após puxar, fizemos os apcs, e após isso, fizemos o teste no power meter, e o sinal estava alto, refizemos o apc da cto e da casa do cliente, mais o sinal continuou alto, após refazer novamente o APC da cto, decidimos passar outro cabo. 
+Equipe:Germano/Lohan 
+Material:
+08 APC 
+123M de cabo 
+10 FIXA FIo 
+01 C20
+01 ONU HUAWEI

@@ -1,0 +1,9 @@
+Atendidos por:Marcos 
+Diagnóstico:Instalação com ONT 
+Procedimento: Cliente queria colocar o roteador na sala, tivemos que destelhar aquelas telhas chumbadas, tivemos que esperar o Supervisor Júnior vim para entregar uma chave 12 para conseguirmos acessar o conuite, após isso, puxamos o cabo da Casa até a cto.
+Equipe:Germano/Lohan 
+Material:
+01 ONT HUAWEI (8352)
+16Fixa fio 
+02 APC 
+118M de Drop 

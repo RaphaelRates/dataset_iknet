@@ -1,0 +1,10 @@
+Atendidos:Miguel 
+Diagnóstico:instalação com ROTEADOR 
+PROCEDIMENTO:Chegamos no local, e cliente queria colocar os equipamentos na sala, puxamos do PS ate a residência do cliente.
+Equipe:Germano/Lohan 
+Material:
+02 rj45 
+63 CABO UTP
+12 FIXA FIO 
+01 roteador c20 (8393)
+01 FONTE 48w

@@ -1,0 +1,15 @@
+Ao chegar no local fomos recebidos pela esposa de Renato, ao perguntar onde queria o roteador fomos para o PS mais próximo, o PS mais próximo estava lotado, então fizemos a viabilidade para dois PS conforme as fotos, os dois passaram da metragem de 100 metros, tentamos fazer a expansão no PS só que o parece que tínhamos não estava funcionando, fomos no carro mais próximo que era o 03 e pegamos mais 3 PS, nenhum estava funcionando, passamos a informação para Júnior que pediu para passar o cabo, e vinha outra equipe do CGR para poder fazer a expansão, então passamos o cabo e deixamos tudo configurado, avisamos a cliente sobre a situação e ela compreendeu.
+
+OBS: retornar para fazer a expansão do PS para que a cliente seja instalada,.
+
+OBS: fotos da viabilidade. 
+
+Foi utilizado 
+50 metros de UTP 
+1 C20
+1 fonte 48V
+1 esticador 
+3 RJ55
+10 fixa fios
+
+José Ruy 

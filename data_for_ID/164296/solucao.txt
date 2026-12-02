@@ -1,0 +1,10 @@
+Atendidos: Francisco 
+Diagnóstico:Instalação com Roteador 
+Procedimento:  chegamos na cliente e começamos a puxar da ps até a casa da cliente, realizamos os testes e cliente ficou online 
+Equipe:Germano/Lohan 
+Material:
+02 RJ45 
+71de cabo UTP 
+01 C20 
+01 FONTE 48w
+07 FIXA FIO

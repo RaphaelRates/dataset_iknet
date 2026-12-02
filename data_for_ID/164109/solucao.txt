@@ -1,0 +1,11 @@
+Atendidos:Aparecida 
+Diagnóstico:Instalação com Roteador 
+Procedimento:  chegamos na cliente e começamos a puxar da ps até a casa da cliente, realizamos os testes e cliente ficou online, foi necessário realizar uma travessia 
+Equipe:Germano/Lohan 
+Material:
+03 RJ45 
+04ESTICADOR DE CABO 
+74de cabo UTP 
+01 C20 
+01 FONTE 48w
+07FIXA FIO

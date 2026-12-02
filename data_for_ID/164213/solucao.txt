@@ -1,0 +1,10 @@
+Ao chegar no local fomos recebidos por Hugo, ao perguntar onde queria o roteador fomos para o PAC PON da VSA, após puxar o cabo, fomos instalar os equipamentos e configurar, após configurar fomos ver o sinal estava Los, ao chegar na CTO percebemos que estava sem a perna do splitter, passamos para uma informação e em seguida retornamos para iknet.
+
+Foi utilizado 
+260 metros de Drop
+3 APC
+1 C20
+1 ONU
+10 fixa fios
+
+José/ Ruy 

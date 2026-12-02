@@ -1,0 +1,8 @@
+Atendido: Juliano 
+diagnóstico: Instalação com ONT
+Procedimento: Chegamks no local, e já tinha cabo passado, utilizamos o mesmo cabo só realizamos a troca do aparelho. 
+Retiramos uma ONT HUAWEI (6374) que estava na casa do cliente. 
+Equipe:Germano/Lohan 
+Material:
+Utilizado: 01 ONT HUAWEI 8363
+Retirado: 01 ONT HUAWEI (6374)
