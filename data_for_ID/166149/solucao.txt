@@ -1,0 +1,12 @@
+FORAM ATENDIDOS POR: pelo mesmo
+RAMAL: 05 
+CTO: 07
+ETIQUETA:092840 porta 6
+BAIRRO: CNSF
+OBSERVAÇÕES: chegamos no cliente e já tinha um drop passado,colocamos a lanterna e fomos identificar na CTO,qual era para poder documentar,identificamos , acessamos o roteador e configuramos por completo,conexão ok,celular do cliente conectado,e testes ok também,tudo normalizado, sinal -17dBm.
+Irei comunicar com Alan pois estou com uma ONT(6654) que não estava no comodato do cliente,não teve como eu puxar 
+
+Materiais 
+01 fixa fio
+
+Gabriel e lohan

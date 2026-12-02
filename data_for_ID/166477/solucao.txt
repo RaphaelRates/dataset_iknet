@@ -1,0 +1,19 @@
+FORAM ATENDIDOS POR: José
+RAMAL: 01
+CTO: 05
+ETIQUETA: 0231698
+BAIRRO: Cabeceiras
+
+EQUIPE: Germano / Kayo
+
+OBSERVAÇÕES:
+Iniciamos a instalação realizando a passagem do cabo a partir da CTO. Durante o percurso, foi necessário remover e desviar diversas árvores que estavam obstruindo o caminho. Também foi necessário transpor uma cerca para realizar a ancoragem, uma vez que o poste estava localizado dentro da propriedade.
+
+Após a ancoragem, realizamos uma travessia para alcançar a residência do cliente. Em frente ao imóvel, havia uma árvore que também precisou ser removida do trajeto. Ao chegar à residência, realizamos o desgalhamento necessário para possibilitar a passagem do cabo até o local indicado pelo cliente para instalação dos equipamentos.
+
+MATERIAIS UTILIZADOS:
+
+* 01 ONT Huawei
+* 02 APC
+* 06 Fixa-Fim
+* 272 metros de cabo Drop

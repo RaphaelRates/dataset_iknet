@@ -1,0 +1,13 @@
+Fui recebido pelo funcionário responsável pelo estabelecimento para realização do atendimento técnico.
+
+Inicialmente, foi realizada uma tentativa de instalação da RB, com autenticação PPPoE e gerenciamento da rede, utilizando também dois repetidores com a função de extensão do sinal. No entanto, devido à falta de tomadas disponíveis no local e às constantes desconexões apresentadas pela rede, não foi possível manter a RB instalada.
+
+Como a solicitação principal do cliente era disponibilizar uma porta adicional para conexão de um computador e das câmeras, foi instalado um switch de 8 portas da Intelbras.
+
+O switch foi instalado logo abaixo do roteador Huawei, responsável pela autenticação PPPoE, e foi deixado um cabo de aproximadamente 7 metros para utilização na rede interna do estabelecimento.
+
+Inicialmente, o cliente havia solicitado que o switch fosse instalado abaixo da bancada da recepção. Entretanto, foi identificado que, dessa forma, seria necessário realizar a passagem de outro cabo para atender às câmeras. Por esse motivo, foi definida a instalação do switch abaixo do roteador Huawei, solução que foi informada ao cliente por meio de fotos e devidamente aprovada pelo mesmo.
+
+Após a instalação, foram realizados todos os testes necessários, sendo constatado que a rede ficou funcionando normalmente e de forma estável.
+
+Serviço realizado com sucesso, com a instalação do switch de 8 portas e disponibilização do cabeamento necessário para utilização da rede interna. Após os testes, o funcionamento da conexão foi confirmado como normal.

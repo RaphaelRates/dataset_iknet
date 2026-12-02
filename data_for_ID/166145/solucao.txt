@@ -1,0 +1,9 @@
+Atendido: Gerlandio 
+Diagnóstico:Instalação com ONT 
+procedimento: Chegamos no local e percebemos que precisamos realizar a passagem do cabo por uma travessia, na qual passava bastante automóvel. Após passamos da travessia, tivemos que livrar o cabo de 2 arvores que estava no percurso, passamos o cabo para dentro da residência do cliente.
+Equipe:Germano/Kayo 
+Material:
+107M DE DROP 
+10 FIXA FIO 
+02 APC 
+01 ONT HUAWEI

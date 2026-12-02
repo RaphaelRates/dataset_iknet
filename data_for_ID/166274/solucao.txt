@@ -1,0 +1,14 @@
+FORAM ATENDIDOS POR: pela mesma
+RAMAL: 01
+CTO: 01 porta 06
+ETIQUETA: sem etiqueta 
+BAIRRO: sitio taquari
+OBSERVAÇÕES: chegamos no cliente e fomos olhar o percurso por onde o drop iria passar,fomos até a CTO,conectamos o drop e então fomos passar pingamos em um poste,e depois pingamos diretamente na linha da casa do cliente pois não teria outro percurso para fazer,então passamos o vão bem grande e muito bem esticado,acessamos o roteador e configuramos,conectamos e testamos tudo ok,conexão ok cliente satisfeito 
+
+Materiais 
+03 fixa fio
+02 APCS
+157 cabo drop 
+ONT HUAWEI (8315)
+
+Gabriel e Lohan 

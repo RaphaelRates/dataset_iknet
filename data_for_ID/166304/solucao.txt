@@ -1,0 +1,13 @@
+FORAM ATENDIDOS POR: pela mesma
+RAMAL: 03
+CTO: 03 porta 8
+ETIQUETA:
+BAIRRO: cirolandia 
+OBSERVAÇÕES: chegamos no cliente recolhemos o c20 e onu THINK, no antigo local do cliente,chegamos no novo e fomos passar um drop novo, colocamos para dentro da casa do cliente,colocamos a ont(8337) acessamos e configuramos por completo,conectamos em todos os dispositivos,fizemos os testes e estava tudo ok,cliente satisfeito 
+
+Materiais 
+03 fixa fio
+80 cabo drop
+03 APCS
+
+Gabriel e lohan

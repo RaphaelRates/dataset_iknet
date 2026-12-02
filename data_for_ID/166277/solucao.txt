@@ -1,0 +1,11 @@
+FORAM ATENDIDOS POR: pela mesma
+RAMAL: 03
+CTO: 07
+ETIQUETA: 0231652 porta 8
+BAIRRO: estrela 
+OBSERVAÇÕES: chegamos no cliente e já tinha um drop passado,antigo cliente era da iknet,colocamos o power meet e o sinal estava -24dBm,refizemos os conectores da casa da cliente e na CTO, e ficou -21dBm,antes desse procedimento colocamos a lanterna para identificar qual a porta,identificamos e anotamos,acessamos a ont(8363)e configuramos por completo,conectamos nos celulares da cliente,testes mais tudo ok,conexão muito boa,cliente satisfeito 
+
+Materiais
+01 fixa fio
+
+Gabriel e lohan

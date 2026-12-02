@@ -1,0 +1,14 @@
+Ao chegar ao local, fui recebido pela Sra. Maria Gorete da Silva Olegário, auxiliar do colégio.
+
+Durante o atendimento, foi realizada a configuração do rádio em modo Bridge, com a instalação de um switch e a conexão de um roteador TP-Link C20 à porta 2 da infraestrutura.
+
+Foram executados todos os testes de velocidade solicitados pela contratante, bem como o registro fotográfico e o envio das evidências comprobatórias da execução do serviço.
+
+Foi constatado que o rack estava sem alimentação elétrica, impossibilitando a realização dos testes diretamente em seu interior. Dessa forma, os testes foram efetuados utilizando uma tomada próxima que se encontrava em funcionamento, garantindo a validação do serviço.
+
+Equipamentos utilizados:
+
+Roteador TP-Link C20 - Patrimônio 8387;
+Switch 2F N8GPRPLUS - Patrimônio 7229.
+
+Devido à ausência de energia no rack, o switch permaneceu instalado externamente ao rack, mantendo a operação da rede até que a alimentação elétrica seja restabelecida.

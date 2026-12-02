@@ -1,0 +1,14 @@
+FORAM ATENDIDOS POR: pelo mesmo
+RAMAL: 05
+CTO: 07
+ETIQUETA: 0231660 porta 8
+BAIRRO: centro, lyrio Callou 
+OBSERVAÇÕES: chegamos no local na (escola) e fomos analisar por onde os canos estavam vindo para ficar uma passagem melhor e não ficar algo tão visto,CTO era em frente à escola,passamos o frio ancoramos certin,passamos o drop pra dentro,mais tivemos um pouco de dificuldade para passar o drop para dentro pois na sala onde iria ficar era laje,então os responsáveis daqui nos mostrou onde tinha um acesso à sala onde iria ficar o roteador,então passamos a pregamos o drop cm fixa fio no canteiro da parede,e ficou tudo ok,acessamos a ONT,configuramos por completo e demos uma ligada para yan verificar,verificou as configurações e estava tudo em ordem,conexão ok,tudo no jeito certo,pessoal da sala todos satisfeitos conectados e anotamos a senha.
+
+Materiais 
+130m drop 
+10 fixa fio
+02 apcs
+01 rj 
+
+Gabriel e lohan

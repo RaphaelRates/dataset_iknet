@@ -1,0 +1,15 @@
+FORAM ATENDIDOS POR: pela mesma 
+RAMAL: 01
+CTO: 04
+ETIQUETA: 0231656
+BAIRRO: cnsf
+OBSERVAÇÕES: chegamos na cliente e a CTO que a cliente está conectada fica ao lado da casa dela,passamos o drop,emendamos na fibra em que a cliente já cancelou da brisa,passamos para dentro acessamos a ONT e configuramos,percurso tranquilo na casa da cliente,testes ok,conexão ok,celulares conectados,tudo no padrão da iknet,testes nos cômodos da casa e ok também. Senha ficou com o cliente 
+SSID TEREZINHA
+SENH : Terezinh@2026
+
+Materiais 
+05 fixa fio
+47m drop
+02 APCS 
+
+Gabriel e lohan

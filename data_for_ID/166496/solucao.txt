@@ -1,0 +1,12 @@
+FORAM ATENDIDOS POR: pela mesma 
+RAMAL: 06
+CTO: 02
+ETIQUETA: 0231681 porta 8
+BAIRRO: centro rua do video 
+OBSERVAÇÕES: chegamos na cliente e fomos pegar o roteador na casa antiga da cliente,e fomos instalar onde ela está atualmente,cliente já era da iknet mais quando fomos verificar o cabo da cliente estava conectado na CTO da brisa,então passamos um drop novo,passamos o cabo para dentro da casa da cliente,o percurso foi bastante tranquilo,mais só consegue com duas pessoa pois colocamos o drop acima da árvore do cliente para não correr risco de quebrar futuramente ficou bastante alto,conexão ok,testes ok,e indicamos a cliente para aumentar o plano,cliente satisfeita.
+
+Materiais
+02 APC
+54m cabo drop 
+
+Gabriel e Lohan 

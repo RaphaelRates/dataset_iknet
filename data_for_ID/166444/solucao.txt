@@ -1,0 +1,6 @@
+Atendidos: Patrícia 
+Diagnóstico: Conector com problema 
+Procedimento:, Colocamos o Power meter e o sinal estava alto, refizemos o conector e o sinal baixou, porém não estava nos padrões, colocamos a lanterna no conector e fomos até a CTO, a luz estava bastante forte, refizemos o conector da CTO e o sinal baixou para -27dbm, A CTO é slitada sinal dela já  é de -24 a -25dbm. Está tendo uma construção próximo aos cabos, provavelmente tera danos futuramente pois estão levantando uma casa. 
+Equipe: Germano/Kayo 
+Material:
+03 APC 

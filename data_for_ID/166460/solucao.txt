@@ -1,0 +1,15 @@
+FORAM ATENDIDOS POR:
+Lázaro - trabalha no local
+
+CTO 04
+Ramal 01
+Porta 03 
+Etq 0231625
+
+BAIRRO:
+Bulandeira 
+
+OBSERVAÇÕES:
+Instalação longa e toda por baixo do chão foi deixado a tubulação, saindo do poste da CTO até chegar lá no restaurante melaço, havia o guia por toda a tubulação, mas em um trecho tivemos que cortar o cabo da tubulação, pois o drop não estava mais indo por conta da emenda que fizeram no guia e ficava travando na passagem, então cortamos e mandamos o drop por dentro novamente e deu certo, após isso tivemos que colar o cano novamente passa não encher a tubulação de água futuramente, a instalação foi completamente por baixo do chão, desde o restaurante até a CTO, finalizamos a passagem do drop até o hack, e improvisamos ligar a ONT Huawei em uma tomada para que conseguissem provisionar o equipamento daqui da iknet, após provisionamento ao Inter ficava em conflito pois havia um rádio instalado num restaurante, ficou marcado para Renan ou Kawan ir no restaurante resolver esse problema hoje 11/08, e a gente acabou retornando para a empresa por conta do horário, deixamos a ONT Huawei conectada na fibra e em cima do hack como foi pedido para a gente.
+
+Matias e Artur 

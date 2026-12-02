@@ -1,0 +1,6 @@
+FORAM ATENDIDOS POR:denis
+RAMAL:01
+CTO:04
+ETIQUETA:0231606
+BAIRRO:NSA
+OBSERVAÇÕES:ja havia cabo na casa do cliente 

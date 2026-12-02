@@ -1,0 +1,13 @@
+FORAM ATENDIDOS POR: pelo mesmo
+RAMAL:
+CTO: 08 epon Malvinas p25 
+ETIQUETA: 0231651
+BAIRRO: Malvinas 
+OBSERVAÇÕES: chegamos na cliente e fomos passar o drop era um pouco distante os dois postes,da casa do cliente fizemos a primeira pinga e a próxima pinga da já era de frente à casa do cliente,um pouco distante fizemos uma corada só pois alguns dias atrás o post tinha quebrado e todos os cabos estavam no chão colocaram um poste novo mas não colocaram uma bap, tivemos que colocar um arame para poder ancorar o Drop ancoramos e passamos o cabo para dentro da casa do cliente, a casa do cliente fica uma casa pra dentro da outra,passamos o drop acessamos o C20(8629) com uma THINK (8205),e configuramos por completo conectamos todos mundo testes ok nos cômodos da casa,cliente satisfeito,demos uma sugestão para o cliente fazer a troca da senha pois eles estavam com dúvida em qual iria colocar,demos uma sugestão e eles aceitaram a senha que colocamos,está em anexos.
+
+Materiais 
+02 apc
+07 fixa fio
+130m cabo drop
+
+Gabriel e lohan

@@ -1,0 +1,11 @@
+FORAM ATENDIDOS POR: A mãe da mesma 
+
+Drop da cliente estava rompido e passamos outro 
+RAMAL:02
+CTO: 01
+Porta: 05
+ETIQUETA: ficou a mesma que estava
+BAIRRO: Luanda 
+OBSERVAÇÕES: no momento do serviço , teve um rompimento na fibra principal, antes da farmace, por isso não tem teste de banda e IPv6.
+
+Romão/ Kaio 
