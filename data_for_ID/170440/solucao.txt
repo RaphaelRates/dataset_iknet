@@ -1,0 +1,7 @@
+FORAM ATENDIDOS POR:  A mesma 
+RAMAL:03
+CTO:06
+PORTA:07
+ETIQUETA:0224080
+BAIRRO:caldas 
+OBSERVAÇÕES: cliente já tinha um cabo drop passa então realizamos a troca dos conectores APC e tô adaptador da CTO pq a cliente estava com o sinal alto quando fui verificar, mas depois que refizemos o APC da CTO o sinal saiu de -28dbm para -16dbm. Instalação o roteador na sala o o cabo descia e a conexão do cliente normalizou. Casa não é forrada e a cliente estava sem mudando de endereço novamente então tivemos que ir buscar o aparelho no antigo endereço pra realizar a reinstalação. 

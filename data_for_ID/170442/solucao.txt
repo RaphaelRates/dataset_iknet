@@ -1,0 +1,11 @@
+FORAM ATENDIDOS POR:pela mesma
+RAMAL:09
+CTO:07
+ETIQUETA:0230077 porta 1
+BAIRRO: alto da alegria 
+OBSERVAÇÕES: Ao chegarmos à residência do cliente, identificamos que a CTO responsável pelo atendimento estava localizada em frente ao imóvel, facilitando o acesso e a execução do serviço. Diante disso, iniciamos os procedimentos para passagem do drop, realizando todo o lançamento da fibra óptica até o interior da residência do cliente.
+Após a passagem, realizamos a conexão da fibra e efetuamos a aferição do sinal óptico, obtendo a potência de -18 dBm, dentro dos parâmetros adequados de funcionamento.
+Em seguida, foi realizado o provisionamento do equipamento, com todas as configurações necessárias para disponibilizar o serviço. Finalizamos a instalação realizando os testes de funcionamento, constatando que estava tudo em conformidade.
+Testes OK. Sinal OK (-18 dBm). Provisionamento realizado. Conexão OK. Cliente conectado e serviço em pleno funcionamento.
+
+Gabriel e Henrique 
