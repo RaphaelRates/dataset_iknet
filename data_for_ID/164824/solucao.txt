@@ -1,0 +1,10 @@
+Atendidos: Maria acioneide 
+Diagnóstico: Instalar ONT HUAWEI 
+Procedimento: Chegando no local, fui recebido pela cliente, a mesma acompanhou todo o procedimento. 
+Equipe:Mateus 
+Material USADO: 
+01-ONT HW-8326
+
+MATEIRAL RETIRADO:
+01-C20-2175
+01-ONU HW-SEM PATRIMÔNIO

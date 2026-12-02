@@ -1,0 +1,24 @@
+Atendidos: cliente 
+Diagnóstico: reinstalação Instalação com ROTEADOR 
+Procedimento: Chegando no local, fomos recebidos pelo cliente, já havia um drop passado, fizemos a ponta do conector e refizemos o conector da CTO e ficou chegando um sinal de -23/-24dBm 
+
+Informações pertinentes: 
+Equipe:Mateus/Kayo
+Material:   
+01-C20-2570
+01-ONU THINK-8204
+02-APC
+
+Informações da instalação:
+CTO-02
+RAMAL-01
+PORTA-03
+ETIQUETA-0233033
+
+Informações do SSID:
+Nome da rede:
+IKNET-5G_JOAO
+IKNET-2.4G_JOAO
+
+SENHA:
+12345678

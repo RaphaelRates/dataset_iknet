@@ -1,0 +1,15 @@
+Atendidos:vanessa
+Diagnóstico: Instalação com ONT 
+Procedimento: Chegando no local, fomos recebidos pela cliente, puxamos da CTO até a residencia da cliente.
+Equipe:Mateus/Lohan
+Material:  
+06 FIXA FIO 
+01-ONT HW-8073
+65M-drop 
+
+Informações da instalação:
+Bairro: cirolandia
+RAMAL:01
+CTO:08
+PORTA:08
+ETIQUETA:0233039

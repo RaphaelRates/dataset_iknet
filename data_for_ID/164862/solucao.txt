@@ -1,0 +1,11 @@
+Atendidos: Samyli 
+Diagnóstico: Instalação com Roteador 
+Procedimento: Chegamos no local, puxamos do PS até a resistência.
+Equipe: mateus/
+Lohan 
+Material:
+02-RJ45 
+01-ROTEADOR C20-8553
+01-fonte24v 
+65M- DE CABO UTP 
+06 FIXA FIO

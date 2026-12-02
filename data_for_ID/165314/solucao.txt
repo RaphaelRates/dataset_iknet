@@ -1,0 +1,18 @@
+Atendidos: cliente 
+Diagnóstico: Instalação com Roteador 
+Procedimento: Chegamos no local, puxamos do PS até a resistência.
+Equipe: mateus/
+Lohan 
+Material:
+02-RJ45 
+01-C20-4558
+01-fonte48v
+50M- DE CABO UTP
+04-fixa fio 
+
+Nome da rede:
+IKNET-5G_ANGELICA
+IKNET-2.4G_ANGELICA
+
+SENHA:
+Angel2026@13

@@ -1,0 +1,7 @@
+Chegando no local, fomos recebidos pelo cliente, após analisarmos tivemos que corrigir a passagem do Drop, pois o mesmo estava passando por um local errado deixando o Drop vulnerável, após isso, tivemos que corrigir algumas telhas quebradas para evitar dor de cabeça futuras, e tivemos que corrigir algumas configurações da ONT HW, após isso, a ONT não estava subindo, junior decidiu limpar o mac e logo após a conexão estabilizou. 
+
+MATEIRAL USADO:
+02-APC
+02-fica fio 
+
+Mateus e Lohan

@@ -1,0 +1,24 @@
+Atendidos: Paula yasmine
+Diagnóstico: Instalação com ONT 
+Procedimento: Chegando no local, fomos recebidos pela esposa do cliente, puxamos da CTO até a residencia do cliente.
+Informações pertinentes: a tubulação da residência é muito ruim, tivemos que colocar por outra tubulação pois a que era a correta estava entupida, por isso demoramos um tempo elevado para concluir o serviço.
+Equipe:Mateus/Lohan
+Material:  
+05-FIXA FIO 
+01-ONT HW-8329
+03-APC
+65M-drop 
+
+Informações da instalação:
+CTO-04
+RAMAL-03
+PORTA-04
+ETIQUETA-0233027
+
+Informações do SSID:
+Nome da rede:
+IKNET-5G_BERNARDO
+IKNET-2.4G_BERNARDO
+
+SENHA:
+B23s092017@

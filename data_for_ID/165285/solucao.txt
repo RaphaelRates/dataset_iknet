@@ -1,0 +1,27 @@
+Atendidos: Antônia 
+
+Diagnóstico: Instalação com ONT 
+ 
+Procedimento: Chegando no local, fomos recebidos pelo responsável da obra, puxamos da CTO até a residencia da cliente.
+
+INFORMAÇÕES PERTINENTES:
+Nenhuma 
+
+Equipe:Mateus/Lohan
+
+Material instalado:   
+01-ONT HW-8285
+75M-drop
+
+Informações da instalação: 
+ramal:05
+CTO:06
+Porta:05
+Etiqueta:0233026
+
+SSID:
+IKNET-5G_ MARYSLANE
+IKNET-2.4G_MARYSLANE
+
+SENHA SSID:
+Maryslane2026@

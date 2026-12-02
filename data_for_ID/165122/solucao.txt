@@ -1,0 +1,21 @@
+Atendidos: pela cliente 
+Diagnóstico: Instalação com Roteador 
+Procedimento: Chegamos no local, puxamos do PS até a resistência. 
+
+Obs: ao finalizamos não ficou com internet devido um problema no circuito, a tarde Vinícius mandou uma equipe de infra para verificar o problema.
+Equipe: mateus/
+Lohan 
+Material:
+02-RJ45 
+01-ROTEADOR C20-8559
+01-fonte48v
+25M- DE CABO UTP
+05-fixa fio
+
+
+Nome da rede:
+IKNET-2.4G_ROZICLEA
+IKNET-5G_ROZICLAE
+
+SENHA:
+italo234

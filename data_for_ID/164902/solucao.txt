@@ -1,0 +1,18 @@
+Atendidos: Orestes 
+Diagnóstico: Instalação com Roteador 
+Procedimento: Chegamos no local, puxamos do PS até a resistência.
+Equipe: mateus/
+Lohan 
+Material:
+02-RJ45 
+01-ROTEADOR C20-8560
+01-fonte48v
+65M- DE CABO UTP
+
+
+Nome da rede:
+JESSICA-2.4G
+JESSICA-5G
+
+SENHA:
+Marialis2826

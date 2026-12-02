@@ -1,0 +1,6 @@
+Fomos atendidos pelo cliente Jonas (esposo da cliente)
+Chegamos na casa do cliente olhamos o sinal e já percebemos que estava bom, -19dBm sinal bom,Recolhemos o C20 de P.(4871) e foi Instalado uma ONT HUAWEI P.(8287),configuramos a ONT,e as configurações estavam ok ligamos para yan e o mesmo disse que estava estava tudo ok.
+Colocamos o IP do roteador com o mesmo do C20 (192.168.0.1) pois não sabíamos se o DVR estava com IP dinâmico ou estático,testamos a tv e as câmeras e estava tudo ok
+Ver anexo
+
+Gabriel e Romão 

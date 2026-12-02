@@ -1,0 +1,12 @@
+Ao chegar no local fui no local fomos recebidospor Cícero, ao perguntar onde queria o roteador fomos para o PS mais próximo e começamos puxar o cabo, a instalação demorou um pouco pois foi muito complicado subir no telhado, mas após isso passamos o cabo para dentro e fixamos os aparelhos, fizemos os testes e estava chegando contratado, cliente online ativo 
+
+Foi utilizado 
+1c20
+1 fonte 48
+60 metros de cabo 
+4 RJ45
+9 fixa fios
+
+Obs: foi necessário fazer um cabo LAN 
+
+José Ruy 

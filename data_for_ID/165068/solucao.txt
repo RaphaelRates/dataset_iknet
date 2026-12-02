@@ -1,0 +1,27 @@
+Atendidos: cliente 
+Diagnóstico: reinstalação Instalação com ONT 
+Procedimento: Chegando no local, fomos recebidos pelo cliente, já havia um drop passado, fizemos a ponta do conector e refizemos o conector da CTO e ficou chegando um sinal de -17/-18dBm 
+
+Informações pertinentes: 
+Equipe:Mateus/Lohan
+Material:   
+01-ONT HW-8312
+02-APC
+
+MATERIAL RETIRADO:
+01-C20-sem patrimônio
+01-onu hw-sem patrimônio 
+
+Informações da instalação:
+CTO-05
+RAMAL-02
+PORTA-03
+ETIQUETA-0233036
+
+Informações do SSID:
+Nome da rede:
+IKNET-2.4G_JULIO
+IKNET-5G_JULIO
+
+SENHA:
+Junior2026@

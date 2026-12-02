@@ -1,0 +1,19 @@
+Atendidos: pelo cliente 
+Diagnóstico: Instalação com Roteador 
+Procedimento: Chegamos no local, puxamos do PS até a resistência.
+Equipe: mateus/
+Lohan 
+Material:
+02-RJ45 
+01-ROTEADOR C20-2175
+01-fonte48v
+75M- DE CABO UTP
+07-fixa fio
+
+
+Nome da rede:
+IKNET-2.4G_KAROL
+IKNET-5G_KAROL
+
+SENHA:
+karol2026

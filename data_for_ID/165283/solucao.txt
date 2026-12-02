@@ -1,0 +1,26 @@
+Atendidos: 
+
+Diagnóstico: Instalação com ONT 
+ 
+Procedimento: Chegando no local, fomos recebidos pelo Muriel   puxamos da CTO até a residencia da cliente.
+
+INFORMAÇÕES PERTINENTES:
+
+Equipe:Mateus/Lohan
+
+Material instalado:   
+01-ONT HW-8307
+1M-drop
+
+Informações da instalação: 
+RAMAL:09
+CTO:07
+PORTA:08
+ETIQUETA:0233035
+
+SSID:
+IKNET-5G_Loja MariMix
+IKNET-2.4G_Loja MariMix
+
+SENHA SSID:
+MariMix1803@

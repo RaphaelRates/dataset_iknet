@@ -1,0 +1,18 @@
+Atendidos: cliente 
+Diagnóstico: Instalação com Roteador 
+Procedimento: Chegamos no local, puxamos do PS até a resistência.
+Equipe: mateus/
+Lohan 
+Material:
+02-RJ45 
+01-C20-6179
+01-fonte48v
+48M- DE CABO UTP
+06-fixa fio 
+
+Nome da rede:
+IKNET-5G_ANTONIO
+IKNET-2.4G_ANTONIO
+
+SENHA:
+28021966

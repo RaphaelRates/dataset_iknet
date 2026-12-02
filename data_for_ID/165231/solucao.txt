@@ -1,0 +1,18 @@
+Atendidos: cliente 
+Diagnóstico: Instalação com Roteador 
+Procedimento: Chegamos no local, puxamos do PS até a resistência.
+Equipe: mateus/
+Lohan 
+Material:
+02-RJ45 
+01-C20-8552
+01-fonte48v
+40M- DE CABO UTP
+04-fixa fio 
+
+Nome da rede:
+IKNET-5G_TELES
+IKNET-2.4G_TELES
+
+SENHA:
+94167211

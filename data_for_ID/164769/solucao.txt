@@ -1,0 +1,14 @@
+Atendida: Vanessa
+Diagnóstico: Instalação com ONT
+
+Procedimento realizado:
+Ao chegarmos ao local, a cliente solicitou que a instalação fosse realizada na sala. Diante disso, iniciamos a passagem do cabo pela lateral do muro, considerando que o imóvel possui dois andares. Em seguida, conduzimos o cabeamento até o corredor da sala, onde foi finalizada a instalação e configuração do equipamento, garantindo o correto funcionamento do serviço.
+
+Equipe responsável: Germano / Lohan
+
+Materiais utilizados:
+
+* 02 conectores APC
+* 120metros de cabo Drop
+* 07 fixadores de fio
+* 01 ONT Huawei (8054)

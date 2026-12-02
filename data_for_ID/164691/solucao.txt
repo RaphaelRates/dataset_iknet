@@ -1,0 +1,6 @@
+FORAM ATENDIDOS POR: nao havia ninguém para nos atender
+RAMAL:1
+CTO:05
+ETIQUETA:0112489
+BAIRRO:Centro
+OBSERVAÇÕES: Não conseguimos fazer testes, de velocidade, e de IPV6, por conta que no local não possuía energia ligada ainda, tinha o ponto, porém está inativo, tivemos de configurar, em um ponto na igreja e colocar a ONT no lugar pra quando ligarem a energia funcionar normalmente, já passamos para o CGR( Yan) para provisionar.

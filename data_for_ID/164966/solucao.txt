@@ -1,0 +1,9 @@
+Tava chegando no local fomos recebidos por Regina, apertando aquele roteador fomos para CTA mais próxima e começamos puxar o cabo, rapaz puxar o cabo a cliente solicitou que passa a subterrâneo mas não conseguindo pois a tubulação estava entupida, avisamos a cliente que a mesma autorizou passar o cabo cortando o terreno por enquanto mas futuramente ia pedir para o engenheiro do local limpar os conduítes para passar o cabo subterrâneo, após passar o cabo pedimos para ir improvisar MT mas teve algum problema de posicionamento ele não estava conseguindo acessar, então por enquanto colocamos um c201 e uma THINK, após fazer isso fizemos os testes e a cliente subiu normalmente. 
+
+Foi utilizado 
+3 APC
+1 C20
+1 THINK
+200 metros de Drop
+
+José Ruy 

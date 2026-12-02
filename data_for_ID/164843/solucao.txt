@@ -1,0 +1,10 @@
+Ao chegar no local fomos recebidos por José, ao perguntar onde queria o roteador fomos para o PS mais próximo, então puxamos o cabo do PS até o local do roteador, tivemos que fazer um furo no forro para poder passar o cabo, foi autorizado pelo cliente, assim que passamos o cabo fizemos o conector e também fizemos um cabo lã pois não tinha mais nenhum no carro, após isso fixamos os aparelhos e fizemos os testes, estava chegando contratado cliente online e ativo.
+
+Foi utilizado 
+4 RJ45
+45 metros de UTP 
+1 C20
+1 Fonte 48V
+8 fixa fios
+
+José Ruy 

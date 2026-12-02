@@ -1,0 +1,3 @@
+Feito a instalacao an Quadra do Colégio municipal de Juazeiro. Fomos recebidos por Sileia
+Utilizado 353m de Cabo drop, 4 conectores apc, 40m de Cabo utp, 1 one hw, e uma unifi.
+Cesar/Ermeson

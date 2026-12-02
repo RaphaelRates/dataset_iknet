@@ -1,0 +1,9 @@
+FORAM ATENDIDOS POR: pelo mesmo
+RAMAL:
+CTO:
+ETIQUETA:
+BAIRRO:
+OBSERVAÇÕES: chegamos no cliente e vimos que na ONU Think estava Los, então fomos verificar o cabo pois já tinham duas emendas trocamos as duas emendas e colocamos as duas proteções trocamos os quatro conectores APC e trocamos o conector a PC do roteador o sinal ficou -26 dBm, não deu para nós passar o cabo por completo pois ia passar muito da hora fiz todos os testes e está funcionando por enquanto normalmente (ver anexos)
+Possivelmente mandar equipe vim trocar o cabo por completo pois segundo o Ian pode cair novamente a internet
+
+Usamos 103 m de cabo Drop mas quando foi lançar em produtos estava dizendo que o meu saldo estava insuficiente irei olhar com Germano

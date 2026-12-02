@@ -1,0 +1,22 @@
+Atendidos: TACIANA
+Diagnóstico: Instalação com ONT 
+Procedimento: Chegando no local, fomos recebidos pela TACIANA, já havia um cabo passado, então colocamos a lanterna e achamos o Drop na CTO.
+Informações pertinentes: a ONT ficou sem a configuração de IPV6 pois a tv da cliente não conseguia se conectar na rede devido o ipv6
+Equipe:Mateus/Lohan
+Material:   
+01-ONT HW-6708
+01-APC
+
+Informações da instalação:
+CTO-02
+RAMAL-03
+PORTA-05
+ETIQUETA-091113
+
+Informações do SSID:
+Nome da rede:
+IKNET-2.4G_DULCE
+IKNET-5G_DULCE
+
+SENHA:
+@Dulce2026

@@ -1,0 +1,14 @@
+Atendidos: Josineldo
+Diagnóstico: Instalação com ONT 
+Procedimento: Chegando no local, fomos recebidos pelo esposo da cliente, puxamos da CTO até a residencia da cliente.
+Equipe:Mateus/Lohan
+Material:  
+02-FIXA FIO 
+01-ONT HW-8325
+64M-drop 
+
+Informações da instalação:
+CTO-07
+RAMAL-03
+PORTA-01
+ETIQUETA-0233028

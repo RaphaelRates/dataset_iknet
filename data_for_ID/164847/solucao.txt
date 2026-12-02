@@ -1,0 +1,5 @@
+Ao chegar no local fomos recebidos por Antônio, ao analisar a situação era para trocar o roteador de casa, então como a sobra não dava puxamos um novo cabo da emenda até a casa do cliente, Ah pois puxar fizemos o conector mas o sinal deu alto, possivelmente algum defeito no kit FTTH, então seguimos rota para a próxima instalação. 
+
+Foi utilizado 
+3 APC
+200 metros de Drop 

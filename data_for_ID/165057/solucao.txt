@@ -1,0 +1,23 @@
+Atendidos: cliente 
+Diagnóstico: reinstalação Instalação com ONT 
+Procedimento: Chegando no local, fomos recebidos pelo cliente, já havia um drop passado, fizemos a ponta do conector e refizemos o conector da CTO e ficou chegando um sinal de -17/-18dBm 
+
+Informações pertinentes: 
+Equipe:Mateus/Lohan
+Material:   
+01-ONT HW-3139
+02-APC
+
+Informações da instalação:
+CTO-03
+RAMAL-04
+PORTA-08
+ETIQUETA-092894
+
+Informações do SSID:
+Nome da rede:
+IKNET-2.4G_NILTON
+IKNET-5G_NILTON
+
+SENHA:
+63646566

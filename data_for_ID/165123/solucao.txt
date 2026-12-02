@@ -1,0 +1,21 @@
+Atendidos: Edicarlos esposo da cliente 
+Diagnóstico: Instalação com Roteador 
+Procedimento: Chegamos no local, puxamos do PS até a resistência.
+Equipe: mateus/
+Lohan 
+Material:
+02-RJ45 
+01-C20-sem patrimônio ( roteador já era do cliente)
+01-fonte48v
+50M- DE CABO UTP
+04-fixa fio
+
+MATEIRAL RETIRADO:
+01-ONU HW-SEM PATRIMÔNIO 
+
+Nome da rede:
+ELISANGELA_2.4GHz
+ELISANGELA_5GHz
+
+SENHA:
+elliamor

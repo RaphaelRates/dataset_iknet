@@ -1,0 +1,8 @@
+Tal chegar no local quando recebidos por Daiane, ao perguntar onde ela queria o roteador fomos para o local mais próximo, ao puxar o cabo da CTO para casa da cliente percebemos que o sinal estava muito alto e que o problema estava no nosso clivador, Júnior trouxe outro clivador e refizemos os conectores, após fazer os conectores o sinal de minia para menos 24, Ah pois isso colocamos na ONU e ela subiu normalmente.
+
+Foi utilizado
+120 metros de Drop
+3 APC 
+6 fixa fios
+
+José Ruy 

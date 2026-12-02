@@ -1,0 +1,11 @@
+Atendidos: Francisco 
+Diagnóstico: Instalação com Roteador 
+Procedimento: Chegamos no local, e cliente queria que colocasse os equipamentos no andar, puxamos do PS até a resistência. Tivemos que refazer o conector do PS 
+Equipe: Germano/
+Lohan 
+Material:
+03 RJ45 
+01 ROTEADOR C20
+01 FONTE 48w
+64M DE CABO UTP 
+08 FIXA FIO

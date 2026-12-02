@@ -1,0 +1,28 @@
+Atendidos: pelo cliente 
+
+Diagnóstico: Instalação com roteador 
+ 
+Procedimento: Chegando no local, fomos recebidos pelo cliente, puxamos da CTO até a residencia do cliente.
+
+INFORMAÇÕES PERTINENTES:
+NENUMA 
+
+Equipe:Mateus/Lohan
+
+Material instalado:   
+01-C20-4566
+01-ONU THINK-8207
+240M-drop 
+
+Informações da instalação: 
+CIRO-PP08
+EPON VSA & BELA VISTA 
+PORTA:04
+
+
+SSID:
+IKNET-5G_ESPAÇO GIRASSOL
+IKNET-2.4G_ESPAÇO GIRASSOL
+
+SENHA SSID:
+girassol2026

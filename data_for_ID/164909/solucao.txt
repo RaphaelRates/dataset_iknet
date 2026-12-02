@@ -1,0 +1,26 @@
+Atendidos: Damião 
+
+Diagnóstico: Instalação com ONT 
+ 
+Procedimento: Chegando no local, fomos recebidos pelo responsável da obra, puxamos da CTO até a residencia da cliente.
+
+INFORMAÇÕES PERTINENTES:
+Na residência a tubulação é subterrânea e muito difícil de passar o Drop 
+
+Equipe:Mateus/Lohan
+
+Material instalado:   
+01-ONT HW-8317
+M-drop
+
+Informações da instalação: 
+RAMAL:06
+CTO:01
+PORTA:04
+
+SSID:
+IKNET-5G_HUGO
+IKNET-2.4G_HUGO
+
+SENHA SSID:
+@Hugo2026

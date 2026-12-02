@@ -1,0 +1,20 @@
+Atendidos: 
+Diagnóstico: Instalação com ONT
+ 
+Procedimento: Chegando no local, fomos recebidos pelo CLIENTE  puxamos da CTO até a residencia da cliente.
+
+INFORMAÇÕES PERTINENTES: 
+
+Equipe:Mateus/LOHAN
+
+Material instalado:   
+01-ONT HW-(JA TINHA UMA NA RESIDÊNCIA JÁ)
+02-APC
+6-FIXA FIO
+250M-drop
+
+Informações da instalação: 
+RAMAL:01
+CTO:04
+PORTA:02
+
