@@ -1,0 +1,23 @@
+Laudo técnico / instalação 
+
+Ao chegar no endereço fomos recebidos pelo mesmo
+
+CTO que o cliente ficou conectado fica uma rua acima dele, foi um pouco complicado por no meio do percurso estava tendo obra da Enel então fizemos o serviços cautela para não atrapalhat o serviço deles e nem o nosso, desviamos das árvores passando o drol por outro percurso, depois âncoramos o drop no pontalete do cliente e levamos ele por cima das telhas até o último cômodo da casa que é o quarto. Casa é forrada, roteador ficou acima da tv fiz o conector e fui verificar o sinal e ele aferiu -15dbm. Depois puxamos um cabo LAN utp e do roteador principal até a sala da casa do cliente onde ele queria que ficasse o repetidor. Configuramao tudo e fizemos todos os testes nos aparelhos do cliente. 
+
+Documentação:
+CTO: 04
+R:04
+PORTA:08
+Etiqueta:0224033
+
+Utilizado:
+11 fixa fio
+2 conectores APC 
+2 conectores RJ 45 
+190metros de drop 
+34m de cabo LAN utp 
+1ont Huawei(9729)
+1 C20 (5106)
+
+Equipe:
+Lohan / Rafael

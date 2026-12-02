@@ -1,0 +1,20 @@
+FORAM ATENDIDOS POR:
+Israel Silva 
+
+CTO 01
+Ramal 11
+Porta 01
+Etq 0224041
+
+BAIRRO:
+Citrolândia 
+
+OBSERVAÇÕES:
+Chegamos no local e era a última casa da rua e a CTO mais próxima era a CTO 01 ramal 11 na viabilidade estava 80m, mas no final da instalação deu 189m de distância, passamos o drop e fixamos o equipamento e concluímos as configurações e fizemos os testes e está funcionando muito bem e chegando o contratado.
+Foi utilizado:
+01 ONT Huawei 
+189m de drop 
+02 conectores APC 
+06 fixa fios 
+
+Matias e Romão 

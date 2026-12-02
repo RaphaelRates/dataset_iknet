@@ -1,0 +1,7 @@
+FORAM ATENDIDOS POR:  A mesma 
+RAMAL:03
+CTO:01
+PORTA: 07
+ETIQUETA:0234347
+BAIRRO: Cirolandia 
+OBSERVAÇÕES: Poste da CTO fica de do outro lado da rua onde a cliente mora.  Cabo desce no segundo comodo da casa( cozinha). Usamos o cabo antigo de internet para usar como guia para direcionar o drop casa forrada. 

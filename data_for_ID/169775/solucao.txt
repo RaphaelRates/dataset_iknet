@@ -1,0 +1,21 @@
+Laudo técnico / instalação 
+
+Ao chegar no endereço fomos recebidos pelo mesmo
+
+Casa do fica de frente ao poste da CTO do outro lado da rua, então o drop foi âncora do poste da CTO direto pro pontalete do cliente, casa é forrada e o drop passa por baixo das telhas da varanda e entrar por dentro do forro, sai na sala e por trás da televisão , roteador ficou acima da tv do cliente. Fiz o APC e fui verificar o sinal e ele aferiu -15dbm.
+
+Documentação:
+Projeto Caldas 
+CTO: 08 
+R:04
+PORTA:07/15
+Etiqueta:0224038
+
+Utilizado:
+7 fixa fio
+2 conectores APC 
+50 metros de drop 
+1 ont Huawei(9765)
+
+Equipe:
+Lohan / Rafael

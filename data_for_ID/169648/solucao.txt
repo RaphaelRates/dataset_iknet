@@ -1,0 +1,20 @@
+Laudo técnico / reinstalação 
+
+Ao chegar no endereço fomos recebidos pela mesma 
+
+Cliente já tinha um drop passado então refizemos o conector do drop que entra dentro da casa da cliente, fui verificar o sinal e ele aferiu -16dbm. Casa da cliente é forrada, e o drop desce na sala da residência perto da porta, poste da CTO fica na esquina então o drop foi ancorado direto pro pontalete da cliente. 
+
+Documentação:
+CTO: 06
+R:11
+PORTA:02
+Etiqueta:0224040
+
+Utilizado:
+4 fixa fio
+1 conectores APC 
+0 metros de drop 
+Cliente já tinha uma ont Huawei(7660)
+
+Equipe:
+Lohan / Rafael

@@ -1,0 +1,7 @@
+FORAM ATENDIDOS POR: O mesmo 
+RAMAL:01
+PORTA:01
+CTO:07 do PROJETO Alto do Rosário 
+ETIQUETA:0224003
+BAIRRO:Alto do Rosário 
+OBSERVAÇÕES: CTO não fica muito distante da casa do cliente então puxamos da ancoragem do poste da CTO até o pontalete da casa do cliente. Cliente quis que o drop descesse no final da casa perto da geladeira. Casa não é forrada. Drop passa por cima das telhas, configurações e deixamos tudo nos padrões. 

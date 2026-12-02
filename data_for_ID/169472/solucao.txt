@@ -1,0 +1,6 @@
+FORAM ATENDIDOS POR: Zenilda 
+RAMAL:01
+CTO:01
+PORTA:1
+BAIRRO: Alto do Rosário 
+OBSERVAÇÕES: cabo rompido por um caminhão, deixamos o cabo mais alto

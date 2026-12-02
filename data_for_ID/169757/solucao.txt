@@ -1,0 +1,12 @@
+FORAM ATENDIDOS POR: O mesmo 
+Reinstalação. 
+RAMAL:08
+CTO:02
+PORTA:06
+ETIQUETA:0224039
+BAIRRO: CENTRO 
+OBSERVAÇÕES: cliente já tinha uma ont, então só puxamos o cabo da CTO até o pontalete da casa do cliente, como a casa está em reforma o cabo ficou passando por cima do muro até o último como da casa. Mais o último comodo já estava forrada. Então passamos o cabo por cima das telhas e descemos ele por dentro do forro até a parede onde está o roteador,  feito os testes de conexão e tudo ficou nos padrões. 
+Rafael e Lohan
+75m de drop
+2 conectores APC 
+3 fixa fio 

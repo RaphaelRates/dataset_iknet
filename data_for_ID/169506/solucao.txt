@@ -1,0 +1,17 @@
+FORAM ATENDIDOS POR: A mesma 
+RAMAL:00
+CTO:00
+PORTA:05
+ETIQUETA:0224001
+BAIRRO: Alto da alegria 
+OBSERVAÇÕES:Laudo técnico / instalaçã9
+
+Ao chegar na casa do cliente ele já tinha planejado a tubulação onde o drop da internet ia passar. Então âncoramos o cabo drop no pontalete da casa da cliente e passa o drop pelo lado da casa da cliente. Em seguida colocamos o drop pela lateral do final da casa passamos por baixo das telhas e em seguida colocamos dentro da tubulação a onde o roteador ia ficar.( Único problema é que a fibra desce na tubulação e sai dentro da caixa geral de energia, foi por opção do cliente passar por lá). Então instalamos o roteador 3 finalizamos com as configurações. 
+
+Utilizado:
+2 conectores APC 
+105 de drop
+11 Fixa fio
+
+Equipe:
+Lohan / Rafael

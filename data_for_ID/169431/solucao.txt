@@ -1,0 +1,16 @@
+FORAM ATENDIDOS POR: A mesma
+RAMAL: 16
+CTO: 5
+Porta: 5
+ETIQUETA: 0227549
+BAIRRO: São Miguel 
+Material usado:
+396m de drop
+02 conectores APC 
+05 fixa fio 
+01 ONT (p. 9743)
+
+Equipe:
+Romão/Danilo/ Luan 
+
+OBSERVAÇÕES:

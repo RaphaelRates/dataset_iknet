@@ -1,0 +1,10 @@
+Instalação a rádio realizada com sucesso, fomos recebidos por Marcia e realizamos a instalação da mesma já fixamos o rádio e os equipamentos e configuramos ambos, por enquanto que não havia sido concluído o PAP da cliente a gente conectou no transmissor do prourb 02 com sinal de -67dbm, pois falta resolver o problema de ligar um rabicho no sistema de energia da torre para conseguir ligar o rádio para o ponto a ponto, mas a cliente está online por enquanto e a mesma foi informada que seria concluído o ponto a ponto para aumentar a velocidade dela para 125mb.
+Foi utilizado:
+01 C20 
+01 Air grid 
+04 buchas 
+04 parafusos 
+15m de cabo UTP 
+02 conectores RJ45 
+08 fixa fios 
+Matias e Romão 

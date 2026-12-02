@@ -1,0 +1,20 @@
+Laudo técnico / reinstalação 
+
+Ao chegar no endereço fomos recebidos pela mesma
+
+O drop foi ancorado no poste da CTO,  depois é ancorado no outro poste que fica em direção a casa da cliente, e depois puxado direto por pontalete da casa da cliente casa é forrada e o cabo passa por cima das telhas da cliente e desce no 4° cômodo da casa (quarto). Fui verificar o sinal e ele aferiu -17 dbm.
+
+Documentação:
+CTO: 07
+R:08
+PORTA:06
+Etiqueta:0224007
+
+Utilizado:
+0 fixa fio(usei fita dupla face)
+2 conectores APC 
+84 metros de drop 
+Cliente já tinha uma ont Huawei(2425)
+
+Equipe:
+Lohan / Rafael

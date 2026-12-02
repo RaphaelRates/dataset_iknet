@@ -1,0 +1,7 @@
+FORAM ATENDIDOS POR: Eulina secretaria do posto de saude
+RAMAL:02
+CTO:02
+PORTAL:08
+ETIQUETA:0224013
+BAIRRO: Barro vermelho 
+OBSERVAÇÕES: drop ancorado no posto da CTO depois segue e é ancorado na torre da IKNE, e depois segue para o pontalete do poste de saúde passa por cima das telhas e descer por dentro do conduíte que sua na recepção junto dos outros cabos. Depois sobe fixado na parede em direção a caixa que o roteador ficou por opção do cliente. Configurado com o PPPoE do cliente e tudo ficou nos padrões. 

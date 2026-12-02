@@ -1,0 +1,7 @@
+FORAM ATENDIDOS POR: Cicero 
+RAMAL:03
+CTO: 04 
+ETIQUETA:0224022
+BAIRRO: Alto da alegria 
+OBSERVAÇÕES:
+Na cto o sinal em todas as portas está -23.67, futuramente realizar manutenção.

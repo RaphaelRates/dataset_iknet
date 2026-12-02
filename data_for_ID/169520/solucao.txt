@@ -1,0 +1,21 @@
+Laudo técnico / instalação 
+
+Ao chegar no endereço fomos recebidos pela mesma
+
+O drop foi ancorado no poste da CTO no meio do percurso para o outro poste ele passa por uma árvore grande, depois é ancorado no poste e puxado direto para o pontalete da casa da cliente casa não é forrada e o cabo passa por cima das telhas da cliente e desce no terceiro cômodo da casa (quarto). Fui verificar o sinal e ele aferiu menos 42 dbm, devido o conector da CTO ter quebrado a fibra. Então foi refeito o conector da casa da cliente e a da CTO só assim o sinal aferiu -23dbm. 
+
+Documentação:
+CTO: híbrida
+PORTA:02
+Etiqueta:0224006
+
+Utilizado:
+6 fixa fio 
+4 conectores APC 
+85 metros de drop 
+1 ONU think(5721)
+1 C20(5552)
+1 fonte de 9v(9385)
+
+Equipe:
+Lohan / Rafael

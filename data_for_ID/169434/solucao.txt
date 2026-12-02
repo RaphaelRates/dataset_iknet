@@ -1,0 +1,6 @@
+FORAM ATENDIDOS POR:Daylane 
+RAMAL:06
+CTO:08
+ETIQUETA:0234375
+BAIRRO: Rosario 
+OBSERVAÇÕES: Cabo rompido, colocamos emenda, sinal chegando -17dbm, padrão. Realizamos testes em todos os computadores do sistema da secretaria e funcionando perfeitamente.

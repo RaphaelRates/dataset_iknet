@@ -1,0 +1,3 @@
+realizar instalação na expocariri, ponto do credenciamento.
+Realizado a instalação do ponto do credenciamento, puxamos o drop e passamos até o stand de credenciamento e instalamos a ONT HUAWEI e deixamos 06 cabos UTP com os conectores no jeito para que na parte da tarde a gente levasse um switch para conseguir cabear os 06 notebooks que estariam no local do credenciamento, na parte da tarde a gente levou o switch e instalamos no local e deixamos o wi-fi do credenciamento funcionando e todos os notebooks cabeados e funcionando também, tudo testado e funcionando.
+Matias e Artur 

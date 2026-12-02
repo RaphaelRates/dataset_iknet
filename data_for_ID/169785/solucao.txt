@@ -1,0 +1,7 @@
+FORAM ATENDIDOS POR:a mesma 
+BAIRRO: Bela vista 
+OBSERVAÇÕES:Etiqueta 0233092
+R1-CTO7
+Porta 06
+Cliente já tinha um cabo passado que era dela msm, o que aconteceu é que ela tinha se mudado pra outra casa e depois voltou pra esse endereço. Então instalamos o roteador novamente e refizemos o conector da casa da cliente, fomos verificar o conector da CTO e estava tudo ok. Verificamos tbm o sinal e ele aferiu -17dbm. 
+Lohan Rafael 

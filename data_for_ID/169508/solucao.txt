@@ -1,0 +1,7 @@
+FORAM ATENDIDOS POR:o mesmo 
+RAMAL:00
+CTO:00
+ETIQUETA:0224011
+PORTA:02
+BAIRRO: Jardim dos ipês 
+OBSERVAÇÕES: viabilidade da instalação estava com a metragem errada de 40 m sendo que na hora que a gente foi fazer a instalação deu 250 m, casa do cliente é forrada a parte do térreo só que o roteador por opção do cliente ficou no alpendre da casa no percurso do drop ele passa por uma árvore média, usamos um conector RJ 45 para fazer a ponta de um dos cabo de rede das câmeras. Patrimônio da UnP não ficou muito visível nos anexos mas o patrimônio é(9744)

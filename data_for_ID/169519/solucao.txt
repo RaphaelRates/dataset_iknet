@@ -1,0 +1,14 @@
+Instalação a rádio realizada com sucesso.
+Chegando no local havia duas pessoas trabalhando na residência como pedreiros de nome Luiz e Romário acompanharam a instalação, a vista estava limpa para o transmissor do prourbe e conectamos o rádio no transmissor IKNET_PROURBE_02 com sinal de -63/-64dbm, fizemos os testes e configuramos o rádio e o roteador, e fixamos o roteador no muro da cliente onde pegava a melhor visagem dos transmissores, e fixamos o roteador onde a cliente pediu, feitos os testes e funcionando normalmente.
+
+Foi utilizado:
+01 Air GRID
+01 TP-Link 840N
+01 fonte do roteador 
+15m de cabo UTP 
+02 conectores RJ45 
+08 fixa fios 
+04 buchas
+04 parafusos 
+
+Matias e Romão

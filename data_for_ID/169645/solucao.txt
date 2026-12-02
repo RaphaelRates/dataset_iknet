@@ -1,0 +1,16 @@
+FORAM ATENDIDOS POR:
+Kamila
+
+CTO 08 
+Ramal 01 
+Porta 02
+Etq 0234314
+
+BAIRRO:
+Estrela
+
+OBSERVAÇÕES:
+Instalação rápida, pois do poste da CTO já ia direto pra residência do cliente, mas ao fazer o conector interno o sinal ficou -22dbm, e quando Yan verificou o outro cliente conectado na CTO também está com sinal alto, então a CTO está com o sinal em média de -22dbm, mas a cliente está online e os testes foram realizados e está chegando o contratado.
+
+EQUIPE:
+Matias e Romão 
