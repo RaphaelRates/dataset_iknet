@@ -1,0 +1,8 @@
+FORAM ATENDIDOS POR:pela mesma 
+RAMAL:
+CTO:
+ETIQUETA:
+BAIRRO: buriti
+OBSERVAÇÕES: ao chegarmos na casa do cliente já fomos passar o cabo utp,pois na fibra todas portas estavam lotadas e nosso celular descarregou para fazer a conferência,passamos o cabo utp CTO em frente passamos o cabo para dentro,acessamos O C20 configuramos por completo testes ok conexão ok,cliente conectada.
+
+Gabriel e lohan

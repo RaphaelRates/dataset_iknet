@@ -1,0 +1,8 @@
+FORAM ATENDIDOS POR:enzo filho da cliente 
+RAMAL:01
+CTO: 06
+ETIQUETA: 0228386 porta 2
+BAIRRO: sítio taquari 
+OBSERVAÇÕES: Ao chegarmos à residência do cliente, verificamos que o drop já se encontrava passado. Entretanto, não foi possível realizar os procedimentos imediatamente, pois não havia ninguém na residência. Aguardamos a chegada do cliente para então dar continuidade ao atendimento.Após a chegada do cliente, realizamos a verificação do sinal na ponta do drop que estava dentro da residência, sendo identificado inicialmente um nível de -26 dBm. Foi realizada a refação da ponta, após o procedimento o sinal passou para -22 dBm.Em seguida, deslocamo-nos até a CTO para realizar a conferência e documentação do sinal. Em contato com Yan, foi informado que o sinal de saída da CTO estava em -19 dBm e que o nível de sinal chegando à ONT estava em -23 dBm. Diante disso, realizamos a refação da ponta na CTO, obtendo após o procedimento um sinal de -16 dBm.Após os ajustes, foram realizados os testes de funcionamento, sendo constatado que a conexão estava operando normalmente. Testes OK, conexão OK, cliente conectado.
+
+Gabriel e lohan

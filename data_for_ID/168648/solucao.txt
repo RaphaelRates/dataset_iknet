@@ -1,0 +1,18 @@
+ATENDIDO: José Elias
+
+DIAGNÓSTICO: Cabo rompido.
+
+PROCEDIMENTO REALIZADO:
+A equipe realizou diversas tentativas para identificar o ponto do rompimento, incluindo a descida do cabo para inspeção, utilização de lanterna e verificação de toda a extensão. Também foram refeitos os conectores da emenda e da CTO, porém o problema persistiu.
+
+Diante disso, optamos pela passagem de um cabo novo. Foi necessário subir em um telhado de grande extensão para realizar o procedimento e efetuar a emenda. Após a emenda, o sinal permaneceu elevado, indicando a possibilidade de o cabo estar atenuado em algum ponto dentro da residência.
+
+Não foi possível realizar os testes finais, pois o responsável que acompanhava a equipe não possuía a senha necessária para acesso.
+Rede é utilizada apenas para o funcionamento de uma máquina 
+
+EQUIPE: Germano/Henrique
+
+MATERIAL UTILIZADO:
+
+*182 de Drop
+* 07 conectores APC

@@ -1,0 +1,7 @@
+A EQUIPE FOI ATENDIDA POR: A mesma  
+QUAL FOI O DIAGNÓSTICO EVIDENCIADO? Instalação(cabo LAN)
+QUAL FOI O PROCEDIMENTO DE CORREÇÃO EFETUADO? Puxamos o cabo LAN até a casa da cliente, resetamos e reconfiguramos o C20 fizemos o teste e a conexão do cliente normalizou 
+QUEM FAZIA PARTE DA EQUIPE? Rafael e Lohan 
+QUAIS MATERIAIS FORAM UTILIZADOS?2 conectores RJ 45, 79 metros de cabo LAN utp e 6 fixa fio. 
+OBSERVAÇÕES PERTINENTES PARA FUTURAS VISITAS: entramos em contato com o Yan porque a internet não tinha subido então ele iniciou e tudo voltou ao normal. 
+

@@ -1,0 +1,7 @@
+FORAM ATENDIDOS POR: A mesma 
+RAMAL:03
+CTO:08
+Porta:07
+ETIQUETA:0227512
+BAIRRO:cnsf
+OBSERVAÇÕES:na primeira configuração não tinha dado certo o teste de ipv6, ai removidos a interface e refizemos novamente só assim o teste normalizou 

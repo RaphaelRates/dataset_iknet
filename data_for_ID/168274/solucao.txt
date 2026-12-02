@@ -1,0 +1,19 @@
+FORAM ATENDIDOS POR:
+RAMAL:
+CTO:
+ETIQUETA:0230056 0230055 porta 7,8,9
+BAIRRO: parque 
+OBSERVAÇÕES: lancei o que foi usado no dia da instalação no parque,foram três pontos 
+IKNET-MOTOR-HOME-01
+IKNET-5G-MOTOR-HOME-01
+nitro@circo123
+
+IKNET-ALIMENTACAO
+IKNET-5G-ALIMENTACAO
+nitro@circo123
+
+
+IKNET-MOTOR-HOME-02
+IKNET-5G-MOTOR-HOME-02
+nitro@circo123
+

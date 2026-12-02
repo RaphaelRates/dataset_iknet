@@ -1,0 +1,7 @@
+FORAM ATENDIDOS POR:  a mesma 
+RAMAL: 07
+CTO:04
+ETIQUETA0227514
+PORTA: 07
+BAIRRO:barro branco 
+OBSERVAÇÕES: sim ele já tinha um drop passado então só refizemos os conectores. Nos anexos não tem foto de teste de banda e nem IPv6 pq a internet da cliente não tinha subido porque ela ainda não tinha efetuado o pagamento. Mas deixamos tudo nos padrões e a ont configurada. 

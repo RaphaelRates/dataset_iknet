@@ -1,0 +1,15 @@
+FORAM ATENDIDOS POR:
+Ivanildo Lopes 
+
+RAMAL: 08
+CTO: 07
+PORTA: 07
+ETIQUETA: 079194
+BAIRRO: 
+Cabeceiras 
+
+OBSERVAÇÕES:
+Na residência já havia dois drops dos antigos moradores, um drop era da agility e o outro da iknet, só que o da iknet estava em cima da casa, então subimos no telhado e passamos o drop para o local onde ficaria o equipamento, após passar o cabo para dentro da residência a gente fez o conector e foi verificar onde estava conectado e estava conectado na CTO informada a cima, após isso fixamos a ONT Huawei onde o cliente pediu e terminamos de configurar após o provisionamento.
+
+EQUIPE:
+Matias e Artur 

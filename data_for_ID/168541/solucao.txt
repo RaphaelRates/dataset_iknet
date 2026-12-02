@@ -1,0 +1,8 @@
+FORAM ATENDIDOS POR:pela mesma
+RAMAL:01
+CTO: 05
+ETIQUETA: 0228400
+BAIRRO: sitio brejinho
+OBSERVAÇÕES: chegamos na cliente e já identificamos que o drop estava rompido e então já fomos passar outro passamos,e conectamos no 840,não foi possível ver o sinal pois o nosso power meet nao foi encontrado com as pilhas,configurações ficaram as mesma tudo ok testes ok,cliente online
+
+Gabriel e alisson

@@ -1,0 +1,7 @@
+FORAM ATENDIDOS POR: Camila( vizinha da cliente)
+RAMAL:03
+CTO:02
+PORTA:08
+ETIQUETA:0227537
+BAIRRO: Caldas 
+OBSERVAÇÕES: cliente já tinha um cabo passado então refizemos os conectores e a conexão do cliente normalizou 

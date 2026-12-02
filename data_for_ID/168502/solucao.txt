@@ -1,0 +1,2 @@
+FORAM ATENDIDOS POR: José(funcionário)
+OBSERVAÇÕES: fizemos a troca do roteador 840 por um C20 do cabo LAN que saia do suíte, foi resetado e reconfigurado o C20 com ponto principal e com o login que estava na OS reliazamos a troca do cabo LAN que saia do C20 para o 840 que fica na portaria como repetidor e também reconfiguramso ele e a conexão do cliente normalizou. 

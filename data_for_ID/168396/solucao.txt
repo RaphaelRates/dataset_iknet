@@ -1,0 +1,8 @@
+FORAM ATENDIDOS POR:pela mesma
+RAMAL:
+CTO:
+ETIQUETA:
+BAIRRO: popular
+OBSERVAÇÕES: chegamos na cliente já vamos passar o cabo UTP, passamos o cabo emenda mus na fibra da giga +, fizemos como guia passamos o cabo para dentro e fizemos a ponta do cabo, após isso o cabo estava caindo diversas vezes então puxamos a sobra que tinha em cima refizemos novamente e subiu normalmente,cliente tinha um 840 e uma ONU datacom,mais não estava no comodato do cliente,lancei apenas a fonte,conexão ok testes ok
+
+Gabriel e lohan

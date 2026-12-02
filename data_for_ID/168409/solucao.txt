@@ -1,0 +1,7 @@
+A EQUIPE FOI ATENDIDA POR: A mesma 
+QUAL FOI O DIAGNÓSTICO EVIDENCIADO? Reinstalação 
+QUAL FOI O PROCEDIMENTO DE CORREÇÃO EFETUADO? Foi feita a instalação a cabo, reconfigurado o roteador e a conexão do cliente voltou normalmente 
+QUEM FAZIA PARTE DA EQUIPE? Rafael e Lohan 
+QUAIS MATERIAIS FORAM UTILIZADOS? 8 fixa fio, 2 conectores APC e 45 metros de cabo LAN utp 
+OBSERVAÇÕES PERTINENTES PARA FUTURAS VISITAS: nenhuma 
+

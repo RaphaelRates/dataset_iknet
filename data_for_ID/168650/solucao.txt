@@ -1,0 +1,8 @@
+FORAM ATENDIDOS POR: A mesma 
+OBSERVAÇÕES: Quem fazia Parte da equipe: Rafael & Lohan
+Conectada na cto 05 do ramal 04 sem a etiqueta, porta 08, usamos 50m de cabo drop, 2 conectores, 2 fixa fio, uma ont Nokia 
+Percurso da passagem do drop foi tranquila por que a CTO não era muito longe 
+Da hora que mandei para provisionamento até ser provisionada foi 10 mnts.
+nome do wifi: IKNET_DASDORES
+senha: D@sdores26
+cliente pediu para instalar equipamento na sala/cozinha 

@@ -1,0 +1,6 @@
+FORAM ATENDIDOS POR: O mesmo 
+RAMAL:11
+CTO:01
+Porta: 04
+BAIRRO: Alto da Alegria 
+OBSERVAÇÕES: nenhuma 

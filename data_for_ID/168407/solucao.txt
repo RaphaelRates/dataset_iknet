@@ -1,0 +1,7 @@
+FORAM ATENDIDOS POR:
+RAMAL:07
+CTO:05
+Porta: 16
+ETIQUETA: não tínhamos Etiqueta no estoque 
+BAIRRO: cabeceiras 
+OBSERVAÇÕES:

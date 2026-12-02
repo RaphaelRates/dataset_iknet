@@ -1,0 +1,6 @@
+FORAM ATENDIDOS POR: Tiago 
+RAMAL: 01
+CTO: 01 
+Porta: 06
+BAIRRO: Avenida Leão Sampaio 
+OBSERVAÇÕES: Estrutura antiga, dificuldade para passar o cabo.

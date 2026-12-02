@@ -1,0 +1,14 @@
+Ao chegar fomos recebidos pela Natália, a mesma acompanhou todo o procedimento, após analisarmos percebemos que já havia um rádio no local, então instalamos um roteador e fomos verificar o rádio, após conseguirmos acessar o rádio vimos que estava com sinal alto, então realinhamos o mesmo para o mcmv_02 e o sinal ficou de -64/66dBm.
+
+Deixamos o rádio em houter como já estava configurado. 
+Senha de acesso ao radio:
+
+iknet 
+ikclienteik
+
+Mateus/Henrique 
+
+
+MATEIRAL USADO:
+01-TPLINK-840
+04 FIXA fio reutilizado 

@@ -1,0 +1,8 @@
+FORAM ATENDIDOS POR:pela mesma
+RAMAL: 15
+CTO: 05
+ETIQUETA: 0228385 porta 4
+BAIRRO: sitio bulandeira 
+OBSERVAÇÕES: Ao chegarmos ao endereço do cliente, iniciamos os procedimentos para realização da instalação, começando pela passagem do cabo drop. O percurso apresentou-se aparentemente tranquilo, sendo que o poste de atendimento encontrava-se próximo à residência, facilitando o lançamento do cabo até o imóvel.Após a passagem do drop, realizamos a condução do cabo para o interior da residência e, durante os procedimentos de conexão, identificamos que o sinal estava apresentando nível elevado. Diante disso, foram realizadas novas terminações nas pontas do cabo, tanto no lado do roteador quanto na CTO, porém, mesmo após o procedimento, o sinal permanecia sem normalização.Após uma nova verificação de toda a conexão, identificamos que o problema estava relacionado ao encaixe inadequado do conector. Foi realizado o correto encaixe e fixação da conexão, normalizando imediatamente o sinal. Em seguida, o cliente subiu normalmente na rede.Foram realizados testes de funcionamento e conectividade, apresentando resultados satisfatórios. Testes OK, conexão OK e cliente conectado e navegando normalmente.
+
+Gabriel e lohan

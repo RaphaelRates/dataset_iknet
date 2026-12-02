@@ -1,0 +1,6 @@
+FORAM ATENDIDOS POR: Esposa do cliente 
+RAMAL: 03
+CTO:08
+ETIQUETA:0227513
+BAIRRO:caldas 
+OBSERVAÇÕES: nos anexos não tem foto do teste de IPV6 e nem do teste de banda pq não consegui terminar o serviço no dia da instalação porque faltou energia 

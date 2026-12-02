@@ -1,0 +1,7 @@
+FORAM ATENDIDOS POR: Antônio( funcionário)
+RAMAL:01
+CTO:03
+PORTA :06
+ETIQUETA:0227533
+BAIRRO: distrito do Caldas 
+OBSERVAÇÕES: nenhuma 

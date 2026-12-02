@@ -1,0 +1,8 @@
+FORAM ATENDIDOS POR:pela mesma
+RAMAL: 04
+CTO: 02
+ETIQUETA: 0228384
+BAIRRO: bairro vernelho 
+OBSERVAÇÕES: Ao chegarmos à residência do cliente, iniciamos a passagem do cabo Drop. Durante o percurso, foi necessário solicitar autorização aos moradores para acessar alguns terrenos, pois os postes estavam localizados dentro das propriedades. Também foi necessário transpor alguns muros para conseguir realizar o lançamento do cabo. O serviço apresentou maior grau de dificuldade devido à presença de diversas árvores ao longo do trajeto, tornando a passagem bastante trabalhosa.Para facilitar o lançamento do cabo, realizamos uma emenda com o Drop da Giga+, utilizando-o como guia para a passagem até o interior da residência. Após a passagem, acessamos a ONT e realizamos toda a configuração necessária. Foram realizados testes de conexão, todos apresentando resultados satisfatórios. Conexão normalizada e cliente conectado.
+
+Gabriel e lohan

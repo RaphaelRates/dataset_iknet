@@ -1,0 +1,3 @@
+FORAM ATENDIDOS POR:  a mesma 
+BAIRRO: Rosário 
+OBSERVAÇÕES: fizemos a instalação a cabo LAN utp, foi resetado e reconfigurado o roteador com o ppoe do cliente. 

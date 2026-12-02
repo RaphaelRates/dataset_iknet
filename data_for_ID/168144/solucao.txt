@@ -1,0 +1,8 @@
+FORAM ATENDIDOS POR:pela mesma
+RAMAL: 09
+CTO: 02
+ETIQUETA: 0228383
+BAIRRO: alto da alegria
+OBSERVAÇÕES: Ao chegarmos à residência da cliente, verificamos que a CTO estava localizada ao lado da residência. Iniciamos a passagem do cabo drop, realizando a organização da CTO conforme o padrão da IKNET. Durante o percurso, foi necessário realizar o desvio de uma árvore, utilizando a vara de manobra para posicionar e liberar o cabo adequadamente.Após a passagem, conduzimos o drop para o interior da residência e realizamos o acesso à ONT, efetuando toda a configuração necessária. Foram realizados testes de funcionamento, todos com resultado satisfatório. Conexão OK, cliente conectada e serviço funcionando normalmente.
+
+Gabriel e Lohan 

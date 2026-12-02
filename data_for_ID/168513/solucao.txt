@@ -1,0 +1,12 @@
+Ao chegarmos ao endereço informado, fomos comunicados de que a cliente já possuía vínculo com a empresa, porém havia realizado o cancelamento do serviço e os equipamentos não tinham sido recolhidos. Foi aberta uma nova ordem de serviço em nome da titular, mãe da cliente, para realizar a instalação na residência ao lado, pertencente à mãe.Iniciamos o procedimento de reinstalação, porém enfrentamos dificuldades para acessar o rádio, devido às condições da área de instalação, e o equipamento não estava atualizando o firmware corretamente. Após algumas tentativas, conseguimos realizar a atualização e prosseguir com a configuração. Mantivemos o mesmo nome e a mesma senha da rede Wi-Fi utilizados anteriormente, conforme solicitado.Em seguida, realizamos a fixação do rádio na parede e verificamos o sinal, que ficou em -56 dBm. Após os procedimentos, constatamos que a cliente ficou on-line, com os testes realizados com sucesso e a conexão funcionando normalmente.
+
+Dados de acesso ao rádio:
+
+* Usuário: Admin
+* Senha: iknet0937
+
+Status final: Cliente on-line, sinal estabilizado, testes OK e conexão OK.
+
+O.S FINALIZADA NO DIA ANTERIOR POIS PRECISARIA ACEITAR A REQUISIÇÃO QUE PEDRO NÃO TERIA CONCLUÍDO E O MESMO NÃO ESTAVA MAIS LÁ.
+
+Gabriel e alisson
