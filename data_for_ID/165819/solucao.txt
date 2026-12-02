@@ -1,0 +1,29 @@
+Atendidos: CLIENTE 
+
+Diagnóstico: reinstalação
+ 
+Procedimento: Chegando no local, fomos recebidos pela cliente, decidumos puxar da CTO até a residencia do cliente.
+
+INFORMAÇÕES PERTINENTES:
+ O roteador não está com acesso remoto ativado, e a ONU está grudada no roteador com fita dupla face, podendo ocasionar superaquecimento no roteador ou na ONU. (Não foi permitido mudar o equipamento, também foi pedido para deixar pra resolver o problema do acesso remoto depois.)
+
+Equipe:Mateus/RUY
+
+Material instalado:   
+144M-drop
+02-APC
+02-fixa fio
+
+Informações da instalação: 
+
+Ramal:01
+CTO:07
+Porta: não sei qual a porta 
+Etiqueta:02330092
+
+SSID:
+Iknet10897k
+
+
+SENHA SSID:
+cordeiro0624

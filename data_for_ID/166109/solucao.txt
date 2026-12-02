@@ -1,0 +1,16 @@
+FORAM ATENDIDOS POR: A mesma 
+Realizado mudança de endereço e de tecnologia de Cabo para rádio.. 
+Cliente conectado na IKNET_PROURBE_01
+SINAL: -59dBm
+Material usado:
+01 rádio lite beam
+15m de Cabo UTP 
+02 RJ45
+04 parafusos
+04 buchas
+01 cano de 3m
+02 suporte de cano.
+BAIRRO:Alto da seriema
+OBSERVAÇÕES:
+Foi usado o mesmo roteador. Nem o roteador nem a fonte de 48v estava nos comodato a da cliente. Foi recolhido a fonte de 48v.
+Quem fez parte da equipe? Romão/Lucas 

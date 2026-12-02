@@ -1,0 +1,15 @@
+FORAM ATENDIDOS POR:pela mesma 
+RAMAL: 02
+CTO: 07
+ETIQUETA: 0233061
+BAIRRO: loteamento gondim
+OBSERVAÇÕES: Chegando no cliente e então fomos passar o drop para o cliente,mais a cliente nos pediu também para deixar um cabo passado para um repetidor que ela iria colocar onde ela irá trabalhar então, passamos 73m de canto drop,e 20m de cabo utp para onde irá ficar o roteador,acessamo a ONT P.(8267) e configuramos por completo,deixamos tudo conectado e deixamos a senha em anexos.
+ver anexos.
+
+Materiais usados 
+03 APCS 
+73 cabo drop
+20 cabo utp
+02 RJ45 
+
+Gabriel e Lohan 

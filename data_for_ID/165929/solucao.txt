@@ -1,0 +1,12 @@
+FORAM ATENDIDOS POR: pela mesma
+RAMAL: 03
+CTO: 01
+ETIQUETA:0233073
+BAIRRO: José Barreto Sampaio,loteamento gondim
+OBSERVAÇÕES: chegamos na residência da cliente e percebemos que a CTO era em frente sua casa,então passamos o drop para dentro da casa da cliente,mais tivemos um pouco de dificuldade, pois o drop ficou por dentro do conduíte,a cliente mesmo falou que podíamos passar pelo conduíte,acessamos o roteador e configuramos por completo,fizemos os testes,e deixamos os dispositivos  conectados,conexão ok e cliente satisfeito
+
+Material usado 
+03 APC,80m de cabo drop pois deixamos sobra em cima,08 fixa fio
+
+Gabriel e Lohan 
+Senha em anexos 

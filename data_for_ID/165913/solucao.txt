@@ -1,0 +1,8 @@
+FORAM ATENDIDOS POR: pelo mesmo
+RAMAL: 12
+CTO: 01
+ETIQUETA: 0233076
+BAIRRO: beira brejo 
+OBSERVAÇÕES: chegamos e fomos passar o drop de uma distância bastante grande,e tínhamos que ser rápido pois a passagem era mesmo de ônibus,e então fomos rápido passamos o drop,acessamos o roteador e configuramos mais não tinha dado certo pois o provisionamento ficou errado,resetamos trocamos de roteador e configuramos e deu certo.
+
+Gabriel e Lohan 

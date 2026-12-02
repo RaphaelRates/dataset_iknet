@@ -1,0 +1,11 @@
+FORAM ATENDIDOS POR:pela mesma 
+RAMAL: 02
+CTO: 07
+ETIQUETA:0233062
+BAIRRO: sitio brejinho 
+OBSERVAÇÕES: chegamos no cliente e fomos passar o drop,a CTO era esplitada,sinal ficou -22dBm,a CTO era quase ao lado,percursso bom,CTO estava cm todas as portas estavam sendo utilizadas,ligamos para yan e tinha cliente que já estava desativado,colocamos e passamos o drop,colocamos o C20 e uma THINK, acessamos e configuramos por completo,cliente satisfeita,conexão ok
+
+Senha
+ M@ria2004
+
+Gabriel e Lohan 

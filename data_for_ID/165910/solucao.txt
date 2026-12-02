@@ -1,0 +1,12 @@
+FORAM ATENDIDOS POR: edson
+RAMAL: 01
+CTO: 08
+ETIQUETA: 0233078
+BAIRRO: cirolandia 
+OBSERVAÇÕES: chegamos no cliente e fomos passar o drop,de 50m,um dia anterior tínhamos passado um cabo mais o ps estava desconectada,cor veio e fez a expansão,acessamos o roteador e configuramos por completo,conectamos todos os dispositivos,conexão ok tudo ok
+Senha em anexos
+
+Materiais usados 
+01 fixa fio
+50m de cabo drop 
+ONT HUAWEI P.(3114)

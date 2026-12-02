@@ -1,0 +1,9 @@
+Atendidos:Valéria 
+Diagnóstico:Instalação 
+Procedimento: Chegamos no local, e analisamos onde a cliente iria querer o equipamento, começamos a puxar o DROP dA CTO ATÉ A RESIDÊNCIA, livros de uma arvores e passamos o cabo até onde a cliente queria os equipamentos. 
+EQUIPE:Germano/Kayo 
+Material: 
+01 ONT HUAWEI 
+60M de Drop 
+04 FIXA FIO 
+02 APC 

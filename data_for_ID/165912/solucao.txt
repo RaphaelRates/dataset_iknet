@@ -1,0 +1,12 @@
+FORAM ATENDIDOS POR: francilene
+RAMAL: 06
+CTO: 03
+ETIQUETA:086788
+BAIRRO: centro rua do video 
+OBSERVAÇÕES: chegamos no cliente e percebemos que tinha um drop passado,pois o roteador anterior era da iknet,então colocamos a lanterna e fomos identificar na CTO,vimos que estava tudo ok,colocamos a ONT P.(7660),acessamos e configuramos por completo,conectamos nos dispositivos,conexão ok, foi recolhido o C20,mais na o.s,tinha uma ONT HUAWEI,mais foi recolhido um c20,adicionei aqui estava no meu almoxarifado e não recolhi o ONT, só o c20, cliente satisfeita 
+
+Materiais usado
+03 fixa fio
+02 APCS 
+
+Gabriel e Lohan 

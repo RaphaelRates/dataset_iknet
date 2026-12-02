@@ -1,0 +1,6 @@
+FORAM ATENDIDOS POR: fomos atendidos primeiro por Ana filha do vizinho, pois só tinha uma menor na residência, logo após o dona da residência seu Antônio chegou e nos atendeu até o final da visita. 
+RAMAL: 1
+CTO: 3
+ETIQUETA: 097877
+BAIRRO: brejinho 
+OBSERVAÇÕES: sinal no cliente estava -30dBm e o drop tinha um adaptador óptico com protetor. Então removemos o adaptador óptico e passamos outro drop completo pois a metragem foi de apenas 115m
