@@ -1,0 +1,8 @@
+FORAM ATENDIDOS POR:pela mesma
+RAMAL:02
+CTO:08
+ETIQUETA: porta 3
+BAIRRO: alto da alegria 
+OBSERVAÇÕES: chegamos no cliente e já fomos passar o drop a CTO era em frente,estávamos sem etiqueta para documentar o cliente,foi passado pra Rodrigo,passamos o drop e tinha um da brisa já passado onde a cliente iria querer o roteador emendamos e fizemos de guia,passamos o drop pra dentro fizemos a ponta sinal -16dBm,travessia tranquila de se fazer,testes ok conexão ok cliente online 
+
+Gabriel e Henrique 
