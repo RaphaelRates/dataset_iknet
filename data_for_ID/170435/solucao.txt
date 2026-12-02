@@ -1,0 +1,7 @@
+FORAM ATENDIDOS POR: Icleia(sogra da cliente)
+RAMAL:06
+CTO:02
+PORTA:01
+ETIQUETA:0224076
+BAIRRO: CIROLANDIA 
+OBSERVAÇÕES: reinstalação, no meio do percurso do drop ele passa por três árvores grandes, e é ancorado em 3 poste junto com o da CTO. Casa não é forrada e o drop foi ancorado na linha da casa cliente, drop passa por baixo das telhas e o roteador ficou na sala onde fica o mercadinho da sua sogra. 

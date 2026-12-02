@@ -1,0 +1,3 @@
+FORAM ATENDIDOS POR:A mesma 
+BAIRRO: lagoinha 
+OBSERVAÇÕES: cliente já tinha um cabo LAN passado só que tivesse que retirar esse cabo para passar outro pq ouve uma construção na casa e o cabo Lan não chegava até lá. Então passamos um cabo novo até o quarto da cliente fizemos o conector Rj45 juntamente com uma fonte de 24v, configuramas o roteador novo e a conexão normalizou, casa não e forrada e cabo LAN ficou no último cômodo da casa que foi o quarto. 

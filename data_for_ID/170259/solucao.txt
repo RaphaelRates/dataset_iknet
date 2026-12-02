@@ -1,0 +1,7 @@
+FORAM ATENDIDOS POR:a mesma 
+RAMAL:04
+CTO:08
+ETIQUETA:0224083
+PORTA:08
+BAIRRO: Cirolandia 
+OBSERVAÇÕES: cabo drop passa por das árvores e uma travessia e é ancorado em 3 poste antes da casa da cliente, casa é forrada e o roteador ficou na sala perto da geladeira 

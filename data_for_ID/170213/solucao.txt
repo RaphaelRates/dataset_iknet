@@ -1,0 +1,22 @@
+Laudo técnico / instalação 
+
+Ao chegar no endereço fomos recebidos pela mesma
+
+Âncoramos o cabo drop no poste da CTO direto até o pontalete na casa da cliente, drop passa por cima do telhado e descendo no primeiro cômoda da casa(sala), clone mora na parte de cima do apartamento então precisamos da ajuda de outro pessoa pra trazer uma escada maior pois a que está com agente não alcançavaa parte de cima do telhado, cabo desce por dentro do forro e o roteador ficou na paredes da sala, casa é forrada. Fiz o APC e fui verificar o sinal e ele aferiu -16dbm.
+
+Documentação:
+Projeto Alto da Alegria 
+CTO: 01
+R:06
+PORTA:02
+Etiqueta:0224081
+
+Utilizado:
+10 fixa fio
+2 conectores APC 
+57m de drop 
+1 ont Huawei(8117)
+1 fonte de 9v(9125)
+
+Equipe:
+Lohan / Rafael

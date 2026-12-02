@@ -1,0 +1,11 @@
+FORAM ATENDIDOS POR:pela mesma
+RAMAL:02
+CTO:07
+ETIQUETA:0224026
+BAIRRO: sitio cruizinha 
+OBSERVAÇÕES: Ao chegarmos à residência do cliente, iniciamos a identificação da CTO que seria utilizada para realizar a reinstalação. Primeiramente, fizemos uma conferência na caixa mais próxima da residência, porém não havia portas disponíveis. Diante disso, foi necessário utilizar outra CTO, localizada mais distante do cliente.
+Iniciamos a passagem de um novo Drop, enfrentando algumas dificuldades durante o percurso, pois os postes mais próximos não possuíam ferragens, sendo necessário seguir o trajeto dos Drops já existentes. Além disso, tivemos que lidar com um vão bastante extenso e uma quantidade considerável de árvores ao longo do percurso, o que dificultou a execução do serviço. Mesmo diante das dificuldades, conseguimos realizar a passagem com sucesso.
+Finalizamos a instalação, levando o Drop até a residência do cliente e realizando todas as configurações necessárias. Sinal final de -19 dBm. Foram realizados todos os testes, com resultados positivos, conexão OK e cliente conectado novamente.
+Ao finalizar o serviço, deixamos uma sobra de cabo em cima da residência do cliente, para facilitar futuras manutenções.
+
+Gabriel e Henrique 

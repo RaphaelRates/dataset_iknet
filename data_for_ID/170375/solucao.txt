@@ -1,0 +1,8 @@
+mentos de instalação e configuração dos equipamentos. Foi realizada a instalação da ONT, enquanto o roteador antigo da cliente foi reaproveitado e configurado para funcionar como repetidor de sinal, proporcionando uma melhor distribuição da conexão nos ambientes da residência.
+Em seguida, realizamos a passagem do cabo pela parte superior da residência. Embora o percurso apresentasse uma distância considerável, não encontramos grandes dificuldades durante a execução do serviço, sendo possível realizar a passagem de maneira tranquila e adequada.
+Durante o atendimento, identificamos também a presença de uma fonte de 12V com patrimônio, porém o equipamento não constava lançado no cadastro de comodatos da cliente. Não foi possível realizar a conferência e regularização do item no momento, pois Alan, responsável por esse procedimento, já havia saído para o horário de almoço.
+Após a instalação, efetuamos todas as configurações necessárias nos equipamentos e realizamos os devidos testes para verificar o funcionamento da rede e a estabilidade da conexão.
+Resultado final: Todos os testes foram realizados com sucesso, conexão OK, equipamentos funcionando corretamente e cliente on-line e satisfeita com o serviço executado.
+Luz do C20 está assim,mais está com internet tudo funcionando possivelmente c20 com algum tipo de problema,se der problema trocar c20.
+
+Gabriel e Henrique 

@@ -1,0 +1,4 @@
+FORAM ATENDIDOS POR: O mesmo 
+BAIRRO: Bela vista 
+OBSERVAÇÕES: instalação a cabo LAN utp, no percurso do cabo ele passa por 3 árvores grandes e por uma travessia, é ancorado em 3 poste e depois o cabo sai na sala da casa do cliente. Roteador ficou perto da porta. Casa não é forrada e o cabo passa por debaixo das telhas. 
+Lohan/ Rafael 

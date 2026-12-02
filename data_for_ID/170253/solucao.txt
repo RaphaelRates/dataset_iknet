@@ -1,0 +1,7 @@
+FORAM ATENDIDOS POR:  a mesma 
+RAMAL:03
+CTO:03
+ETIQUETA:0224078
+PORTA: 06/14
+BAIRRO: brejinho 
+OBSERVAÇÕES:a conexão da cliente não subiu pq ela nos informou que a única tomada que estava funcionando era a do corredor a onde ficou o roteador, mais o infelizmente a tomadas só comportava uma entrada, então a cliente disse que depois ia compra um T pra deixar tudo organizado e funcionando. 

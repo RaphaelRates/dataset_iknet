@@ -1,0 +1,7 @@
+FORAM ATENDIDOS POR: O mesmo 
+RAMAL:02
+CTO:02
+ETIQUETA:0224077
+PORTA:07
+BAIRRO:alto da alegria 
+OBSERVAÇÕES: poste da CTO fica de frente à casa do cliente, então puxamos o cabo por cima do muro e fixamos ele até em cima do telhado casa é forrada e o drop desceu por dentro de um conduíte até a sala onde ficou o roteador. Cliente também quiser um cabo de rede até seu computador que fica no último cômoda da casa(quarto). 

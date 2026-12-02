@@ -1,0 +1,3 @@
+Fomos atendidos por: Rembrandt 
+Na sala ao lado já havia equipamentos e drop de um ponto desativado, então se informamos com o pessoal se estavam utilizando a sala e o ponto, falaram que não, então ligamos para Júnior e passamos toda situação e falamos também com kawan e foi autorizado utilizar o drop e os equipamentos, então ficaria na sala ao lado dessa desativada, a gente teve que colocar um tubo de emenda, pois por pouca coisa a não chegava no novo ponto, então colocamos o tubo e passamos o drop para dentro da sala, ao concluir o sinal ficou -20/-21dbm , foi provisionada a ONU e configuramos o roteador e o cliente já está online.
+Matias e Romão 

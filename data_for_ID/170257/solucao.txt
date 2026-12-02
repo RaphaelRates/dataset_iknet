@@ -1,0 +1,20 @@
+Ao chegar na residência fomos recebidos pelo Antônio Pereira, filho do cliente. Após instalamos a ONT no local aonde o mesmo apontou e a conexão ficou chegando o contratado. 
+
+Nome SSID:
+NETO
+NETO_5G
+
+SENHA SSID:
+@Antonioneto006
+
+Obs pertinentes: o roteador fica embaixo da mesinha do computador do Antônio Pereira no quarto do mesmo, podendo não funciona corretamente no restante da casa como esperado. Informei ao mesmo que talvez tivesse esse problema e sugeri uma mudança de  local do equipamento de internet para uma área mais centralizada. 
+
+
+Material retirados: 
+01-onu HW-SEM PATRIMÔNIO.
+01-C20- SEM PATRIMONIO.
+
+MATERIAL USADO:
+01-ONT HW- 9844
+
+LUAN E MATEUS

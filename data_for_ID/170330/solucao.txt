@@ -1,0 +1,7 @@
+FORAM ATENDIDOS POR:
+RAMAL:03
+CTO:05
+ETIQUETA:0224086
+PORTA:04
+BAIRRO: estrela 
+OBSERVAÇÕES: o problema no poste da CTO ainda continua o mesmo energizado.  Mas mesmo assim realizamos a instalação da cliente, cabo drop ancora do poste da CTO e no trajeto âncora em mais dois postes. Depois é ancorado no pontalete na cliente e passa por baixo das telhas até na sala onde fica o roteador casa não é forrada. 

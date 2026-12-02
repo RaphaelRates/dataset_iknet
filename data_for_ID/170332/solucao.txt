@@ -1,0 +1,4 @@
+FORAM ATENDIDOS POR:  A mesma 
+Instalação a cabo LAN utp 
+BAIRRO: bela vista 
+OBSERVAÇÕES: cliente já tinha um cabo LAN instalado então só fizemos a instalação do roteador e fonte de 48v configuramos e a conexão do cliente subiu. 

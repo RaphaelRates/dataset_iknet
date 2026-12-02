@@ -1,0 +1,6 @@
+Ao chegarmos à residência do cliente, realizamos a instalação da ONT, mantendo o equipamento C20 que já estava instalado anteriormente, o qual foi reaproveitado e configurado para funcionar como repetidor de sinal.
+Após a instalação, efetuamos toda a configuração dos equipamentos, garantindo o correto funcionamento e a comunicação entre ambos. Foram realizados os devidos testes, nos quais constatamos que os dois equipamentos estão funcionando perfeitamente, apresentando excelente desempenho e boa distribuição do sinal.
+Durante o atendimento, também foi recolhida uma ONU Huawei que não constava lançada no sistema de comodatos. Entramos em contato com Alan, que ficou responsável por realizar a retirada do equipamento junto ao estoque para a devida regularização.
+Finalização: Configuração concluída por completo, ambos os equipamentos funcionando normalmente, com excelente desempenho. Testes OK, conexão OK e cliente conectado.
+
+Gabriel e Henrique 

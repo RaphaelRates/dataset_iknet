@@ -1,0 +1,25 @@
+Laudo técnico / instalação 
+
+Ao chegar no endereço fomos recebidos pela mesma
+
+Âncoramos o cabo drop do poste da CTO e no percurso ele âncora em mais dois postes e passa por uma travessia em seguida é ancorado direto até o pontalete na casa da cliente, drop passa por o andar de cima do apartamento e descendo em seguida para casa do cliente que ficava na parte de baixo do apartamento, logo entra por um furo na parede e sai no primeiro cômoda da casa(sala), casa é forrada. Fiz o APC e fui verificar o sinal e ele aferiu -13dbm. Cliente também pediu uma instalação interna de cabo LAN utp até seu computador no quarto que ficava no final da casa. 
+
+Documentação:
+Projeto nossa senhora de Fátima 
+CTO: 01
+R:02
+PORTA:02
+Etiqueta:0224072
+
+Utilizado:
+28 fixa fio
+2 conectores APC 
+2 conectores RJ 45 
+100m de drop 
+20m de cabo LAN utp 
+1 roteador Huawei(6244)
+1 ONU Huawei(8923
+1 fonte de 12v (9509)
+
+Equipe:
+Lohan / Rafael
