@@ -1,0 +1,23 @@
+Laudo técnico / Nova instalação
+
+Ao chegar no endereço fomos recebidos pela mãe da titular, Sra Sueli.
+
+Utilizamos uma CTO que fica a 02 postes de distância que é a R1 CTO 07 sentido brejinho. Foi realizado a viabilidade junto a Kawan do empresarial, constatamos que a porta 8 estava livre pois a antiga cliente estava em cancelamento.
+
+O drop foi ancorado no pontalete e passa por baixo das telhas, casa não é forrada, sinal aferido -20Dbm.
+
+Documentação:
+RAMAL 01
+CTO 07
+PORTA 08
+ETIQUETA: 0234310
+
+Utilizado:
+112 M de Drop
+02 APC
+06 Fixafios
+01 C20 sem patrimônio 
+01 ONU Think (2968)
+
+Equipe:
+Lohan / Kayo

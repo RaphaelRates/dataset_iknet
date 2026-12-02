@@ -1,0 +1,12 @@
+FORAM ATENDIDOS POR:  A mesma 
+RAMAL: 02
+CTO:05
+ETIQUETA:0234334
+BAIRRO: sítio Santana 1
+OBSERVAÇÕES: instalação, puxamos o cabo da cliente da CTO 05 no percurso ele âncora em um posto e logo em seguida no pontalete da cliente,  casa forrada. Drop descer no primeiro cômodo da residência(padaria). 
+ Material usados 
+2 conectores APC 
+9 fixa fio 
+Uma fonte de 9v(3132/9596)
+1 acher C20(sem patrimônio)e não estava nos meu estoque, por isso não coloquei na finalização 
+Rafael e loran 

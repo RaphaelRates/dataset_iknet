@@ -1,0 +1,17 @@
+FORAM ATENDIDOS POR: Rian( irmão da cliente)
+RAMAL:01
+CTO:03
+ETIQUETA:0234337
+BAIRRO:Barro branco 
+OBSERVAÇÕES: cliente está conectada na CTO da rua de trás. Casa da cliente é forrada e o roteador fica localizado no primeiro cômodo da casa (sala). Cliente tinha dado sinal Los. Vamos verificar na CTO e era a porta 14 que estava danificada então realizamos a troca e realocamos para a porta 15 sinal ficou -15dbm. 
+
+MATERIAIS UTILIZADOS:
+2 CONECTORES APC 
+7 fixa fio
+205m de drop 
+1 ONU think( 8425)
+1 C20 (3788)
+1 fonte de 12v (9365)
+1 fonte de 9v (9427)
+
+Rafael/loran

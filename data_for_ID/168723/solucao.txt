@@ -1,0 +1,7 @@
+FORAM ATENDIDOS POR: Ana( companheira do cliente)
+RAMAL: 10
+CTO:01
+ETIQUETA:0227538
+PORTA: 12
+BAIRRO: cabeceiras 
+OBSERVAÇÕES: nenhuma 

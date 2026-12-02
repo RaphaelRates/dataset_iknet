@@ -1,0 +1,8 @@
+FORAM ATENDIDOS POR: O mesmo 
+OBSERVAÇÕES:
+Quem fazia Parte da equipe: Rafael & Lohan conectado no ps mais próximo a sua casa a direita 
+sem etiqueta, usamos 114m de cabo LAN utp, 2 conectores RJ 45, 04 fixa fio, um C20. 
+No percurso do drop ele normal até a casa do cliente sem poluição de cabos. 
+nome do wifi: IKNET-EUDES_2.4G E A 5G
+senha: Eudes@49
+cliente pediu para instalar equipamento na sala no local do antigo roteador 

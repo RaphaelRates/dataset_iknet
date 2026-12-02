@@ -1,0 +1,8 @@
+FORAM ATENDIDOS POR: A mesma 
+BAIRRO: Cirolandia 
+OBSERVAÇÕES: cliente queria mudar o roteador para o novo endereço que ela se mudou( a casa novo fica de frente a casa antiga) então puxamos outro cabo utp refizemos os conectores e a conexão do cliente normalizou. Casa do cliente era forada. 
+Materiais:
+28 m de cabo LAN utp 
+3 fixa fio 
+2 conectores RJ 45. 
+Cliente já tinha o C20 e a fonte de 48v do antigo endereço. 

@@ -1,0 +1,7 @@
+A EQUIPE FOI ATENDIDA POR:  a mesma 
+QUAL FOI O DIAGNÓSTICO EVIDENCIADO? Reinstalação 
+QUAL FOI O PROCEDIMENTO DE CORREÇÃO EFETUADO? Foi feita a retirada do equipamento do antigo endereço da cliente e reinstalado no novo. Puxado o Cabeamento novo 3 a conexão do cliente normalizou. Cliente mora na mesma rua só que se mudou para a casa da frente, o PS que ele está é o mesmo do antigo endereço 
+QUEM FAZIA PARTE DA EQUIPE? Rafael e kayo 
+QUAIS MATERIAIS FORAM UTILIZADOS? 2 conector RJ 45 3 fixa fio e 41 metros de cabo LAN utp 
+OBSERVAÇÕES PERTINENTES PARA FUTURAS VISITAS: nenhuma 
+

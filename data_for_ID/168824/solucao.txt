@@ -1,0 +1,20 @@
+Laudo técnico / Reinstalação 
+
+Ao chegar no endereço fomos recebidos pelo pai do cliente, sr Ezequiel.
+
+A ordem de serviço seria para reinstalação, como já estamos implementando o GPON no alto da alegria realizamos a instalação na fibra mesmo.
+
+O roteador ficou na sala conforme solicitado, sinal ficou em -19Dbm. Ancoragem da CTO até um poste que fica na calçada da casa do cliente, casa não é forrada e o Drop foi passado por baixo das telhas.
+
+Documentação:
+CTO 01 Ramal 03, Porta 05.
+Etiqueta:
+0234306
+
+Utilizado: 
+52 M de DROP 
+02 APC 
+05 Fixafios
+01 ONT Nokia 3371/9276
+
+Equipe: Lohan / Kayo

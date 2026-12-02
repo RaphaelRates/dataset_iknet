@@ -1,0 +1,20 @@
+FORAM ATENDIDOS POR: falamos com cliente por telefone e ele nos contatou que seu pai ia nos receber. 
+
+Laudo técnico / Nova instalação
+
+O drop foi ancorado no pontalete do cliente e ia passar por dentro da tubulação usando o cabo telefônico como guia do que ele não saia do lugar então passamos por cima das telhas e descendo na sala pelo forro perto do sofá, sinal aferido -16Dbm.
+
+Documentação:
+RAMAL 01
+CTO 06
+PORTA 08
+ETIQUETA: 0234302
+
+Utilizado:
+59 M de Drop
+02 APC
+09 Fixafios
+01 ont Nokia (9297)
+
+Equipe:
+Lohan / Rafael 

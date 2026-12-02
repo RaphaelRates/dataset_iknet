@@ -1,0 +1,9 @@
+FORAM ATENDIDOS POR:  A mesma 
+OBSERVAÇÕES:
+Quem fazia Parte da equipe: Rafael & Lohan
+Conectada na cto 02 do ramal 08 sem etiqueta, usamos 140m de cabo drop, 2 conectores, 04 fixa fio, uma ont da Nokia, 
+No percurso do drop ele passa por três poste com muito poluição de cabos e por uma árvore que fica dentro do condomínio uma casa antes da cliente. 
+Da hora que mandei para provisionamento até ser provisionada foi 10 mnts.
+nome do wifi: IKNET_GRACA
+senha: Grac@2026
+cliente pediu para instalar equipamento na sala do lado/acima da tv perto do foro

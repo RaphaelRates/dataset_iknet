@@ -1,0 +1,11 @@
+FORAM ATENDIDOS POR: O mesmo 
+RAMAL:01
+CTO:04
+ETIQUETA:0234307
+BAIRRO: alto da alegria 
+
+Materiais: 2 conector APC 
+6 fixa fio 
+192 mestros de drop 
+1 ont Nokia (9272)
+OBSERVAÇÕES:A CTO que o cliente está conectado sai de frente da impressa de botijão de gás passa por uma travessia tecida do alto âncora no poste da esquina e desce pra residência do cliente. Drop foi passado por debaixo do teclado e o o roteador fica na cozinha perto da área de alimentação do restaurante. 

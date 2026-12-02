@@ -1,0 +1,17 @@
+FORAM ATENDIDOS POR: O mesmo 
+Laudo técnico / Nova instalação
+A CT0 que o cliente está conectada fica em frente a uma plantação de capim e ancora no poste que tem em frente a uma entrada de um terreno em seguida na mesma entrada do terreno ancora em outro poste. O poste não é do cliente mas ele pediu autorização ao dono para que a gente pudesse usar o poste para ancorar o cabo do cliente.  Depois o drop foi ancorado na linha da casa do cliente e passa por baixo das telhas, casa não é forrada, sinal aferido -68Dbm. Mais depois foi verificado novamente na CTO e na casa do cliente sendo refeito o conector duas vezes na CTO e três vezes na casa da cliente mas o sinal não voltou então voltamos verificando o cabo e ele estava rompido perto da casa do cliente então tivemos que colocar um adaptador óptico com mais dois conectores APC. 
+
+Documentação:
+CTO 02 sítio brito
+PORTA 13
+ETIQUETA: 0234304
+
+Utilizado:
+150 M de Drop
+07 APC
+05 Fixafios
+01 ont Nokia(9277)
+
+Equipe:
+Lohan / Kayo

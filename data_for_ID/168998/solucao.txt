@@ -1,0 +1,8 @@
+FORAM ATENDIDOS POR:pela mesma 
+RAMAL:
+CTO:
+ETIQUETA:
+BAIRRO: cabeceiras 
+OBSERVAÇÕES: chegamos na cliente e já identificamos que o cabo UTP estava com defeito,os filamentos estavam danificados no meio do cabo,praticamente cortado o cabo no meio,antes de achar o problema fizemos o conector para ver como iria ficar mais mesmo assim não deu certo,então passamos um cabo novo,refizemos as duas pontas,e a cliente normalizou testes ok conexão ok, sinal do rádio -51dBm,cliente online 
+
+Gabriel e Alisson 

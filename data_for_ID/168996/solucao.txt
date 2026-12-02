@@ -1,0 +1,15 @@
+FORAM ATENDIDOS POR:  A mesma 
+Chegamos na casa da cliente e ele quis que a gente deixássemos o roteador onde o antigo ficava e assim foi feito. Puxamos a fibra e no percurso ela passa por duas ancoragem de nos postes e em seguida passa pela travessia entre duas árvores então usamos a vara de manobra pra facilitar a passagem do drop. Âncoramos em seguida no pontalete da cliente e usamos o cabo antigo para servir de guia por o drop passava por dentro da tubulação e saia na sala no primeiro andar. 
+INFORMAÇÕES DA CTO 
+Projeto jardim dos ipês 
+RAMAL:01
+CTO:04
+ETIQUETA:0234331
+BAIRRO: jardim dos ipês 
+ Equipamento:
+114m de drop 
+2 APC 
+2 fixa fio 
+1 C20 (3577)
+1 ONU think(1412)
+Técnicos: Rafael- loran 

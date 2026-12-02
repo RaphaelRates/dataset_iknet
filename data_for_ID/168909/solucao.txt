@@ -1,0 +1,16 @@
+FORAM ATENDIDOS POR: A mesma 
+RAMAL:01
+CTO:02
+PORTA:15
+ETIQUETA:0234336
+BAIRRO: Barro Branco 
+OBSERVAÇÕES: a instalação foi um pouco complicado porque no trajeto do drop da CTO até a casa da cliente tivemos que desviar o cabo com a vara de manobra por duas árvores grandes. Na última coragem puxamos o cabo direto para o pontalete da cliente e o cabo desse no primeiro cômodo da casa (quarto) onde tbm fica o roteador a casa é forrada. 
+
+Materiais usados
+2 conectores APC 
+167 drop 
+8 fixa fio
+Um C20(3793)
+Uma ONU think (4965)
+
+Rafael/ loran 
