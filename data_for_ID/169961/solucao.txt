@@ -1,0 +1,8 @@
+FORAM ATENDIDOS POR: O mesmo 
+RAMAL:01
+CTO:03
+ETIQUETA:0224096
+PORTA:05
+BAIRRO: brejinho 
+OBSERVAÇÕES: cliente já tinha um cabo drop passa, então fizemos a conferência de viabilidade para ver quais portas estavam disponíveis, então refizemos os conectores do cabo drop, fizemos os testes de conexão e a conexão do cliente normalizou. 
+Lohan/ Rafael 

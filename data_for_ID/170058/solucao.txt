@@ -1,0 +1,9 @@
+FORAM ATENDIDOS POR:pelo mesmo
+RAMAL:01
+CTO:03
+ETIQUETA:0224028
+BAIRRO: centro
+OBSERVAÇÕES: chegamos no cliente e identificamos o drop dele para recuar o drop e colocar em uma CTO que estava online recuamos passamos o drop,cliente não ficou online de primeira,a tarde retornamos pois yan precisaria reprovisionar ,pois fizemos a troca da CTO,te provisionamos refizemos os conectores pois nesse meio termo tinha dado los,refizemos e subiu normalmente sinal -19dBm,testes ok conexão ok cliente online novamente 
+
+
+Gabriel e Henrique 

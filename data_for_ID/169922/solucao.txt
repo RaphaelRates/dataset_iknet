@@ -1,0 +1,7 @@
+FORAM ATENDIDOS POR:  a mesma 
+RAMAL:08
+CTO:09
+ETIQUETA:0000
+PORTA:01
+BAIRRO: centro 
+OBSERVAÇÕES: cliente já tinha um drop passado então refizemos os dois conectores verificamos o sinal aferiu menos 15 dbm. Roteador ficou no último quarto da casa usamos os mesmos fixa fio

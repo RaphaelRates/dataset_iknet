@@ -1,0 +1,7 @@
+FORAM ATENDIDOS POR: A mesma 
+RAMAL:03
+CTO:08
+PORTA:01
+ETIQUETA:00000
+BAIRRO: sítio estrela 
+OBSERVAÇÕES: o drop foi ancorado no poste das 7:00 direto para o pontalete da casa do cliente depois o drop passa por debaixo das telhas e a CTO ficou no alpende da casa da do cliente. 

@@ -1,0 +1,19 @@
+FORAM ATENDIDOS POR:pela mesma
+RAMAL:
+CTO:
+ETIQUETA:
+BAIRRO: sitio Correntinho
+OBSERVAÇÕES: Ao chegarmos à residência da cliente, fomos informados de que o
+drop, no trecho entre a emenda e a residência, estava apresentando defeito. Inicialmente,
+realizamos a confecção dos conectores e a substituição do adaptador, porém, não
+obtivemos êxito na normalização do sinal. Após uma verificação mais detalhada,
+identificamos que a fibra estava rompida logo após a emenda, apresentando um rasgo no
+cabo.
+Diante disso, realizamos a passagem de um novo drop até a residência da cliente.
+Durante a execução do serviço, enfrentamos algumas dificuldades devido à grande
+quantidade de árvores presentes no local, o que tornou o percurso mais trabalhoso.
+Após a conclusão da instalação, o sinal ficou em -19 dBm. Realizamos todos os testes
+necessários, com resultados satisfatórios. Testes OK, conexão OK e cliente online
+novamente.
+Loc emenda (-7.3428007, -39.3729810)
+Gabriel e Henrique

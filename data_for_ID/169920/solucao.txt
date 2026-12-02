@@ -1,0 +1,15 @@
+FOMOS ATENDIDOS POR:
+Francisco Ferreira - barão 
+
+PROBLEMA:
+C20 instalado estava com problema no botão de Power, o cliente teve que colocar um palito para travar o botão para não ficar reiniciando o roteador.
+
+RESOLUÇÃO:
+Foi efetuado a troca do roteador por outro, o mesmo foi configurado e deixamos o SSID e a senha igual o antigo para não desconectar dos aparelhos já conectados.
+
+FOI UTILIZADO:
+01 C20
+FOI RETIRADO:
+01 C20
+
+Matias e Romão 

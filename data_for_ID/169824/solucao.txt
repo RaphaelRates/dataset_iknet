@@ -1,0 +1,11 @@
+FORAM ATENDIDOS POR: Cícero 
+RAMAL:
+CTO:
+ETIQUETA:
+BAIRRO:mata dos duda
+OBSERVAÇÕES: local emenda -7,2756532, -39,3215603
+
+Chegamos no cliente um dia anterior e tentamos resolver o problema e colocamos a emenda mas mesmo assim não normalizou sinal ficou -28 dbm, viemos novamente em outro dia e verificamos que o drop interno estava atenuado,passamos um novo e mudamos o local por onde iria entrar pois o cliente pediu e mudamos também o percurso do Drop deixamos mais alto e esticado pois o mesmo nos comunicou de que onde estava ancorado anteriormente iria ser trocado e o Drop teria q ser cortado,trocamos o percurso,colocamos a emenda sinal ficou -20dBm,testes ok conexão ok.
+Não irei finalizar pois o tubo de emenda não está nos comodatos preciso requisitar
+
+Gabriel e Henrique 

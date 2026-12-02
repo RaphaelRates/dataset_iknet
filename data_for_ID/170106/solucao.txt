@@ -1,0 +1,7 @@
+FORAM ATENDIDOS POR:A mesma 
+RAMAL:02
+CTO:01
+PORTA:14
+ETIQUETA:0224073
+BAIRRO: correntinho
+OBSERVAÇÕES:poste da CTO fica de frente a casa da cliente então puxamos o drop direto pro pontalete da casa da cliente e passamos o cabo por debaixo das telhas, casa não é forrada e o roteador ficou na parede da sala perto da porta.

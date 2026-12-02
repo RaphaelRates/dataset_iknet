@@ -1,0 +1,18 @@
+Laudo técnico / instalação 
+
+Ao chegar no endereço fomos recebidos pela mesma
+
+Âncoramos o cabo LAN utp do poste até o outro poste que fica de frente a casa da cliente, no percurso do cabo Lan ele passa por uma árvore Média, depois puxamos o cabo direto até o pontalete na casa da cliente, cabo Lan  passa por cima do telhado e descendo no segundo cômoda da casa(sala), casa não é forrada. Fiz o conector RJ 45 3 a conexão da cliente subiu. 
+
+Documentação:
+Instalação a cabo LAN utp 
+
+Utilizado:
+7 fixa fio
+2 conectores Rj45 
+75m de cabo LAN utp 
+1 roteador C20 
+1 fonte de 48v 
+
+Equipe:
+Lohan / Rafael

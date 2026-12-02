@@ -1,0 +1,21 @@
+Laudo técnico / instalação 
+
+Ao chegar no endereço fomos recebidos pela mesma
+
+Âncoramos o cabo drop do poste da CTO direto até o pontalete na casa da cliente, drop passa pelo lado da casa e sai na sala e o roteador ficou do acima do sofá, casa não é forrada. Fiz o APC e fui verificar o sinal e ele aferiu -17dbm.
+
+Documentação:
+Projeto Arajara 
+CTO: 01
+R:01
+PORTA:06
+Etiqueta:0224100
+
+Utilizado:
+3 fixa fio
+2 conectores APC 
+40 metros de drop 
+1 ont Huawei(4168)
+
+Equipe:
+Lohan / Rafael

@@ -1,0 +1,25 @@
+Laudo técnico / reinstalação 
+
+Ao chegar no endereço fomos recebidos pelo senhor João, pai da cliente. 
+
+Poste da CTO fica perto da casa da cliente então ancoramos o drop no poste e depois puxamos direto pro pontalete da casa da cliente, casa da cliente é forrada, drop passa por cima das telhas e desce na sala onde a cliente pediu, fui verificar o sinal e ele aferiu -15dbm. Depois passamos um cabo LAN da sala até o último quarto da casa da cliente pra colocar um repetidor, pedido feito pela cliente na os. 
+
+Documentação:
+PROJETO :Cirolandia 
+CTO: 08
+R:08
+PORTA:02
+Etiqueta:0224034
+
+Utilizado:
+14 fixa fio
+2 conectores APC 
+2 conectores RJ 45 
+51metros de drop 
+25m de cabo LAN utp 
+1ont Huawei(9737)
+1 C20 (2498)
+1 fonte de C20(9386)
+
+Equipe:
+Lohan / Rafael

@@ -1,0 +1,11 @@
+A EQUIPE FOI ATENDIDA POR:pelo mesmo 
+QUAL FOI O DIAGNÓSTICO EVIDENCIADO?los na onu
+QUAL FOI O PROCEDIMENTO DE CORREÇÃO EFETUADO? 
+Ao chegarmos à residência da cliente, iniciamos a identificação do problema e constatamos que a ONU estava apresentando LOS. Inicialmente, refizemos o conector, porém não obtivemos sucesso. Em seguida, fomos até a emenda, onde identificamos que o sinal estava chegando em -60 dBm. Refizemos as duas pontas da emenda, mas o sinal não normalizou.Diante disso, deslocamo-nos até a CTO para verificar a chegada de sinal, porém constatamos que não estava chegando luz. Retiramos todos os conectores da CTO e verificamos que não havia sinal em nenhuma das portas. Também refizemos dois conectores da CTO, pois estavam apresentando dificuldade para serem retirados devido à presença de mel. Realizamos o procedimento na tentativa de normalizar o sinal, mas não obtivemos sucesso naquele momento.Devido ao horário, retornamos à empresa e, posteriormente, voltamos ao local no período da tarde para dar continuidade ao atendimento. Realizamos a passagem de um novo drop até a CTO, deixando-o bem elevado e esticado. O percurso apresentou certa dificuldade devido à grande quantidade de vegetação e ao fato de o drop precisar passar por dentro do terreno do vizinho.Após a conclusão do serviço, o sinal ficou em -21 dBm, com o splitter apresentando -20 dBm. Realizamos todos os testes necessários, todos com resultados positivos. Conexão normalizada, cliente online e serviço funcionando corretamente.
+
+Loc emenda (-7.3719084, -39.3451587)
+QUEM FAZIA PARTE DA EQUIPE? Gabriel e Henrique 
+QUAIS MATERIAIS FORAM UTILIZADOS? 88m drop 08 apc
+OBSERVAÇÕES PERTINENTES PARA FUTURAS VISITAS:
+
+nenhuma 

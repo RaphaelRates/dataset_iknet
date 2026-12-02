@@ -1,0 +1,21 @@
+Laudo técnico / instalação 
+
+Ao chegar no endereço fomos recebidos pelo mesmo
+
+Cabo vem do poste da CTO que fica na avenida e vem ancorando em dois postes que fica na subida da rua que o cliente mora depois é ancorado direto pro pontalete do cliente, casa é forrada e drop entrar por dentro do forro, sai na sala e o roteador ficou do lado  televisão. Fiz o APC e fui verificar o sinal e ele aferiu -16dbm.
+
+Documentação:
+Projeto Barreiras 
+CTO: 01
+R:07
+PORTA:07
+Etiqueta:0224094
+
+Utilizado:
+4 fixa fio
+2 conectores APC 
+105 metros de drop 
+1 ont Huawei(3871)
+
+Equipe:
+Lohan / Rafael

@@ -1,0 +1,7 @@
+FORAM ATENDIDOS POR:  a mesma 
+RAMAL:02
+CTO:05
+ETIQUETA:0224032
+BAIRRO: centro 
+PORTA:08
+OBSERVAÇÕES: casa da cliente não é forrada o cabo do drop passa por cima das telhas e desce no último cômodo da casa que é a cozinha, usamos fita dupla face porque a cliente não queria colocar pregos na parede. Nos anexos não tem o teste de ipv6 e nem o teste de banda porque a ant que colocamos não estava resetando então tivemos que deixar a ont antiga da cliente e depois provisionamos na empresa. E deixamos avisado a ela sobre essa situação. 

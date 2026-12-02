@@ -1,0 +1,7 @@
+FORAM ATENDIDOS POR: Lucicleide(funcionária)
+RAMAL:05
+CTO:06
+PORTA: 04
+ETIQUETA:0224097
+BAIRRO: centro 
+OBSERVAÇÕES:o cabo drop é ancorado no poste da CTO em seguida passa por uma atrvesia, e depois é ancorado em outro poste depois ancorado no pontalete, drop passa por dentro de um cano do lado de fora pra dentro. Roteador ficou perto da recepção. 

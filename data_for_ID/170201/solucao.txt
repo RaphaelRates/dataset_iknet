@@ -1,0 +1,22 @@
+Laudo técnico / instalação 
+
+Ao chegar no endereço fomos recebidos pela mesma
+
+O cabo drop no seu percurso passa por duas árvores grandes e é ancorado no poste da CTO e em mais três poste no meio do percurso um deles fica do outro lado da travessia. Terreno da casa da cliente é um grande, âncoramos no pontalete da cliente e puxando o cabo drop direto pra linha da casa da cliente. Casa é forrada e o cabo desce na cozinha último cômodo da casa onde ficou o roteador. Sinal -19dbm. 
+
+Documentação:
+CTO:09
+RAMAL:09
+PORTA:04/12
+ETIQUETA:0224075
+
+Utilizado:
+8 fixa fio
+2 conectores APC 
+281 de drop 
+1 roteadorHuawei(6246)
+1 fonte de 12v(9521)
+1 ONU Huawei(8849)
+
+Equipe:
+Lohan / Rafael

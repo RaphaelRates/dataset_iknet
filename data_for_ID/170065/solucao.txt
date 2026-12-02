@@ -1,0 +1,7 @@
+FORAM ATENDIDOS POR: O mesmo 
+RAMAL:05
+CTO:06
+PORTA: 05
+ETIQUETA:0224091
+BAIRRO: centro 
+OBSERVAÇÕES:casa do cliente e forrada cliente quis deixar o roteador na sala onde era o outro roteador viemos ancorando o cabo de posse em poste até no pontalete do cliente depois disso o cabo é fixado por cima do muro da casa do cliente e depois passa por dentro da casa também fixado até o roteador. 

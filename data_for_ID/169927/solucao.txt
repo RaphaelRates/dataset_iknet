@@ -1,0 +1,3 @@
+Atendidos: Vitor 
+Instalamos a ONT e configuramos, funcionando normalmente.
+Germano/Cezar 

@@ -1,0 +1,8 @@
+FORAM ATENDIDOS POR:A mesma 
+RAMAL:01
+CTO:02
+PORTA:06
+ETIQUETA:0224071
+BAIRRO: Cirolandia 
+OBSERVAÇÕES:casa da cliente é forrada e ela mora no andar de cima, cabo sai do poste da CTO e no meio do percurso ancora em dois postes de passa por duas árvores grandes, e duas travessias. Cabo passa por cima das telhas e desce por dentro do forro saindo na sala onde o roteador ficou, ont estão dando sinal alto -29dbm mas na fibra está dando -15dbm. Relato nos anexos. 
+Lohan/ Rafael 
