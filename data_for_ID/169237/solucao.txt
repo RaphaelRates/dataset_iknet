@@ -1,0 +1,14 @@
+FORAM ATENDIDOS POR: A mesma 
+RAMAL:06
+CTO:01
+ETIQUETA:0234350
+BAIRRO: centro 
+OBSERVAÇÕES: usei muitos fixa fios pq o local onde a cliente queria deixar o roteador ficava no primeiro andar do apartamento, no segundo comodo da casa, então a distância foi um pouco grande até lá. AP era forado mais passamos a fibra fixada pelo canto da parede por cima. Nos anexos não tinha teste de banda e nem IPv6 por que faltou energia impossibilitando o teste do mesmo. Mas deixamos tudo configurado e a cliente também ficou ciente de tudo que aconteceu, deixamos a senha e o nome da rede com a cliente por escrito. 
+ Materiais usados:
+36 fixa fio 
+2 conectores APC 
+96 metros de drop 
+01 ont Nokia(9281)
+
+Equipe:
+Rafael/kayo/ Anderson. 

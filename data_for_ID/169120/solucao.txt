@@ -1,0 +1,21 @@
+Laudo técnico / instalação 
+
+Ao chegar no endereço fomos recebidos pela mesma 
+
+O drop foi ancorado no poste da cto direto até o pontalete da cliente, porque não tinha poste mais próximo à casa dela e a metragem foi pouca.Passa por cima das telhas, e desce no primeiro comodo da casa (sala) casa é forrada. Colocamos o roteador perto da televisão da sala onde a cliente desejava 
+
+Documentação:
+CTO:05
+R:08
+PORTA:01 
+Etiqueta:0234340
+
+
+Utilizado:
+31 m de drop 
+02 conectores APC 
+03 Fixa fios
+01 ont Nokia (9291)
+
+Equipe:
+Lohan / Rafael

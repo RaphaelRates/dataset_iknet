@@ -1,0 +1,17 @@
+Laudo técnico / instalação 
+
+Ao chegar no endereço fomos recebidos pelo mesmo
+
+Cliente já tinha um drop passado que era da IKNET do cliente antigo, então verificamos o sinal da fibra e aferiu -17dbm. Colocamos a lanterna para verificar em qual porta estava o conector. Instalamos o roteador na casa da cliente, resetamos e reconfiguramos com o PPPoE do cliente e a conexão subiu. Drop ancorado lá linha da caso do cliente pelo lado direto da casa depois desce e passa por dentro do conduíte até chegar na sala que sai abaixo da televisão. 
+
+Documentação:
+CTO:10
+R:05
+PORTA:03
+Etiqueta:081183
+
+Utilizado:
+01 ont Nokia (9253)
+
+Equipe:
+Lohan / Rafael

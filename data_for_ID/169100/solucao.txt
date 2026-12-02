@@ -1,0 +1,18 @@
+Laudo técnico / instalação 
+
+Ao chegar no endereço fomos recebidos pelo senhor Auricelio(funcionário)
+
+A instalação foi um pouco complicado por passa por um percurso inteiro de canaleta pelo subterrâneo, e da um volta um pouco grande até a tubulação que sobe para o estabelecimento que foi instalado o roteador. CTO fica no subsolo também. 
+Documentação:
+CTO:02
+R:01
+PORTA:08
+Etiqueta:0234341
+
+Utilizado:
+2 conectores APC 
+92m de drop 
+01 ont Huawei (2376)
+
+Equipe:
+Lohan / Rafael

@@ -1,0 +1,17 @@
+FORAM ATENDIDOS POR:  A mesma 
+RAMAL:03
+PORTA: 08
+CTO:02
+ETIQUETA:0234342
+BAIRRO: Alto da alegria 
+OBSERVAÇÕES:Laudo técnico / instalação 
+
+Ao chega na residência com o drop ficou um pouco complicado de passar ele pra dentro da residência pois não avisa conduíte especificamente direcionado para o drop. Então tivermos que passar com o drop fixando ele por cima do muro e entrar por dentro de uma conduíte que fica no canto da parede pois foi o jeito mais fácil que a gente encontou, após isso ele chega na caixa de encontro dos cabos e fica exposto pelo lado de fora pois não tinha conduíte indo até a onde o cliente queira deixar, então fomos fixando ele até o roteador. 
+
+Utilizado:
+2 conectores APC 
+8 fixa fio 
+01 ont Huawei (8665)
+
+Equipe:
+Lohan / Rafael

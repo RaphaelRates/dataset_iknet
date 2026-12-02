@@ -1,0 +1,4 @@
+Atendidos: Kawan 
+Diagnóstico: conector quebrado 
+Procedimento: Refizemos o conector 
+Obs: Fotos fakes pois tivemos que ir resolver outro serviço e ninguém nos passou a senha 

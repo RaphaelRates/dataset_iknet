@@ -1,0 +1,15 @@
+FORAM ATENDIDOS POR:pela mesma 
+RAMAL:10
+CTO: 04
+ETIQUETA:0234400 porta 7
+BAIRRO:centro 
+OBSERVAÇÕES:chegamos na cliente e já fomos passar um drop completo,pois o drop antigo teria rompido,e não dava pra reutilizar,passamos o drop até a casa da cliente deixando ele bem esticado e alto para nenhum problema futuro,vinhemos fixando no canto da parede igual estava antes pois a cliente teria nos comunicado que queria do mesmo jeito que estava,passamos fizemos a ponta sinal ficou -16dBm,acessamos o roteador e fomos olhar as configurações mudamos apenas o tempo de concessão que estava errado,testes ok conexão ok acesso remoto habilitado 
+Testes ping
+--- 177.126.78.48 ping statistics ---
+50 packets transmitted, 50 received, 0% packet loss, time 49234ms
+rtt min/avg/max/mdev = 2.586/6.855/40.391/5.802 ms
+--- 8.8.8.8 ping statistics ---
+51 packets transmitted, 51 received, 0% packet loss, time 50231ms
+rtt min/avg/max/mdev = 42.844/49.583/180.552/18.754 ms
+
+Gabriel e alisson

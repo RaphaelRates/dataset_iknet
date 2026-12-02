@@ -1,0 +1,6 @@
+FORAM ATENDIDOS POR:  a mesma 
+RAMAL:01
+CTO:08
+ETIQUETA:0224004
+BAIRRO: brejinho 
+OBSERVAÇÕES: casa da cliente não é forrada, puxamos o drop direto do poste da CTO até o pontalete da cliente. Sinal da fibra aferiu -22dbm por a CTO e SPLITADA.  

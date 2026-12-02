@@ -1,0 +1,7 @@
+FORAM ATENDIDOS POR: Antônio 
+RAMAL:01
+CTO:03
+ETIQUETA:0234389
+BAIRRO: Avenida José Costa Cavalcante 
+OBSERVAÇÕES:
+Prédio de 3 andar, residência do cliente fica no último andar. 

@@ -1,0 +1,22 @@
+Laudo técnico / instalação 
+
+Ao chegar no endereço fomos recebidos pelo mesmo
+
+Ao chegar na casa do cliente ele já tinha planejado a tubulação onde o drop da internet ia passar. Só que a gente acabou demorando um pouco devido às tubulações estarem entupidas Então deixamos o cabo passando por cima do muro e descendo na área da casa, o drop ficou exposto por opção do cliente pois o mesmo falou com a gente que que ia falar com o técnico de manutenção para desentupir as tubulações. Sinal da fibra aferiu -32 dbm. Então refizemos o conector na CTO e trocamos a porta e o sinal aferiu -21dbm 
+
+
+Documentação:
+CTO:06
+R:04
+PORTA:08(mudamos de porta mais não tiramos a foto)
+Etiqueta:0234344
+
+Utilizado:
+3 conectores APC 
+200m de drop
+11 Fixa fio
+01 ont Huawei (8684)
+01 fonte da Huawei(9097)
+
+Equipe:
+Lohan / Rafael

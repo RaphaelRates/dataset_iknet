@@ -1,0 +1,14 @@
+FORAM ATENDIDOS POR:pela mesma
+RAMAL:
+CTO:
+ETIQUETA:
+BAIRRO:
+OBSERVAÇÕES:chegamos na cliente e fomos informados de que a cliente já estaria com o roteador na residência,chegamos na residência da cliente e percebemos que lá já tinha uma rádio e ninguém foi tirar acessamos a rádio e o sinal estava -65dBm,testamos em outros locais mais estava alto o sinal,deixamos onde em outro local,cliente teria trazido uma ONT HUAWEI,trocamos para 840,testes ok conexão ok,cliente online
+Senha de acesso rádio
+iknet
+ikclienteik 
+Roteador
+iknet
+ikclienteik
+
+Gabriel e Alisson 

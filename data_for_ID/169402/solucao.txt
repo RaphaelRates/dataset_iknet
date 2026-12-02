@@ -1,0 +1,7 @@
+FORAM ATENDIDOS POR:chegamos já residência e fomos atendidos pelo senhor José funcionário da obra da casa da cliente. 
+RAMAL:02
+CTO:03
+PORTA:11
+ETIQUETA:0224022
+BAIRRO: Barro vermelho 
+OBSERVAÇÕES: cliente já tinha um capo passa da outra cliente antiga, então só refezmos os conectores, configurações a ont da cliente e a sinal da fibra ficou -21dbm devida a CTO ser SPLITADA. Casa não é forrada e a casa está em reforma. 

@@ -1,0 +1,20 @@
+Laudo técnico / instalação 
+
+Ao chegar no endereço fomos recebidos pela mesma 
+
+O drop foi ancorado no pontalete ancorado no primeiro poste à esquerda do primeiro poste e que fica na frente da casa da cliente em seguida ancorado no pontalete da casa da cliente, passa por cima das telhas, e desce no primeiro comodo da casa( sala) casa é forrada. Colocamos o roteador perto do sofa da sala onde a cliente desejava 
+
+Documentação:
+RAMAL 05
+CTO 04
+PORTA 04
+ETIQUETA: 0234335
+
+Utilizado:
+76 M de Drop
+02 APC
+04 Fixafios
+01 ONT Nokia (9286)
+
+Equipe:
+Lohan / Rafael

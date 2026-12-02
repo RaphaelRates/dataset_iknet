@@ -1,0 +1,15 @@
+FORAM ATENDIDOS POR:
+Antônio de Luna
+
+Ramal 02 
+CTO 02 
+Porta 04
+Etq: 0234318
+
+BAIRRO: Riacho do meio 
+
+OBSERVAÇÕES:
+O cliente fez uma reforma aí cortou o drop aí antes o drop vinha de uma CTO próximo da igreja, mas não tinha como a gente passar o drop igual antes por que o mato está alto e nos impossibilita de passar entre ele, mas puxamos de uma CTO na rua do cliente que foi colocado faz pouco tempo, passamos o drop completo novamente e passamos por dentro de conduítes, pois antes o roteador ficava no andar de baixo e o cliente queria no andar de cima sem cabo exposto, então passamos pela tubulação e no final conectamos na ONU e como era o mesmo ramal o cliente ficou online só tem que mudar as informações do mesmo na documentação.
+
+EQUIPE:
+Matias e Artur 

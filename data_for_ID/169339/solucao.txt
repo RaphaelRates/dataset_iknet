@@ -1,0 +1,20 @@
+Laudo técnico / instalação 
+
+Ao chegar no endereço fomos recebidos pela mesma
+
+CTO ficava dentro de outro terreno então tivermos que subir na estradinha que tava lá na CTO, então quebramos o percurso do drop, mais primeiro tivemos que tirar uma sobra para o cabo descer do terreno lá de cima até o terreno da cliente que ficava em baixo.  Cabo descer no primeiro cômodo da casa que é a sala, casa não é forrada e o cabo passa por cima das telhas 
+
+Documentação:
+CTO:05 
+R:01
+PORTA:015
+Etiqueta:0224005
+
+Utilizado:
+1fixa fio 
+2 conectores APC 
+150 metros de drop 
+01 ont Huawei (9739)
+
+Equipe:
+Lohan / Rafael

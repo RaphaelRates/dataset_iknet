@@ -1,0 +1,23 @@
+Laudo técnico / instalação 
+
+Ao chegar no endereço fomos recebidos pelo mesmo
+
+O drop desce sentido a casa da cliente e depois vira a esquerda ancorado no pontalete da casa da cliente, passa por cima das telhas, e desce no segundo comodo da casa(cozinha) casa é não forrada. Colocamos o roteador perto do fogão da cozinha onde a cliente pediu 
+
+Documentação:
+RAMAL 00
+CTO 00
+PORTA 05
+ETIQUETA: 0234338
+
+Utilizado:
+100M de Drop
+03 APC
+06 Fixafios
+01 C20 (2234)
+1 ONU think(8402)
+1 fonte de 12v(9364)
+1 fonte de 9v(9392)
+
+Equipe:
+Lohan / Rafael

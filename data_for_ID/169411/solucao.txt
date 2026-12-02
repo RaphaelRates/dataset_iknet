@@ -1,0 +1,8 @@
+FORAM ATENDIDOS POR:pelo mesmo
+RAMAL:02
+CTO:04
+ETIQUETA: porta 8  0234391
+BAIRRO: estrela 
+OBSERVAÇÕES:chegamos no cliente e passamos o drop por completo deixando bem esticado pra não correr riscos de rompimento,passamos o drop,para dentro e deixamos sobra também,sinal -20dBm,não fizemos testes pois não tinha ninguém para provisionamento
+
+Gabriel e alisson

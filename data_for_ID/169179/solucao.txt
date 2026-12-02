@@ -1,0 +1,12 @@
+FORAM ATENDIDOS POR:pelo mesmo
+RAMAL:04
+CTO: 03
+ETIQUETA: 0230045 porta 8
+BAIRRO: cirolandia 
+OBSERVAÇÕES: Ao chegarmos à residência do cliente, realizamos a verificação do problema e identificamos que o cabo Drop estava cortado próximo ao poste onde havia ocorrido o rompimento. Registramos a situação por meio de vídeo e encaminhamos o material ao grupo operacional para conhecimento da equipe.Em seguida, realizamos a passagem de um novo Drop até a residência do cliente. Durante o percurso, enfrentamos dificuldades devido à presença de uma árvore, o que exigiu maior atenção e aumentou o tempo necessário para a execução do serviço. Após a conclusão da instalação, obtivemos sinal de -16 dBm e realizamos todos os testes necessários, constatando que a conexão estava funcionando normalmente.A pedido do cliente, também auxiliamos em algumas configurações na televisão, considerando sua idade e a dificuldade em realizar os procedimentos sozinho. Por fim, efetuamos a troca da senha do Wi-Fi conforme solicitado pelo cliente.
+
+Nova senha do Wi-Fi: Jn64656670@
+
+Serviço concluído com sucesso, sinal dentro dos parâmetros esperados e conexão funcionando normalmente.
+
+Gabriel e Alisson 

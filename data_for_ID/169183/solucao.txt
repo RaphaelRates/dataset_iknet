@@ -1,0 +1,8 @@
+FORAM ATENDIDOS POR: João 
+RAMAL: 04
+CTO:06
+ETIQUETA:0234381
+BAIRRO: Buriti 
+OBSERVAÇÕES:
+Roteador ficou bem centralizado, colocamos no corredor, tivemos que destelhar, difícil a passagem do cabo. 
+Tivemos que cortar uns 20m de Drop pois tinha dado um nó.

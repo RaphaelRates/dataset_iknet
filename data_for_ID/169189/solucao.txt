@@ -1,0 +1,7 @@
+FORAM ATENDIDOS POR:  a mesma 
+RAMAL:02
+CTO:06
+PORTA: 08
+ETIQUETA: 0234345
+BAIRRO: Santana 2
+OBSERVAÇÕES: a instalação foi tranquila, devido a casa da cliente ser próxima a CTO. Cliente pediu pra que a gente deixássemos o roteador na sala perto da porta. 
