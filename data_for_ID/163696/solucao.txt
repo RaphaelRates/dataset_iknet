@@ -1,0 +1,10 @@
+Ao chegarmos na residência fomos recebidos pela cliente a mesma acompanhou todo o procedimento, após analisarmos percebemos que havia uma emenda no Drop, então como era vizinha a nova residência, décimos recoar a mesma e passarmos um Drop novo da emenda até a nova residência, após finalizamos a conexão ficou funcionando e o sinal ficou de -19dBm. 
+
+Obs: tivemos dificuldade pois tínha uma curva muito próxima a gente e não dava para ter visão suficiente se vinha ou não veículos e tinha muitas motos passando em Auta velocidade. Demoramos um pouco pois a cliente pediu para a gente ajudar ela a mover um dos PCs dela para a nova residência para testar a internet, como ela foi muito cordial com a gente, décimos ajudá-la. 
+
+MATEIRAL usado:
+03-APC
+135m- Drop 
+07-fixa fio 
+
+Mateus/Ruy

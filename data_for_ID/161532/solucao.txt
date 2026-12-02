@@ -1,0 +1,39 @@
+LAUDO TÉCNICO DE INSTALAÇÃO
+
+Cliente: Edson Acídio Cavalcante dos Santos
+
+
+MATERIAIS UTILIZADOS
+
+- 01 ONT Huawei (7657)
+- 125 metros de cabo drop
+- 06 fixa-fios
+- 03 conectores APC
+
+
+DESCRIÇÃO DO SERVIÇO
+
+A equipe técnica compareceu à residência do cliente, sendo devidamente recebida no local. Inicialmente, foi realizada a análise de viabilidade técnica, com verificação da disponibilidade de portas e CTOs nas proximidades.
+
+Após a identificação de ponto adequado, iniciou-se a passagem do cabo drop. Observou-se que o bairro apresenta elevado nível de poluição visual devido ao excesso de cabeamento nos postes, o que dificultou o processo de instalação. Além disso, o imóvel, por se tratar de um apartamento com múltiplas divisões e trajetos internos complexos, exigiu maior esforço técnico para viabilização da passagem do cabo.
+
+Durante a execução, foi necessário realizar perfuração no telhado (estrutura chumbada), utilizando parafusadeira, a fim de permitir a entrada do cabeamento. Após tentativas, a passagem foi concluída com sucesso por meio de um conduite.
+
+Na etapa interna, o técnico João realizou a fixação dos equipamentos na parede, bem como a configuração dos mesmos. Inicialmente, foi aferido sinal de -29 dBm (considerado elevado). Após a substituição/refeito do conector, o sinal foi ajustado para -21 dBm, ficando dentro dos parâmetros técnicos aceitáveis.
+
+O cliente ficou com o link ativo, e a instalação foi concluída com êxito.
+
+
+
+DOCUMENTAÇÃO
+
+- Etiqueta: 096830
+- Ramal: 2
+- CTO: 7
+- Porta: 4
+
+
+EQUIPE RESPONSÁVEL
+
+- João
+- Lohan

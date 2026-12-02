@@ -1,0 +1,17 @@
+**Atendido por:** Breno
+
+**Diagnóstico:** Instalação com ONT.
+
+**Procedimento realizado:**
+Ao chegar à residência, a equipe iniciou a passagem do cabo a partir da CTO. Durante a execução do serviço, foi necessária a poda de uma árvore localizada em frente ao imóvel, pois seus galhos estavam obstruindo a passagem do cabeamento.
+
+Após a conclusão da instalação física, foram realizadas as configurações necessárias da ONT e a ativação do serviço. O cliente permaneceu com a conexão funcionando normalmente e os testes de validação foram executados com sucesso. No entanto, não foi possível anexar os resultados dos testes ao sistema.
+
+**Equipe:** Germano / Gabriel / Lohan
+
+**Materiais utilizados:**
+
+* 02 Conectores APC
+* 04 Fixa-fios
+* 01 ONT Huawei
+* 82 metros de cabo Drop

@@ -1,0 +1,23 @@
+VIVIANE DA SILVA LUCENA
+
+Laudo:
+Ao chegar na residência, fomos recebidos pela titular do contrato. A cliente solicitou que o roteador ficasse no corredor da casa, onde já haviam cabos de outros provedores passados. O PS fica localizado de frente a residência, foi necessário somente duas ancoragens, uma no poste e outra no pontalete, utilizamos um cabo do antigo provedor como guia.
+
+Instalação realizada com sucesso e todos os testes realizados e dentro dos parâmetros.
+
+SSID: VIVIANE
+Senha: viviane1520
+
+Acesso ao roteador:
+iknet0937
+
+Utilizado: 
+08 fixafios
+50 Metros de cabo UTP
+02 Conectores RJ45
+01 Roteador C20 (8009)
+01 Fonte de 48 (7921)
+02 Esticadores de fio
+
+Testes de IPV6 e velocidade em anexo.
+Equipe: Lohan/Ruy

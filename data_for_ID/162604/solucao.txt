@@ -1,0 +1,8 @@
+Atendidos por:,Isadora 
+Diagnóstico: Instalação com ONT 
+Procedimento: Identificamos que já tinha um cabo passado na casa da cliente, foi necessário, identificar o cabo por poste até a CTO e fazer o conector.
+Equipe: Germano/Lohan 
+Material:
+04 FIXA FIO 
+01 APC 
+01 ONT (8135)

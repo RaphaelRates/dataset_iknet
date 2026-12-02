@@ -1,0 +1,16 @@
+Atendidos por: Nene
+
+Diagnóstico: Instalação de ONT
+
+Procedimento: Cliente solicitou a instalação do equipamento na sala da residência. Após análise, verificamos que a CTO estava localizada próxima ao imóvel, facilitando o lançamento do cabeamento.
+
+Realizamos a passagem do cabo até o ponto solicitado pela cliente, efetuamos a instalação da ONT e concluímos todas as configurações necessárias para garantir o pleno funcionamento da conexão.
+
+Equipe: Germano / Lohan
+
+Material Utilizado:
+
+- 01 ONT
+- 02 APC
+- 05 Fixa Fio
+- 17m de Drop

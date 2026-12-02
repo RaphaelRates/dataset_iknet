@@ -1,0 +1,8 @@
+Atendidos por: CICERA 
+Diagnóstico: Instalação com ONT 
+procedimento: Já tinha cabo passado, colocamos o POWER METER. E o sinal estava nos padrões, colocamos a ONT e configuramos 
+Equipe:Germano/Lohan 
+MATERIAL:
+01 ONT 
+01 APC 
+8 FIXA FIO 

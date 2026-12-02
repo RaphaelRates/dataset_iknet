@@ -1,0 +1,10 @@
+Atendidos por:Rivaldo 
+Diagnóstico: Instalação com roteador 
+Procedimento: Cliente queria colocar o cabo na sala, foi necessário destelhar para colocar o cabo no local, após isso, realizamos o serviço interno instalando os equipamentos.
+Equipe: Germano/Ruy 
+Material:
+01 C20
+01 FONTE 48W 
+07 FIXA FIO 
+60M DE CABO UTP 
+02 RJ45

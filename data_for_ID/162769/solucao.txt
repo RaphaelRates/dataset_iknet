@@ -1,0 +1,10 @@
+Atendidos por: Simony 
+Diagnóstico: Instalação com ONT 
+PROCEDIMENTO: Já tinha cabo passado, entretanto, estava rompido, próximo da CTO, colocamos a emenda e puxamos para CTO 
+Equipe: Germano/Lohan 
+Material:
+03 APC 
+10FIXA FIO 
+01 ONT (8134)
+78M DE DROP 
+01 ADAPTADOR ÓPTICO

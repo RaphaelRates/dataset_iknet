@@ -1,0 +1,11 @@
+Ao chegar no local fomos recebidos por Cláudia, ao analisar o melhor local para o rádio começamos a passar o cabo para poder alinhar, então tivemos que usar dois canos para conseguir o melhor sinal, o melhor sinal conseguimos com menos 60 dbm, após isso fixamos os equipamentos e configuramos, a cliente subiu normalmente estava chegando 6 megas e 22 de upload. 
+
+Foi utilizado 
+1 Airgrid
+3 RJ45
+20 metros de UTP 
+
+Foi retirado 
+1 ONU think 
+
+José/ EDINALDO 

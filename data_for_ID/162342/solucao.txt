@@ -1,0 +1,6 @@
+Ao chegarmos na residência fomos recebidos pela cliente a mesma acompanhou todo o procedimento, após analisarmos Matias lembrou de um cliente que tinha feito a instalação que já não era mais cliente e ele era vizinho da cliente, verificamos o drop e estava em bom estado, fizemos o conector nele e fomos verificar na CTO e estava chegando luz, refizemos o conector da CTO e voltamos para conferir o sinal e estava chegando -20dBm, então passamos o drop para dentro e fizemos a instalação da ONT, por algum motivo Yan informou que estava dando erro nas duas ONTs que testamos, ele fez vários testes até conseguir resolver o problema, logo após a cliente ficou online. 
+
+MATEIRAL USADO HOJE:
+02-APC
+
+MATEUS/Matias 

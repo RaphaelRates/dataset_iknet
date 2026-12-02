@@ -1,0 +1,9 @@
+Atendidos por: José Henrique 
+Diagnóstico:Instalação com ONR 
+PROCEDIMENTO: chegamos no local e o cliente disse onde queria colocar os equipamentos, após isso, começamos a puxar da cto, foi necessário realizar uma travessia, após passamos o cabo para casa da cliente, fizemos os conectores e configuramos o equipamento.
+Equipe:Germano/Lohan/ Gabriel 
+Material: 
+02APC 
+54 de DROP 
+7FIXA FIO 
+01 ONT HUAWEI (8070)

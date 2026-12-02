@@ -1,0 +1,14 @@
+INSTALAÇÃO REALIZADA
+A CLIENTE FICOU CONECTADA NA:
+CTO 03
+Ramal 01
+Porta 14
+ETQ 0228005
+A titular Jadi suziane foi quem acompanhou a gente durante a instalação, então a gente puxou o drop até o condomínio dela, para chegar o cabo na residência dela tivemos que fazer uma poda nos matos para levar o drop por trás do condomínio, foi a parte mais demorada, pois tivemos que abrir caminho para levar a escada e a bobina, mas deu certo a distancia da CTO e o condomínio não era compatível com a viabilidade acabou passando um picou, mas deu certo e quando terminamos de passar o drop, o sinal ficou -22 dbm, foi feito os testes e está tudo funcionando.
+Foi utilizado:
+450m de drop
+02 conectores APC 
+12 fixa fios 
+01 ONU think - 8211
+01 C20 - 5104
+Matias e Artur

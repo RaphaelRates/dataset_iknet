@@ -1,0 +1,14 @@
+Ao chegarmos na residência fomos recebidos pelo caseiro Sr. Manel, o mesmo acompanhou todo o procedimento, após analisarmos percebemos que já havia um Drop passado, então recuamos o Drop até o local aonde nos foi pedido, fizemos o conector e verificamos o sinal, estava chegando -19dBm, então decidimos colocar a lanterna e verificamos se estava em alguma das nossas CTOs, entramos em contato com Yan e perguntamos aonde teria CTO disponível, ele mandou a localização e fomos seguindo o Drop para vermos se iria para o mesmo destino, coincidentemente ele estava indo, então decidimos vir baixando o Drop para identificamos qual era ele, após algum tempo conseguimos identificar o Drop e estava na porta 03, ligamos para Yan e o mesmo informou que a cliente que está a nela tinha pedido uma mudança de localidade e a porta ficou disponível, então logo após voltamos esticando o Drop novamente e fizemos a parte interna, logo após a conexão ficou chegando mais que o contratado. 
+
+Informações da instalação:
+RAMAL:01
+CTO:08
+PORTA:03
+
+Material usado:
+02-APC 
+Drop reutilizado
+01-C20-SEM PATRIMÔNIO 
+01-ONU THINK-7689
+
+Mateus/Ruy

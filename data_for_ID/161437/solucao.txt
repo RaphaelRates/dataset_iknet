@@ -1,0 +1,22 @@
+LAUDO TÉCNICO DE INSTALAÇÃO
+Cliente: Consórcio Cinturão das Águas do Ceará
+Materiais Utilizados
+60 m de cabo drop
+02 conectores APC
+06 fixa-fios
+Descrição do Serviço
+Ao chegarmos ao imóvel, fomos recebidos pelo responsável, Sr. Ailton.
+A solicitação referia-se a uma troca de endereço, sendo que o equipamento já se encontrava no novo local.
+Iniciamos a passagem do cabo drop desde a CTO até a residência do cliente. Durante o trajeto, havia uma travessia, a qual foi viabilizada pelo técnico João com o auxílio de vara de manobra.
+A residência é do tipo duplex e possui forro. O cabeamento foi realizado utilizando um furo já existente, evitando a necessidade de novas perfurações.
+Após a conclusão da parte externa, foi realizada a instalação interna, incluindo a fixação dos equipamentos na parede e a devida configuração dos mesmos.
+O sinal aferido foi de -19 dBm, estando dentro dos parâmetros técnicos estabelecidos.
+Ao final, a instalação foi concluída com êxito, deixando o cliente com o link ativo e em pleno funcionamento.
+Documentação
+Etiqueta: 096829
+CTO: 3
+Ramal: 2
+Porta: 4
+Equipe Responsável
+João
+Lohan

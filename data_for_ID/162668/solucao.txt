@@ -1,0 +1,12 @@
+INSTALAÇÃO REALIZADA COM SUCESSO.
+O cliente ficou conectado na:
+S.DB:R1-CTO-03
+Porta 02 
+ETQ: 096880
+
+O sinal ficou -17dbm, a instalação foi um pouco demorada, por conta do local que passava o drop era por cima do fôrro e tinha que tirar as proteções e ir passando o drop aos poucos pelo vão do corretor, quando chegamos no local tivemos um problema por conta que o guia que deixaram não vinha quando a gente puxava e quando mandavamos o drop ele travava no trajeto, retornamos para o almoço e a tarde o eletricista ficou de ir lá para nós orientar como concluir a instalação, na parte da tarde voltamos no local e cortamos o fôrro com autorização do cliente e do chefe encarregado da WR. De nome Bruno, e cortamos e vimos que o conduíte não estava completo, colocamos de um pro outro e terminamos de passar o drop após a passagem fizemos o conector e configuramos a ONT Huawei, cliente online, quem acompanhou toda instalação foi o dono do escritório João Bosco.
+Foi utilizado:
+200m de drop
+01 ONT Huawei 
+02 conectores APC 
+Matias e Artur 

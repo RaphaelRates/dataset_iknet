@@ -1,0 +1,9 @@
+Atendidos por: Cícero 
+Diagnóstico: Instalação 
+Procedimento: Já tinha cabo passado na residência da cliente, vericamos se estava funcionando no ps, tivemos que refazer a duas pontas dos conectores e conectar o cabo no ps que estava desplugado.
+Equipe:Germano/Lohan/Gabriel 
+Material: 
+04RJ45
+01 C20 
+01 FONTE 48w
+08 FIXA FIO

@@ -1,0 +1,13 @@
+INSTALAÇÃO REALIZADA
+A CLIENTE FICOU CONECTADA NA:
+CTO 07
+Ramal 07
+Porta 01
+ETQ 096879
+A titular Fabiana preciliano, foi quem acompanhou toda instalação que foi tranquila a residência era próximo da CTO, instalação tranquila algumas árvores para livrar no percurso, mas foi fácil e o sinal ficou -17dbm, foi feito os testes e está tudo certo.
+Foi utilizado:
+130m de drop
+02 conectores APC 
+08 fixa fios 
+01 ONT Huawei - 7667
+Matias e Artur

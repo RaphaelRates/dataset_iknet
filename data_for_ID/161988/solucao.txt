@@ -1,0 +1,1 @@
+Ao chegar no local verifiquei que o roteador da bomba estava conectado na porta lan, ao colocar na porta wan do roteador a internet voltou  a funcionar.

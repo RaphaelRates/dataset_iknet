@@ -1,0 +1,9 @@
+Atendidos por: Romilson 
+Diagnóstico: Instalação com ONT 
+Procedimento: puxamos da CTO até a casa do cliente.
+Equipe: Germano/Lohan/ Ruy 
+Material:
+72M de Drop 
+03 APC 
+13 FIXA FIO 
+01 ONT 7644

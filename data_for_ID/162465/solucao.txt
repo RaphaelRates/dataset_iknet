@@ -1,0 +1,9 @@
+Atendidos por: ALANE 
+Diagnóstico: Instalação com ONT
+procedimento: Cliente queria colocar os equipamentos na sala, começamos a puxar pela CTO, na qual foi necessário livrar o cabo de uma árvore, após livrar, realizamos a passagem do cabo para casa do cliente.
+Equipe: Germano/Lohan/Gabriel 
+Material:
+08FIXA FIO 
+01 ONT HUAWEI 7600
+162M DE DROP 
+02 FIXA FIO

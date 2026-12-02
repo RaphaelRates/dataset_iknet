@@ -1,0 +1,9 @@
+Atendidos por:Cícero 
+Diagnóstico: instalação com ONT 
+procedimento: cliente queria colocar o equipamento no comércio dele, começamos a puxar da CTO até a casa do cliente,  passamos o cabo pelo muro para livrar do pé de manga, após isso, detalhamos para acessar o local onde o cliente queria o equipamento.
+Equipe: Germano/Lohan 
+Material:
+02 Apc 
+08 fixa fio 
+01 ONT HUAWEI 
+144M DE DROP

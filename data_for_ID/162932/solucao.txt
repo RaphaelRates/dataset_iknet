@@ -1,0 +1,9 @@
+Ao chegar no local fomos recebidos por Maria, ao perguntar onde queria o roteador fomos para o PS mais próximo, então começamos puxar o cabo até o pontalete tá quente e em seguida jogamos o cabo para dentro, fixamos os equipamentos configurando cliente subiu normalmente. 
+
+Foi utilizado 
+1 C20
+10 Fixa fios
+3 RJ45
+83 metros de UTP
+
+José/ Edinaldo 

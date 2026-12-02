@@ -1,0 +1,11 @@
+Atendidos por:Juliana 
+Diagnóstico: instalação com C20 
+Procedimento: Cliente queria colocar na sala, puxamos o cabo do PS até a casa do cliente. APÓS passarmos o cabo para dentro, erramos um conector, e refizemos, após isso cliente ficou online.
+Equipe,:Germano/Lohan
+Material:
+03 RJ35 
+03 ESTICADOR DE cabo 
+01 C20 (3619)
+01 FONTE 48W 
+67M DE CABO UTP
+03 FIXA FIO

@@ -1,0 +1,12 @@
+INSTALAÇÃO REALIZADA
+A CLIENTE FICOU CONECTADA NA:
+CTO 07
+Ramal 01
+Porta 06
+ETQ 096839
+A titular Leonor Massaranduba foi quem acompanhou a gente durante a instalação, na residência já havia drop passado e com sinal de -16 dbm, só fomos verificar de onde vinha o drop da cliente, após a instalação fizemos os testes e está chegando 230mb, cliente online.
+Foi utilizado:
+01 conector APC 
+08 fixa fios 
+01 ONT Huawei 
+Matias e Artur

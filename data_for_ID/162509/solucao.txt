@@ -1,0 +1,7 @@
+REINSTALAÇÃO REALIZADA.
+A gente passou outro drop utilizando a mesma porta da CTO da cliente, atravessamos uma plantação num terreno para pingar no outro poste para chegar a residência do cliente, mas era bem próximo da CTO, a cliente ficou com sinal de -29 tbm, devido aos problemas nas CTO's no Epon brejinho que ficaram para ser resolvido segunda feira, mas a cliente está online.
+Foi utilizado:
+70m de drop
+02 conectores APC 
+08 fixa fios 
+Matias e Artur 

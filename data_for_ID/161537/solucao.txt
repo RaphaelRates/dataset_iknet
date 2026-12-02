@@ -1,0 +1,24 @@
+LAUDO TÉCNICO DE INSTALAÇÃO
+Cliente: Maria Eduarda Taveira
+
+MATERIAIS UTILIZADOS:
+90 m de cabo drop
+1 ONT Huawei 7656
+3 conectores APC
+5 fixa-fios
+DESCRIÇÃO DO SERVIÇO:
+
+Chegamos à residência da cliente e fomos recebidos por seu esposo. Iniciamos a execução da ordem de serviço averiguando a disponibilidade de portas na CTO mais próxima. Foi confirmada a presença de 3 portas livres.
+Em seguida, iniciamos o lançamento do cabo até a residência da cliente, a qual se tratava de um imóvel forrado, sendo necessário realizar um furo no forro para viabilizar a passagem do cabo.
+Lohan subiu, destelhou e retelhou, colocando a ponta do cabo para o interior da residência, enquanto João auxiliava na parte externa. Após a conclusão dessa etapa, João realizou a instalação interna, com a fixação dos equipamentos na parede e a configuração dos mesmos.
+Ao final, a cliente ficou com o link ativo, com sinal aferido em -23 dBm (CTO splitada com 16 portas), dentro dos parâmetros estabelecidos, sendo a instalação concluída com êxito.
+
+DOCUMENTAÇÃO:
+CTO: 3
+Ramal: 1
+Porta: 4
+Etiqueta: 0228018
+
+EQUIPE RESPONSÁVEL:
+João
+Lohan

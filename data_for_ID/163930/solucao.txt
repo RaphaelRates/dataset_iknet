@@ -1,0 +1,9 @@
+Atendidos por: Guilherme 
+Diagnóstico: Instalação de ONT na empresarial fip 
+Procedimento: Diversos que fazer uma análise de todo percurso para descobrir o melhor local para realizarmos a passagem do Drop, após isso, começamos a puxar o cabo da CTO até o empresarial. Realizamos as testes e cliente está online.
+Equipe:Germano/Lohan 
+Material:
+98M de DROP 
+02APC 
+01 ONT HUAWEI 
+06 FIXA FIO

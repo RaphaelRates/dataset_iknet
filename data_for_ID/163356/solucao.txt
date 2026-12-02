@@ -1,0 +1,10 @@
+Atendidos por: Larissa 
+Diagnóstico: Instalação com C20 
+Procedimento: identificamos 2 ps próximo a residência, estavam inativos, realizamos a passagem do cabo, deu cabo, porém a conexão não subiu, será necessário realizar a manutenção do ramal.
+Equipe: Germano/Lohan 
+Material:
+03 RJ45 
+03 ESTICADOR DE cabo 
+01 C20 (8252)
+01 FONTE 48W 
+58 M DE CABO UTP

@@ -1,0 +1,9 @@
+Foi feito a reinstalação da cliente que saiu da rua T-09 e foi para a rua P-17 nas malvinas, a cliente já tinha os equipamentos e a gente puxou o cabo novo até o PS mais próximo, tivemos que trocar a fonte 48v da cliente que estava queimada, e após isso a cliente ficou online.
+Foi utilizado:
+01 fonte 48v - 7895
+55m de cabo UTP 
+02 conectores RJ45 
+02 esticadores de cabo 
+Foi retirado:
+01 fonte fit 48v
+Matias e Artur 

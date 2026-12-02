@@ -1,0 +1,8 @@
+atendidos por: Glécia 
+Diagnóstico: Instalação com Ont 
+Procedimento: cliente queria colocar os equipamentos na sala, foi necessário destelhar para passar o cabo no local que a cliente desejava, e realizar travessia.
+Equipe: Germano/Lohan 
+65 M DE DROP 
+01 ONT 8144
+02 APC 
+09 FIXA FIO

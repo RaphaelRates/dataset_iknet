@@ -1,0 +1,8 @@
+Atendidos: Luan 
+Diagnóstico: Instalação com ONT 
+Procedimento: Cliente queria colocar na sala, puxamos o cabo da CTO até a casa do cliente, foi necessário destelhar.
+Equipe: Germano/Lohan 
+Material:
+02 APC
+01 ONT HUAWEI ( 8095)
+86M DE CABO DROP

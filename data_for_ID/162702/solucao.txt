@@ -1,0 +1,8 @@
+Atendidos por:Yan 
+Diagnóstico: Instalação com ONT 
+Procedimento: já tinha cabo passado foi necessário apenas refazer o conector.
+Equipe: Germano/Lohan 
+Material:
+06 FIXA FIO 
+01 APC 
+01 ONT 8137

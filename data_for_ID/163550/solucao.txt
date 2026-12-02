@@ -1,0 +1,17 @@
+Ao chegarmos na residência fomos recebidos pela cliente a mesma acompanhou todo o procedimento, após analisarmos percebemos que tinha um CTO próxima, batemos a escada e percebemos que tinha duas portas livre, então passamos o Drop, tivemos uma dificuldade na hora de passar o Drop para dentro pois tinha uma calha de zinco que tampava 2 palmos dificultando o acesso ao canto da parede por onde a cliente queria que passasse o Drop, porém com muito cuidado conseguimos, ao finalizamos o sinal ficou de -17dBm. 
+
+Informações da instalação:
+
+Cliente:9945k
+
+Ramal:03
+CTO:03
+Porta:04
+Etiqueta: 0228048
+
+Mateiral usado:
+40M-drop 
+02-APC 
+05-fixa fio 
+
+Mateus/Ruy

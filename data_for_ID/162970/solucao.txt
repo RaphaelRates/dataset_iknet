@@ -1,0 +1,10 @@
+Ao chegar no local fomos recebidos por Cícera, ao analisar o melhor local para o rádio, começamos a alinhar, o melhor local foi na JK com o sinal de -52dbm, então passamos 9 cabo para dentro e fixamos os equipamentos, após isso cliente online e ativo. 
+
+Foi utilizado 
+1 Airgrid
+1 840n
+3 RJ45
+12 fixa fios
+25 metros de UTP 
+
+José/ EDINALDO 

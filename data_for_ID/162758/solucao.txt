@@ -1,0 +1,14 @@
+INSTALAÇÃO REALIZADA COM SUCESSO.
+A cliente ficou conectada no.
+PP-02 das Malvinas
+Porta: 03
+ETQ: 096881
+
+O sinal ficou -22 dbm, a chave estava comigo o técnico Matias, pois a instalação era na casa de um familiar meu, o ramal do PP-02 estava apagado e para evitar trocar os PS no ramal todo para atender apenas ela a gente puxou do Epon na fibra para evitar problemas futuros por conta das chuvas inesperadas, puxamos o drop até quase o final da P5, pois ela morava quase no final da rua, utilizamos as duas escadas, para ser mais rápido a passagem do drop e deu certo havia apenas umas árvores no percurso, mas conseguimos livrar.
+Foi utilizado:
+01 C20 
+01 ONU think 
+220m de drop
+08 fixa fios 
+02 conectores APC 
+Matias e Artur 

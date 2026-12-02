@@ -1,0 +1,23 @@
+*Laudo:*
+*Por quem a equipe foi atendida.* 
+        Paulo silva 
+*Qual foi o diagnóstico evidenciado.* 
+        Troca de um c20 para um ont 
+*Qual foi o procedimento de correção efetuado.* 
+        Substituição do roteado de um c20 para um ont 
+*Quem fazia parte da equipe.*
+         Kayo/romão 
+*Quais materiais foram utilizados.*
+         Uma ont 
+*Observações pertinentes para futuras visitas.*
+         Nao tem 
+
+*Anexos na finalização da OS.*
+Teste de banda.
+Teste de ipv6.
+Foto equipamentos e local de instalação.
+Etiqueta identificadora do cliente
+Instalação na CTO. (Quando acessar a CTO)
+Etiqueta caixa/bonina de cabo e lote.
+
+

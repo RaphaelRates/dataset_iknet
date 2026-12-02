@@ -1,0 +1,9 @@
+Ao chegar no local fomos recebidos por Fabiano, ao analisar o melhor local pro rádio e passamos logo o cabo para dentro, o radio ficou em cima da laje apontado para o PROUBE_P3 com sinal de -64dbm, após isso fixamos os equipamentos e o cliente subiu normalmente.
+
+Foi utilizado 
+3 RJ45
+20 metros de UTP
+10 fixa fios
+1 Litebeam
+
+José) Edinaldo 

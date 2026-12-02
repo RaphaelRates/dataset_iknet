@@ -1,0 +1,13 @@
+INSTALAÇÃO REALIZADA
+A CLIENTE FICOU CONECTADA NA:
+CTO 06
+Ramal 07
+Porta 08
+ETQ 093095
+O titular José Barboza, foi ele quem acompanhou toda instalação que foi tranquila a residência era próximo da CTO, mas tivemos que pingar o drop na residência da mãe dele com autorização do mesmos, pois havia algumas árvores no trajeto que não dava visão direta pra casa do cliente após livrar a gente puxou pra residência dele e terminamos de passar o drop, o sinal ficou -22dbm, foi feito os testes e está tudo certo.
+Foi utilizado:
+140m de drop
+02 conectores APC 
+08 fixa fios 
+01 ONT Huawei - 7653
+Matias e Artur

@@ -1,0 +1,9 @@
+Atendidos por:ALEKSIA 
+Diagnóstico: instalação com ONT 
+Procedimento: cliente queria colocar na sala, começamos a puxar da casa até a CTO, após finalizarmos a instalação, fomos na casa da cliente, na qual estava dando sinal alto, refizemos o conector da casa mas não baixava, fomos até o conector da CTO, após refazermos, sinal ficou -16, cliente online conforme os padrões da empresa.
+Equipe: Germano/Lohan 
+Material:
+04 APC 
+148M de Drop 
+01 ONT HUAWEI 8101
+02 FIXA FIO

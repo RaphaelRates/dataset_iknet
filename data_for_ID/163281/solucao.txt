@@ -1,0 +1,10 @@
+Atendidos por:Clara 
+Diagnóstico: Instalação com ONT 
+PROCEDIMENTO: CLIENTE WUERIA COLOCAR O ROTEADOR NA SALA, verificamos que tinha porta disponível na EPOn, após realizamos a instalação, passamos o cabo para dentro da casa, e realizamos as configurações, cliente online conforme os padrões da empresa.
+Equipe: Germano/Lohan 
+Material:
+02 APC 
+01 C20 
+01 ONU THINK 
+112M DE DROP 
+05 FIXA FIO

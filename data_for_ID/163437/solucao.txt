@@ -1,0 +1,7 @@
+Troca de plano, foi preciso trocar os aparelhos era um C20 e uma ONU Datacom, foi trocado por uma ONT devidamente configurada e fixada na parede, feito os testes ficou funcionando normalmente.
+Foi ultilizado 
+01 ONT
+Retirado 
+01 C20
+ONU Datacom 
+Ermeson/Cezar 

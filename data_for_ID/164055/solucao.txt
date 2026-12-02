@@ -1,0 +1,9 @@
+Atendidos: Maria Aline 
+Diagnóstico:Instalação com ONT 
+Procedimento:  chegamos na cliente e começamos a puxar da cto até a casa da cliente, realizamos os testes e cliente ficou online 
+Equipe:Germano/Lohan 
+Material:
+02 APC 
+148m de Drop 
+01 ONT HUAWEI (6796)
+06FIXA FIO

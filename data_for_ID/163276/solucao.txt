@@ -1,0 +1,10 @@
+Ao chegar no local fomos recebidos por Antônio, ao analisar onde ficava o melhor local para o roteador fomos para o PS mais próximo, começamos puxar o cabo do PS até a casa do cliente e fixamos os aparelhos, configuramos e fizemos os teste, estava chegando o contratado, cliente online.
+
+Foi utilizado 
+30 metros de UTP
+2 RJ45
+1 C20
+1 fonte 48
+2 esticador 
+
+José/ EDINALDO 

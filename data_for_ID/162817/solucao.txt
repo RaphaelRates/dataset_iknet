@@ -1,0 +1,9 @@
+Atendidos por:Maria 
+Diagnóstico: Instalação com ONT 
+Procedimento: Cliente queria colocar na sala os equipamentos, foi necessário destelhar e realizar travessia.
+Equipe: Germano/Lohan 
+Material:
+01 ONT 
+07 FIXA FIO 
+02 APC
+75M DE  DROP

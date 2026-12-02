@@ -1,0 +1,9 @@
+Atendidos por: JOSE RAY 
+DIAGNÓSTICO: INSTALAÇÃO COM ROTEADOR 
+PROCEDIMENTO: JA TINHA CABO PASSADO, mas o sinal estava dando alto, identificamos que o sinal na CTO estava alto. Necessitando de manutenção.
+Equipe: Germano/,Lohan/Gabriel 
+Material:
+03 APC 
+01 C20 8026
+01 ONU THINK 7703
+06 FIXA FIO

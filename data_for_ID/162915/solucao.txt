@@ -1,0 +1,9 @@
+Atendidos por:Ian 
+Diagnóstico: Instalação com ONT 
+Procedimento: Cliente queria colocar o equipamento na varanda, CTO ficava próximo a residência, após realizamos a instalação, configuramos e cliente ficou online.
+Equipe: Germano/Lohan 
+Material:
+01 ONT 
+02 APC 
+09 FIXA FIO 
+44 M DE DROP 

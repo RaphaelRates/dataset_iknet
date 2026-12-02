@@ -1,0 +1,9 @@
+Ao chegar no local fomos recebidos por Arlindo, ao ver onde ele queria o roteador, fomos para a CTO mais próximo, começamos a puxar o cabo até a residência do cliente e passar para dentro, fixamos o cabo e os equipamentos na casa e configuramos, o cliente subiu normalmente.
+
+Foi utilizado 
+1 ONT
+2 APC
+12 fixa fios
+ 80 metros de DROP
+
+José/ Edinaldo 

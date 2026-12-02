@@ -1,0 +1,11 @@
+Atendimento realizado por: Bernardo
+Diagnóstico: Necessidade de instalação de conexão com roteador.
+Procedimento realizado:
+Foi efetuado o lançamento de cabo até a CTO da cliente, garantindo a viabilidade da conexão e preparação da infraestrutura para ativação do serviço.
+Equipe responsável: Germano / Lohan
+Materiais utilizados:
+299 metros de cabo drop
+01 unidade C20 (2185)
+01 unidade ONU Think 5395
+02 conectores APC
+08 unidades de fixa-fio

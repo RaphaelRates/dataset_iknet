@@ -1,0 +1,9 @@
+Atendidos por:Paulo 
+Diagnóstico: Instalação com ONT
+PROCEDIMENTO: CLIENTE QUERIA COLOCAR O ROTEADOR NA SALA, PUXAMOS DA CTO ATE A CASA DO CLIENTE, foi necessário destelhar para acessar o local, após isso realizamos as configurações e os testes de velocidade, cliente online conforme os padrões da empresa.
+Equipe: Germano/Lohan 
+Material:
+01 ONT HUAWEI (8112)
+02 APC 
+03 FIX fio 
+65m de Drop

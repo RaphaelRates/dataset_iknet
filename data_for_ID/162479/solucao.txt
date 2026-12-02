@@ -1,0 +1,2 @@
+Feito testes pra macaúba e solzinho o sinal não diminuiu além de -71 foi comunicado ao cliente que iríamos tentar novamente com uma antena de 27dbi, mas novamente foi inviável
+Cézar Ermeson 

@@ -1,0 +1,9 @@
+Atendidos por: Ana Lucia 
+Diagnóstico: Instalação com fibra
+Procedimento: puxamos da cto para casa da cliente, casa da cliente é forrada, foi necessário realizar um furo no forro. 
+Equipe:Germano/Lohan/ Gabriel 
+Material:
+02 APC 
+01 ONT HUAWEI 
+75M DE DROP
+08FIX fio

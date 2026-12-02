@@ -1,0 +1,23 @@
+*Laudo:*
+*Por quem a equipe foi atendida.* 
+       Bela vista 
+*Qual foi o diagnóstico evidenciado.* 
+       Instalação 
+*Qual foi o procedimento de correção efetuado.* 
+        Instalação de roteador para câmera do pau da Bandeira 
+*Quem fazia parte da equipe.*
+        Kayo/Romão 
+*Quais materiais foram utilizados.*
+         C20
+98 metros de Cabo 
+6 fixa fio 
+*Observações pertinentes para futuras visitas.*
+         Não tem 
+
+*Anexos na finalização da OS.*
+Teste de banda.
+Teste de ipv6.
+Foto equipamentos e local de instalação.
+Etiqueta identificadora do cliente
+Instalação na CTO. (Quando acessar a CTO)
+Etiqueta caixa/bonina de cabo e lote.

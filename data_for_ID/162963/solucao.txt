@@ -1,0 +1,9 @@
+Atendidos por: Rafael 
+Diagnóstico: instalação
+Procedimento: cliente queria colocar o equipamento na sala, puxamos da CTO até a casa do cliente, no qual tivemos que livrar de diversas árvores para conseguir acessar a casa do cliente, deixamos apenass o cabo pois no local não tinha internet.
+Equipe: Germano/Lohan 
+Material:
+98M de Drop 
+02 APC
+01 ONT 8115
+12 FIXA FIO

@@ -1,0 +1,11 @@
+Atendidos por:Robson 
+Diagnóstico: Instalação com roteador 
+Procedimento: realizamos a instalação com roteador 840w, foi necessário analisar o melhor local para o sinal. 
+Equipe:Germano/Lohan/Gabriel 
+Material: 
+02 BUCHA 
+01 antena air grid 
+30 M DE CABO UTP 
+03 RJ45
+02 parafuso 
+01  roteador 840w

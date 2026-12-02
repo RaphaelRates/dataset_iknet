@@ -1,0 +1,10 @@
+Reinstalação feita com sucesso, também disponibilidade a fibra, ficou conectada na CTO-06, RAMAL-03, PORTA -5, com sinal de -19dbm, feito os testes ficou funcionando normalmente, ONT devidamente configurada e fixada na parede de acordo com o padrão da empresa. Feito os testes ficou funcionando normalmente.
+CTO -06
+Ramal -03
+Porta-05
+Etiqueta 0228080
+
+Foi utilizado 
+04 Fixa fios 
+80m de Drop 
+Cezar/Ermeson 

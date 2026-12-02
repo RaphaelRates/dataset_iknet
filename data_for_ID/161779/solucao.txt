@@ -1,0 +1,10 @@
+Atendidos por:Regina 
+Diagnóstico: Instalação com ont 
+Procedimento: Puxamos o cabo da CTO até a casa da cliente, e colocamos o cabo pelo Canuite 
+Equipe: Germano/Lohan 
+Material:
+01 ONT 7631
+88 M DE DROP 
+03 FIXA FIO 
+02 APC
+Obs: não conseguir anexar os testes 

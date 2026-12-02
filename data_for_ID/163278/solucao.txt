@@ -1,0 +1,9 @@
+Atendidos por: Erica
+Diagnóstico: Instalação com ONT
+Procedimento: Ao chegar ao local, verificamos que já havia cabeamento previamente instalado. Durante a inspeção e acompanhamento do cabo, identificamos um rompimento no trajeto. Foi realizada uma emenda para correção da falha e, após os testes necessários, a conexão foi restabelecida com sucesso, deixando o cliente novamente on-line.
+Equipe: Germano / Lohan
+Materiais utilizados:
+04 APC
+123m de Drop
+03 Fixa-fio
+01 ONT Huawei

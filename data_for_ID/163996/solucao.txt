@@ -1,0 +1,3 @@
+Diagnóstico: instalação com ONT 
+procedimento: Puxamos da CTO até a barraca do cliente, deixamos o conector feito para a equipe colocar a ONT 
+EQUIPE:Germano/Kayo

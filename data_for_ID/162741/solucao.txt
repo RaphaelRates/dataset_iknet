@@ -1,0 +1,8 @@
+Atendidos por:  Antônio 
+Diagnóstico: Instalação de ONT 
+procedimento: Cliente queria colocar os equipamentos na sala, puxamos da CTO para casa do cliente, foi necessário livrar de diversas árvores.
+Equipe: Germano/Lohan 
+189M de Drop 
+02 APC 
+01 ONT 8151 
+07 FIXA FIO

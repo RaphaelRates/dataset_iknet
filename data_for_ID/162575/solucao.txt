@@ -1,0 +1,7 @@
+Atendidos por: Zenaide 
+Diagnóstico: Instalação com ONT 
+Procedimento: Tinha um cabo passado na casa da cliente, entretando, estava LOS, identificamos que tinha uma emenda próxima da casa da cliente que estava rompida, refizemos o conector e o sinal normalizou, fizemos um furo no pvc e colocamos o cabo para dentro, foi necessário destelhar.
+Equipe: Germano/Lohan 
+Material:
+01 ONT 
+03 APC

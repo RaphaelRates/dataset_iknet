@@ -1,0 +1,12 @@
+Atendidos por: Diego
+Diagnóstico: Instalação com ONT
+Procedimento:
+O cliente solicitou a instalação de uma ONT na capela. Iniciamos o lançamento do cabo drop pela residência, sendo necessário realizar ancoragem em duas árvores devido à ausência de poste nas proximidades. Em seguida, o cabo foi ancorado nos postes existentes até o ponto da CTO.
+Para a conexão na CTO, foi necessária a realização de uma travessia em via com intenso fluxo de caminhões, sendo executada com segurança no momento oportuno. Ao chegar na CTO, foram realizados os conectores e finalizada a instalação.
+Cliente entregue online, dentro dos padrões da empresa.
+Equipe: Germano / Ruy
+Material:
+232m de Drop
+01 ONT Huawei 7623
+08 Fixa-fio
+02 APC

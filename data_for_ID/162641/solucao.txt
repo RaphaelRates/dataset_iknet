@@ -1,0 +1,10 @@
+Atendidos por: Ana
+Diagnóstico: Instalação com ROTEADOR 
+Procedimento: cliente queria colocar no quarto os equipamentos, começamos pelo PS até a casa, foi necessário realizar duas travessia até a casa do cliente 
+Equipe:Germano/Lohan
+Material:
+10 FIXA FIO 
+02 RJ45 
+01 C20 
+01 FONTE 
+03 ESTICADOR DE CABO

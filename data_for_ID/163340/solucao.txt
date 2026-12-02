@@ -1,0 +1,10 @@
+Ao chegar no local foram recebidos por Levi, então fomos até a CT onde o cabo dele estava fora, só que não havia porta, então fizemos uma emenda até a próxima CTO, que o cabo ficou no ramal 2 cto1 porta 2, depois fomos na casa do cliente ver quanto estava de sinal, o sinal ficou menos 24, a conexão do cliente se normalizou.
+
+Foi utilizado 
+100 metros de DROP
+5 APC
+1 tubo de emenda
+1 adaptador 
+
+
+José EDINALDO 

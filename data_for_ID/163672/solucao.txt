@@ -1,0 +1,9 @@
+Atendidos por: Maria 
+Diagnóstico: Instalação com ONT 
+procedimento: chegamos no local, cliente queria colocar no comércio dela, começamos a puxar pela CTO, foi necessário realizar 4 travessia para chegar até o local, cliente online conforme os padrões da empresa. 
+Equipe: Germano/Romão 
+Material: 
+02 APC 
+401M DE DROP 
+01 ONT HUAWEI 
+02 FIXA FIO 

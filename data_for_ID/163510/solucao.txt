@@ -1,0 +1,21 @@
+Atendidos: Úrsula Lins 
+Diagnóstico: Instalação com ONT 
+Procedimento: Chegando no local, fomos recebidos pela Úrsula, já havia um cabo passado, .
+Informações pertinentes: 
+Equipe:Mateus/Lohan
+Material:   
+01-ONT HW-8321
+
+Informações da instalação:
+CTO-04
+RAMAL-01
+PORTA-010228078
+ETIQUETA-
+
+Informações do SSID:
+Nome da rede:
+IKNET-2.4G_RS
+IKNET-5G_RS
+
+SENHA:
+Rs.1922@

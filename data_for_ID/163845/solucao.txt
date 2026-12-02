@@ -1,0 +1,18 @@
+Ao chegarmos na residência fomos recebidos pela cliente a mesma acompanhou todo o procedimento, após analisarmos percebemos que tinha um CTO próxima, batemos a escada e percebemos que tinha três portas livres , então passamos o Drop, tivemos uma dificuldade na hora de ancorar o Drop, pois fora as bandeirinhas o poste estava cheio de alguns gatos de energia para iluminação dos palcos entre outras iluminações, também foi difícil passar o Drop para dentro pois, o único local era por uma caixa de passagem que tinha um pequeno furo ao de não passava nada, porém com muito cuidado conseguimos. Ao finalizamos o sinal ficou de -16dBm. 
+
+Informações da instalação:
+
+Cliente:Glerton Luiz Filgueira Sampaio Neto
+
+Ramal:03
+CTO:03
+Porta:06
+
+
+Mateiral usado:
+64M-drop 
+01-ONT HUAWEI-8082
+02-APC 
+08-fixa fio 
+
+Mateus/Ruy

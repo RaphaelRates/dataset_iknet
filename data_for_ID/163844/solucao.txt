@@ -1,0 +1,10 @@
+Ao chegar no local fomos recebidos por Sebastiana, ao analisar onde ela queria o roteador, fomos para o PS mais próximo da residência, começamos a puxar o cabo do PS até a residência da cliente, em seguida fixamos os equipamentos e configuramos, pedimos para a cliente testar e fizemos os teste também, estavam chegando o contratado, cliente online e ativo.
+
+Foi utilizado 
+100 metros de UTP
+3 RJ45
+9 fixa fios
+1 C20
+1 fonte48V
+
+José/ Edinaldo 

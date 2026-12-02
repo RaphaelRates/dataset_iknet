@@ -1,0 +1,9 @@
+Atendidos por: Sebastião 
+Diagnóstico: Instalação com Roteador.
+Procedimento: Cliente já tinha cabo passado, colocamos os equipamentos na parede e realizamos as configurações padrões.
+Equipe: Germano/Lohan 
+material:
+01 C20 
+01 FONTE 48W 
+02 RJ45 
+07 FIXA FIO 

@@ -1,0 +1,10 @@
+Atendidos por: Susana 
+Diagnóstico: Instalação 
+Procedimento: Puxamos o cabo para casa da cliente, sendo necessário livrar de árvores e destelhar.
+Equipe:Germano/Lohan 
+Material: 
+02 APC
+01 ONT 7663
+420M de Drop
+
+Obs: ter cuidado com o poste da cto, pois alguns fios estão energizados

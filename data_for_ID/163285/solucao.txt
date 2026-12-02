@@ -1,0 +1,8 @@
+Atendidos por: Ailton 
+Diagnóstico: Instalacao com ONT 
+Procedimento: Ja tinha cabo passado, colocamos o power meter para verificar o sinal e estava -17, fomos ate a cto para ian documentar, apos isso, realizamos as configurações necessárias, cliente online 
+Equipe:Germano/Lohan 
+Material: 
+02 Apc 
+01 ONT HUAWEI 
+02 FIXA FIO

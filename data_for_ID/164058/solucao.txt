@@ -1,0 +1,3 @@
+Fomos atendidos por Andrei
+Foi utilizado na instalação uma ONT(6713) que já estava na casa do cliente e com ordem de serviço para retirada. Usamos também o mesmo cabo drop pois já estava conectado na CTO e o sinal estava -20. Foi reutilizado 280m de drop.
+Cézar/ermeson

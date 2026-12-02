@@ -1,0 +1,17 @@
+Atendidos por: Breno
+
+Diagnóstico: Instalação de ONT
+
+Procedimento: Cliente solicitou a instalação do roteador na cozinha da residência. Após análise técnica, identificamos que a CTO disponível mais próxima estava localizada em frente ao Mercantil Diniz, sendo necessário realizar o lançamento do cabo a partir desse ponto.
+
+Durante a execução, foi realizada uma travessia com total cuidado e segurança para evitar acidentes, além do desvio do cabeamento por diversas árvores ao longo do percurso. Ao chegar na residência, foi necessário destelhar parte do imóvel para conduzir o cabeamento até o cômodo desejado pela cliente.
+
+Após a passagem do cabo, os equipamentos foram devidamente fixados na parede e realizadas todas as configurações necessárias para garantir o perfeito funcionamento da conexão.
+
+Equipe: Germano / Lohan
+
+Material Utilizado:
+
+- 01 ONT Huawei
+- 09 Fixa Fio
+- 02 APC

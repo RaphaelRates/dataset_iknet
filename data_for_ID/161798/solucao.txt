@@ -1,0 +1,8 @@
+INSTALAÇÃO REALIZADA COM SUCESSO.
+Chegamos no local e ligamos Para Pedro Arthur para que nos fosse instruido oque fazer na instalação, o mesmo pediu para a gente passar um cabo UTP de um Switch da Mikrotik que estava no hack para uma ONT Huawei no balcão de atendimento do migas park igual uma instalação a cabo, ao realizar a passagem do cabo a gente configurou a ONT Huawei junto com Yan, pois o C20 não conseguiria passar os 500mb que estavam no contrato, então colocamos uma ONT e a configuramos como Yan pediu, foi habilitado o acesso remoto e o teste de IPv6, eu realizei o teste de velocidade e achei que havia salvo no celular, mas quando fui procurar não estava nos arquivos, será enviado para o whatsapp do operacional o vídeo de como ficou a instalação e o teste de IPv6, o restante está tudo certo o cabo ficou escondido junto dos outros que já haviam no local ele ficou "escondido", no vídeo mostra como deixamos o cabo pela parede até chegar na ONT.
+Foi utilizado:
+01 ONT Huawei 
+20m de cabo UTP 
+02 conectores RJ45 
+10 fixa fios 
+Matias e Danilo 

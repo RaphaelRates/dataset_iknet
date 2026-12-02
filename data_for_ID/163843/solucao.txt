@@ -1,0 +1,9 @@
+ATENDIDOS POR:Pamela 
+Diagnóstico:Instalação com ONT 
+Procedimento: Chegamks no local e cliente queria colocar na sala, começamos pela CTO, tivemos que organizar os cabos juntamente com o AS, Pois, não estava nos padrões da empresa. Após essa manutenção, fomos ate a residência da cliente, e foi necessário destelhar para acessar o local onde a cliente queria, realizamos os testes, e estava nos padrões da empresa. Tivemos que refazer os Apc, pois estava dando Los, após isso, cliente ficou com o sinal -16
+Equipe:Germano/Lohan/Gabriel 
+Material: 
+04 APC 
+01 ONT HUAWEI (8081)
+67M de Drop 
+08FIXA FIO

@@ -1,0 +1,10 @@
+Atendidos por: Fernando 
+Diagnóstico:instalação com roteador 
+Procedimento: Verificamos e percebemos que o ps não estava likando, ligamos para o supervisor que autorizou realizar a instalação, foi necessário destelhar para passar o cabo. Quando colocamos os equipamentos, ao ligar o cabo na fonte 48w, a fonte queimou. Supervisor avisou que seria problema no circuito e viria uma equipe para realizar a manutenção, deixamos o roteador já configurado. 
+Equipe;Germano/Lohan 
+Material:
+06 FIXa fio 
+02RJ45
+45M de cabo UTP
+01 C20  ( 5783)
+03 ESTICADOR

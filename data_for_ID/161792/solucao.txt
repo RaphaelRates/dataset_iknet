@@ -1,0 +1,16 @@
+INSTALAÇÃO REALIZADA COM SUCESSO.
+O cliente ficou conectado na 
+CTO 03
+Ramal 01 
+Porta 02
+Etq 090345
+
+Puxamos o drop da CTO mais próxima e havia uma porta livre sem conector nela que era a porta 2, a gente puxou o drop e teve que livrar algumas árvores que estavam atrapalhando o percurso, mas deu tudo certo o sinal ficou -18dbm, e o cliente pediu para a gente cabear o computador dele que está no quarto e cabeamos também.
+Foi utilizado:
+01 C20 
+01 ONU think 
+02 conectores APC 
+230m de drop
+02 conectores RJ45 
+10m de cabo UTP 
+Matias e Danilo 

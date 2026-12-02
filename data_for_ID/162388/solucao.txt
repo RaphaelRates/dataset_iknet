@@ -1,0 +1,9 @@
+ATENDIDOS POR: 
+Diagnóstico:Instalação com ONT 
+procedimento: cliente queria colocar o roteador no corredor, puxamos da Cto que era próxima da casa da cliente. Foi necessário destelhar
+EQUIPE:Germano /LOHAN/ Gabriel 
+Material: 
+01 ONT HUAHEI 
+02 APC
+06 fixa fio 
+58 M DE DROP

@@ -1,0 +1,23 @@
+*Laudo:*
+*Por quem a equipe foi atendida.* 
+        Geórgia 
+
+*Qual foi o diagnóstico evidenciado.* 
+        Nova instalação,  cliente estava sem energia deixamos tudo no jeito para quando voltar renar colocar a rede 
+*Qual foi o procedimento de correção efetuado.* 
+        Instalação 
+*Quem fazia parte da equipe.*
+         Kayo/romão 
+*Quais materiais foram utilizados.*
+         Ont
+          2apc 
+*Observações pertinentes para futuras visitas.*
+         Nao tem 
+
+*Anexos na finalização da OS.*
+Teste de banda.
+Teste de ipv6.
+Foto equipamentos e local de instalação.
+Etiqueta identificadora do cliente
+Instalação na CTO. (Quando acessar a CTO)
+Etiqueta caixa/bonina de cabo e 

@@ -1,0 +1,9 @@
+Atendidos por: Virgínia 
+Diagnóstico: Instalação com c20
+Procedimento: puxamos do PS até a casa da cliente, foi necessário destelhar, para colocar no cômodo que a cliente queria.
+Equipe: Germano/Ruy 
+Material:
+44M cabo UTP 
+02 RJ45 
+01 C20 (8007) 
+01 FONTE 48W (7922)

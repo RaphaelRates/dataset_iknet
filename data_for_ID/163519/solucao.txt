@@ -1,0 +1,9 @@
+Atendidos: Cristal 
+Diagnóstico: Instalação com ONT 
+PROCEDIMENTO: Cliente estava na academia e tinha avisado que chegava 11h, enquanto isso, passamos o cabo até o cotalete, após ela chegar passamos o cabo para dentro e configuramos a ONT 
+equipe: Germano/Lohan 
+Material:
+01 ONT HUAWEI 
+02 APC 
+118M de DROP 
+08 Fixa fio

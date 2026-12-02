@@ -1,0 +1,9 @@
+Atendidos por: aline
+Diagnóstico:Instalação com ONR 
+PROCEDIMENTO: chegamos no local e o cliente disse onde queria colocar os equipamentos, após isso, começamos a puxar da cto, foi necessário realizar uma travessia, após passamos o cabo para casa da cliente, fizemos os conectores e configuramos o equipamento. 
+Equipe:Germano/Lohan
+Material: 
+02 APC  
+135 DROP 
+10 Fixa fio
+01 ONT HUAWEI

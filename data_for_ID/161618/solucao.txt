@@ -1,0 +1,29 @@
+LAUDO TÉCNICO DE INSTALAÇÃO
+Cliente: FRANCISCO ERNANDO VIEIRA LOPES 
+
+MATERIAIS UTILIZADOS:
+1 ONU THINK (7042)
+1 ROTEADOR ARCHER C20(4901)
+50 M de DROP 
+2 CONECTORES APC 
+7 FIXA FIOS 
+
+DESCRIÇÃO DO SERVIÇO: 
+ Chegamos a residência da cliente e fomos recebidos pela seu pai juntamente com sua esposa.
+Após alguns minutos a esposa saiu para trabalhar e nos deixou a  supervisão de seu sogro .
+Iniciamos a execução da ordem de serviço,realizando a conferência de portas com o CGR ,pois a CTO estava lotada .
+Após organização da documentação,foi autorizado o uso da porta  3 .
+
+Iniciamos a passagem do Drop.
+A residência era forrada,sendo necessário realizar um furo no forro para viabilizar a passagem do Drop em virtude do canuite previamente existente estar emperrado com dois cabos coaxiais .
+Após concluir a externa e colocar o cabo para dentro , João realizou a interna com a fixação dos equipamentos na parede e Configuração dos mesmos . O sinal foi aferido -19 dBm , dentro dos parâmetros estabelecidos.
+A instalação foi concluída com êxito e cliente com link ativo.
+
+
+DOCUMENTAÇÃO:
+Ramal 2, CTo 7,porta 3
+Etiqueta ??:096832
+
+EQUIPE RESPONSÁVEL:
+João
+Lohan

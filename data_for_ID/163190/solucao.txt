@@ -1,0 +1,10 @@
+Ao chegar no local fomos recebidos por Maria, ao perguntar onde queria o roteador fomos para o PS mais próximo, então começamos puxar o cabo até a pontalete do cliente, jogamos o cabo para dentro e fixamos equipamentos, configuramos e fizemos os testes estavam chegando contratado. 
+
+Foi utilizado 
+1C20
+3 RJ45
+70 metros de UTP 
+10 fixa fios
+3 Esticador 
+
+José/ Edinaldo 

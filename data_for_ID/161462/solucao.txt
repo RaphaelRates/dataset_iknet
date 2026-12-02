@@ -1,0 +1,39 @@
+LAUDO TÉCNICO DE INSTALAÇÃO
+
+Cliente: Ana Luiza dos Santos Temoteo
+
+MATERIAIS UTILIZADOS:
+
+- 01 ONT Huawei (7647)
+- 70 metros de cabo drop
+- 05 fixa-fios
+- 04 conectores APC
+
+
+DESCRIÇÃO DO SERVIÇO:
+Ao chegarmos à residência da cliente, fomos recebidos pela mesma e iniciamos a execução da ordem de serviço. Primeiramente, realizamos a análise da CTO mais adequada para a passagem do cabo drop. Identificamos uma CTO próxima à residência e optamos por utilizá-la para a instalação.
+
+Durante a execução, foi constatada a necessidade de realizar uma travessia com presença de vegetação e intenso tráfego de veículos. O técnico João, com o auxílio da vara de manobra, realizou com sucesso a passagem do cabo drop.
+
+Após a conclusão da parte externa, João deu início à instalação interna, realizando a fixação dos equipamentos na parede e a configuração inicial. No primeiro teste, o sinal aferido foi de -33 dBm, valor fora dos parâmetros ideais.
+
+Diante disso, o técnico Lohan retornou à CTO para efetuar a substituição do adaptador. Após a troca, o sinal passou a registrar -16 dBm, ficando dentro dos parâmetros estabelecidos.
+
+Entretanto, o sinal não estabilizou após o provisionamento realizado por Vinicius. Foi então efetuada a reinicialização da ONT, sendo identificado que o equipamento estava travado. Após a reinicialização, o sinal foi normalizado.
+
+Com isso, o link foi ativado com sucesso, deixando a cliente com o serviço em pleno funcionamento e a instalação concluída com êxito.
+
+
+DOCUMENTAÇÃO:
+
+- Ramal: 02
+- CTO: 06
+- Porta: 01
+- Etiqueta: 0228020
+- Etiqueta da CTO: 0112407
+
+
+EQUIPE RESPONSÁVEL:
+
+- João
+- Lohan

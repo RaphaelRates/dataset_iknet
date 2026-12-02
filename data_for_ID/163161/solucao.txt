@@ -1,0 +1,10 @@
+Atendidos por:Marilza 
+Diagnóstico: instalação com roteador 
+Procedimento: Cliente queria colocar os equipamentos na sala, começamos a puxar a CTO para casa da cliente, foi necessário livrar de algumas árvores e para colocar o cabo para dentro, foi necessário destelhar.
+Equipe:, Germano/Lohan 
+Material:
+82M de Drop 
+02 APC 
+03 FIXA FIO 
+01 C20 (8032)
+01 ONU THINK (8221)

@@ -1,0 +1,29 @@
+LAUDO TÉCNICO DE INSTALAÇÃO
+Cliente:ANA CRISTINA DOS SANTOS SANTANA 
+
+MATERIAIS UTILIZADOS:
+1 ROTEADOR C20(7877)
+1 ONU THINK (7035)
+74 M DE DROP 
+2 CONECTORES APC 
+4 FIXA FIOS 
+
+DESCRIÇÃO DO SERVIÇO: 
+ Chegamos a residência da cliente e fomos recebidos pelo seu esposo que só chegou ao local 30 minutos depois .
+
+Iniciamos a execução da ordem de serviço, analisando a disponibilidade de CTO e portas disponíveis nas redondezas .
+
+Lohan executou a externa , após concluir com o auxílio de João.
+João realizou a interna com a fixação dos equipamentos na parede e Configuração dos mesmos.
+O sinal foi aferido em -19 dBm , dentro dos parâmetros estabelecidos.
+Instalação concluída com êxito e cliente com link ativo.
+
+
+
+DOCUMENTAÇÃO:
+Ramal 2, CTo 1,Porta 15
+ETIQUETA ??:096833
+
+EQUIPE RESPONSÁVEL:
+João
+Lohan

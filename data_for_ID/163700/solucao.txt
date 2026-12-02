@@ -1,0 +1,23 @@
+*Laudo:*
+*Por quem a equipe foi atendida.* 
+       Escola dos saberes 
+*Qual foi o diagnóstico evidenciado.* 
+      Para colocar as câmeras 
+*Qual foi o procedimento de correção efetuado.* 
+        Instalação da ONT 
+*Quem fazia parte da equipe.*
+        Kayo/Romão 
+*Quais materiais foram utilizados.*
+         ONT 
+        100 metros de drop 
+         6 fixa fio 
+*Observações pertinentes para futuras visitas.*
+         Não tem 
+
+*Anexos na finalização da OS.*
+Teste de banda.
+Teste de ipv6.
+Foto equipamentos e local de instalação.
+Etiqueta identificadora do cliente
+Instalação na CTO. (Quando acessar a CTO)
+Etiqueta caixa/bonina de cabo e lote.

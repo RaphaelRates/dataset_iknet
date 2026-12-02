@@ -1,0 +1,11 @@
+Atendidos por: Moisés 
+Diagnóstico: instalação com ONT 
+Procedimento: chegando ao local, o cliente que queria o roteador na sala e que passamos um cabo para o repetidor dele, após relizamos o procedimento de instalação, fizemos a configuração dos equipamentos e os teste, cliente on-line conforme os padrões da empresa. 
+Equipe:Germano/Lohan 
+Material:
+01 ONT HUAWEI 
+02 APC 
+06 FIXA FIO 
+72 M DE DROP 
+18 M DE CABO UTP 
+02 RJ45

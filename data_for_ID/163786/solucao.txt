@@ -1,0 +1,10 @@
+Atendidos por: FRANCISCA MARIA 
+DIAGNÓSTICO: instalação com ROTEADOR 
+Procedimento: chegamos na cliente, e tivemos que puxar do PS até a casa da cliente, foi necessário destelhar, após passar o cabo para dentro, só configuramos e cliente ficou online.
+Equipe:Germano/Lohan/Gabriel
+Material:
+01 C20 (8245)
+01 FONTE 48w
+54M de cabo UTP 
+03 RJ45
+03 ESTICADOR DE CABO

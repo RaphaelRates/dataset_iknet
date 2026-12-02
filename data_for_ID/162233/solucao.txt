@@ -1,0 +1,8 @@
+FINALIZAÇÃO DA INSTALAÇÃO REALIZADA.
+Edinaldo e Danilo haviam iniciado a instalação da cliente, mas por conta da furadeira adequada não conseguiram concluir, aí a gente veio com uma furadeira amarela que não era de impacto e com uma broca maior, demorou um pouco, mas deu certo furar a parede, após furar a gente passou o restante do drop que estava próximo da porta da cliente, fixamos até a tomada onde estava a ONT Huawei e fizemos o conector, o sinal ficou de -19dbm e ao conectar na ONT a cliente ficou online a gente configurou o SSID e a Senha e a cliente está online.
+Foi utilizado:
+01 ONT Huawei 
+02 conectores APC 
+10 fixa fios 
+170m de drop
+Matias e Artur 

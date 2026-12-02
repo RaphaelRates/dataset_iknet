@@ -1,0 +1,9 @@
+Atendidos por: Antônio Alisson.
+Diagnóstico: Instalação com ONT 
+Procedimento:Começamos a puxar da CTO até a casa do cliente, foi necessário destelhar e colocar no Canuite para acessar o local onde o cliente queria.
+Equipe: Germano/Lohan
+material 
+02 APC 
+05 FIXA FIO 
+01 ONT HUAWEI 
+120 M DE DROP

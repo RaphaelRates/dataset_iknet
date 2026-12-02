@@ -1,0 +1,7 @@
+Ao chegarmos na residência fomos recebidos pelo cliente o mesmo acompanhou todo o procedimento, ao analisarmos o percurso decidimos começar da CTO até a residência, após finalizamos o serviço o sinal ficou de -22dBm e a conexão estava chegando mais que o contratado. 
+
+MATEIRAL usado:
+170M-drop
+02-APC 
+
+Mateus/Ruy

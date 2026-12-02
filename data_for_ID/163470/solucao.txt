@@ -1,0 +1,22 @@
+*Laudo:*
+*Por quem a equipe foi atendida.* 
+        Alan 
+*Qual foi o diagnóstico evidenciado.* 
+        Troca de residência 
+*Qual foi o procedimento de correção efetuado.* 
+       Troca de residência 
+*Quem fazia parte da equipe.*
+         Kayo/romao
+*Quais materiais foram utilizados.*
+         2 apc 
+         4 fixa fio 
+*Observações pertinentes para futuras  
+Nao tem 
+
+*Anexos na finalização da OS.*
+Teste de banda.
+Teste de ipv6.
+Foto equipamentos e local de instalação.
+Etiqueta identificadora do cliente
+Instalação na CTO. (Quando acessar a CTO)
+Etiqueta caixa/bonina de cabo e

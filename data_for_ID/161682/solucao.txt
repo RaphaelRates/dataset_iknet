@@ -1,0 +1,10 @@
+Atendidos por: Geovana
+Diagnóstico: Instalação
+Procedimento:
+Realizada a passagem de cabo até a residência da cliente, sendo necessário desobstruir o trajeto devido à presença de árvores.
+Equipe: Germano / Lohan
+Materiais utilizados:
+01 ONT 7649
+03 Conectores APC
+03 Fixa-fios
+165m de cabo drop

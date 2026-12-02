@@ -1,0 +1,17 @@
+DAVI HENRIQUE ALEXANDRE FEITOSA
+
+Laudo: 
+Ao chegar na residência fomos recebidos pelo titular do contrato. 
+Já havia na residência um cabo passado de outra provedora, cliente desejava colocar o roteador no mesmo local, usamos o cabo da antiga provedora como guia. 
+PS fica em um poste a aproximadamente 30 metros da residência, foi necessário duas ancoragens, uma no poste e outra na varanda do apartamento, o cabo passa por um buraco na parede, e foi ancorado próximo ao teto conforme imagens em anexo.
+
+Senha de acesso e do roteador indisponíveis, pois foi mudança de endereço.
+
+Utilizado:
+12 Fixafios
+02 Esticadores de fio
+03 Rj 45
+43 Metros de cabo UTP
+
+Testes de IPV6 e velocidade em anexo.
+Equipe: Lohan/Ruy

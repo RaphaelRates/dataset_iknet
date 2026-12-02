@@ -1,0 +1,4 @@
+Mudança de endereço realizado com sucesso, o cliente estava saindo de uma casa para outra próxima e a gente utilizou o mesmo cabo, pois se tratava de pular uma casa e já era o novo endereço, passamos o cabo e refizemos o conector interno, ligamos os equipamentos e o cliente ficou online novamente.
+Foi utilizado:
+01 conector Rj45 
+Matias e Danilo 

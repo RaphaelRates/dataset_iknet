@@ -1,0 +1,8 @@
+Instalação a rádio concluída .Ficou conectado no transmissor IKNET_BULANDEIRA com sinal oscilando entre -64 e -66dbm. O roteador fixado e configurado devidamente de acordo com o padrão da empresa.
+
+Foi utilizado:
+25m de cabo UTP
+02 conectores RJ45
+01 kit rádio
+01 LITEBEAM 
+Cezar/Ermeson

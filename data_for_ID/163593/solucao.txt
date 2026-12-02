@@ -1,0 +1,9 @@
+Atendidos por: Josiane
+Diagnóstico: Instalação com ONT
+Procedimento: Ao chegar ao local, identificamos a necessidade de realizar o lançamento do cabo a partir da CTO 2 - Ramal 1, Porta 5. Durante a execução, foi necessário realizar a liberação do trajeto devido à presença de diversas árvores, garantindo a passagem adequada até a residência do cliente. Após a conclusão do cabeamento, realizamos a instalação dos equipamentos, configurações necessárias e testes de funcionamento. Cliente permaneceu online e operando dentro dos padrões estabelecidos pela empresa.
+Equipe: Germano / Lohan / Gabriel
+Material utilizado:
+02 APC
+01 ONT Huawei 8098
+04 Fixa Fio
+143m de Drop

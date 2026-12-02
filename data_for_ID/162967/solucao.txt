@@ -1,0 +1,14 @@
+INSTALAÇÃO REALIZADA
+A CLIENTE FICOU CONECTADA NA:
+CTO 06
+Ramal 01
+Porta 08
+ETQ 0228001
+A titular Maria Luana foi quem acompanhou a gente durante a instalação, então a gente puxou pra residência dela e quando terminamos de passar o drop, o sinal ficou -21 dbm, foi feito os testes e está tudo funcionando.
+Foi utilizado:
+80m de drop
+02 conectores APC 
+08 fixa fios 
+01 ONU think 
+01 C20 
+Matias e Artur

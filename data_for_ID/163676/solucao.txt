@@ -1,0 +1,9 @@
+Atendidos por:MORENNO
+Diagnóstico:Instalação com ONT 
+Procedimento: Chegamks no local, e o cliente queria colocar na garagem, puxamos o cabo até a residência do cliente e realizamos as configurações. 
+Equipe:Germano/Lohan/Gabriel
+Material:
+01 ONT HUAWEI (8079)
+08FIXA FIO 
+112M de Drop
+02 APC

@@ -1,0 +1,10 @@
+Atendidos: José 
+Diagnóstico:Instalação com Roteador 
+Procedimento: Chegamos no local, e fomos ver se tinha porta livre, não tinha, ligamos para Ian e fomos em outra epon próximo ao mercantil, a porta 1 estava disponível, puxamos até a residência do cliente, e realizamos as configurações.
+Equipe:Germano/Lohan/Gabriel 
+Material: 
+02 APC 
+08 FIXA FIO 
+123M de Drop 
+01 C20 (5790)
+01 ONU THINK (8210)

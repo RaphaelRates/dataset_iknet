@@ -1,0 +1,11 @@
+Ao chegar no local fomos recebidos pela a responsável, primeiro perguntamos onde era a sala da diretora ou se teria algum hack para colocar o novo ponto de instalação, então como não tinha o hack fomos para a sala da diretora, ao analisar o melhor local para o roteador começamos a passar o cabo para dentro da sala, deixamos uma sobra próximo ao pontalete, sobra suficiente para caso ocorra algum problema, após isso pingamos o cabo no poste onde havia o PS e fizemos o conector, após isso passamos para a parte interna onde fixamos os equipamentos e fizemos um cabo LAN, fizemos os teste como pedido o PDF mandado por Renan do empresarial, ficou faltando só a foto da sobra de cabo mais foi pedido por Vinícius a finalizar a O.S.
+
+Foi utilizado 
+1 C20
+1 fonte 48
+2 esticador 
+9 fixa fios
+2 RJ45
+60 metros de cabo
+
+José/ EDINALDO 

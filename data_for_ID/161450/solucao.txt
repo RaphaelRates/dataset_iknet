@@ -1,0 +1,24 @@
+LAUDO TÉCNICO DE INSTALAÇÃO
+Cliente: CAIO DOUGLAS DE BRITO FIDELIS 
+
+MATERIAIS UTILIZADOS:
+1 ONU THINK (4396)
+237 M de DROP 
+12 FIXA FIOS 
+2 CONECTORES APC 
+
+DESCRIÇÃO DO SERVIÇO: 
+ Chegamos  a residênciado cliente e fomos recebidos pelo seu namorado ,Renan.
+
+Iniciamos a execução da ordem de serviço realizando a análise da disponibilidade de portas e CTO 's nas proximidades. Após encontrarmos Iniciamos a passagem do drop da CTO ate a residência do cliente .
+O imovel era forrado ,sendo necessário realizar um furo no forro para viabilizar a passagem do cabo.
+Após concluirmos a externa ,João realizou a interna com a fixação dos equipamentos na parede e configuração dos mesmos. 
+Sinal aferido em -23 dbm ,dentro dos parâmetros estabelecidos, cliente com link ativo e instalação concluída com êxito. 
+
+DOCUMENTAÇÃO:
+Ramal 1,CTO 5 , PORTA 5
+Etiqueta ??:096831
+
+EQUIPE RESPONSÁVEL:
+João
+Lohan

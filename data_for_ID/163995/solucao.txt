@@ -1,0 +1,11 @@
+ATENDIDOS POR: JOSE 
+DIAGNÓSTICO: Instalação com roteador 
+Procedimento: Chegamos no local, e vimos que tinha um ps que estava inativo, ligamos para yan e ele autorizou realizar a instalação, caso não desse cabo, uma equipe iria realizar a manutenção, deixamos tudo configurado, cliente está aguardando a manutenção.
+Equipe: Germano/Lohan 
+Material:
+02 RJ45 
+68 CABO UTP 
+03 ESTICADOR DE CABO
+01 C20 
+01 FONTE 
+05 FIXA FIOS 

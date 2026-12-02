@@ -1,0 +1,10 @@
+Atendidos por:Tarcio 
+Diagnóstico: Instalação com ONT 
+Procedimento: Tinha uma cabo passado que estava rompido que era da residência, após isso, realizamos uma emenda, entretanto o sinal estava alto, pois, a CTO era necessária realizar manutenção, com isso, passamos o cabo para dentro e realizamos as configurações.
+Equipe: Germano/Lohan 
+Material:
+03 APC 
+01 ONT HUAWEI 
+34M de Drop 
+01 ADAPTADOR ÓPTICO 
+05 FIXA FIO

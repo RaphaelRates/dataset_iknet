@@ -1,0 +1,6 @@
+FORAM ATENDIDOS POR: João ( responsável pelo ti )
+RAMAL: porta 9
+CTO:3
+ETIQUETA: cabo já estava lá 
+BAIRRO: Bulandeira 
+OBSERVAÇÕES: Foi feita a retirada dos equipamentos da antiga empresa que antes funcionava lá , todavia a nova quis contratar o serviços novamente ,sendo assim foi reutilizado um C20 com patrimônio (3719) e uma think (4257) , como ainda não tinha assinado o contato tive que usar o usuário de teste de Renan para testar a velocidade e ver qual será o sinal , sendo assim ficou tudo no jeito e será ofertado a liberação da internet após a assinatura do contrato.

@@ -1,0 +1,24 @@
+*Laudo:*
+*Por quem a equipe foi atendida.* 
+        José de Sousa 
+*Qual foi o diagnóstico evidenciado.* 
+        Instalação 
+*Qual foi o procedimento de correção efetuado.* 
+        Instalação 
+*Quem fazia parte da equipe.*
+         Kayo/Romão 
+*Quais materiais foram utilizados.*
+         C20
+ONU Think 
+Emenda 
+5 fixa fio 
+*Observações pertinentes para futuras visitas.*
+         Tubo de emenda no primeiro poste após a casa 
+
+*Anexos na finalização da OS.*
+Teste de banda.
+Teste de ipv6.
+Foto equipamentos e local de instalação.
+Etiqueta identificadora do cliente
+Instalação na CTO. (Quando acessar a CTO)
+Etiqueta caixa/bonina de cabo e lote.

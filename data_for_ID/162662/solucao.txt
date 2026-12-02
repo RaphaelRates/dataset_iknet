@@ -1,0 +1,10 @@
+Atendidos por:Laura 
+Diagnóstico: Instalação com ONT 
+procedimento: Cliente queria colocar os equipamentos na residência de comércio, tivemos que deixar o cabo alto pois, passa muito ônibus, é uma rodoviária 
+Equipe: Germano/Lohan 
+Mateus:
+179M de Drop 
+02 APC 
+01 ONT 8140 
+06 FIXA FIO
+Não conseguir anexar 

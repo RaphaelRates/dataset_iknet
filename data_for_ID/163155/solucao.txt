@@ -1,0 +1,9 @@
+Atendidos por: Fernando 
+Diagnóstico: instalação com ONT 
+procedimento: Ao chegar no local, iniciamos a passagem do cabo da CTO que fica em frente a CEASA pra dentro do estabelecimento, cabo foi ancorado durante o percurso na laje do estabelecimento, utilizamos um buraco na estrutura para viabilizar a passagem até a parte interna. Instalação concluída com sucesso, sinal e testes dentro dos parâmetros estabelecidos
+Equipe:Germano/Lohan 
+material:
+56M de Drop 
+02 APC 
+13 fixa fio 
+01 ONT HUAWEI 8114

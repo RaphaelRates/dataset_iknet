@@ -1,0 +1,10 @@
+Atendidos por: Roberto
+Diagnóstico: Instalação com ONT 
+Procedimento: Cliente queria colocar o cabo na sala, começamos a puxar na cto 8 ramal 2 porta 3, o percurso tinha diversas árvores e foi necessário livrar o cabo, entretanto, o cabo ficou atenoado em um local, identificamos o problema, e colocamos uma emenda profissional, após isso, o sinal continuou alto, refizemos os conectores, mas o problema persistia, realizamos uma análise completa para ver se tinha outra atenoacao, vimos que perto da emenda, o cabo estava um pouco dobrado, deixamos ele reto e o sinal normalizou.
+Equipe:Germano/Ruy 
+Material:
+01 ONT 7615
+01 EMENDA PROFISSIONAL 
+05 APC 
+150M DE DROP 
+05 FIXA FIO

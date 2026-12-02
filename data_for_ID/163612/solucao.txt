@@ -1,0 +1,24 @@
+*Laudo:*
+*Por quem a equipe foi atendida.* 
+        Ana Rafaela 
+*Qual foi o diagnóstico evidenciado.* 
+       Chegamos na residência e realizamos a passagem do cabo 
+*Qual foi o procedimento de correção efetuado.* 
+        Nova instalação 
+*Quem fazia parte da equipe.*
+         Kayo/Romão 
+*Quais materiais foram utilizados.*
+         110 metros de drop 
+          3 fixa fio 
+          2 apc
+*Observações pertinentes para futuras visitas.*
+        CTO-5 ramal1 porta 5 
+Etiqueta 0228099
+
+*Anexos na finalização da OS.*
+Teste de banda.
+Teste de ipv6.
+Foto equipamentos e local de instalação.
+Etiqueta identificadora do cliente
+Instalação na CTO. (Quando acessar a CTO)
+Etiqueta caixa/bonina de cabo e lote.

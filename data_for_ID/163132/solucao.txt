@@ -1,0 +1,9 @@
+Atendidos por: Maria da Penha 
+Diagnóstico: instalação com ONT 
+Procedimento: Começamos da CTO até a casa cliente, tivemos cuidado pois tinha um fio de energia decapado, após chegamos na casa da cliente, tivemos que fazer um furo no forro, e após isso configuramos a ONT e cliente ficou online.
+Equipe: Germano/Lohan 
+Material:
+02 APC 
+07 FIXA FIO 
+110 M DE DROP 
+01 ONT

@@ -1,0 +1,9 @@
+Atendidos por:Maria 
+Diagnóstico: Instalação.
+PROCEDIMENTO:Puxamos da CTO para casa da cliente, tinha um cabo passado da brisanet e utilizamos como guia.
+Equipe:Germano/Lohan/Gabriel 
+Material:
+58M DE DROP 
+02 APC 
+01 C20 
+01 ONU THINK (7077)

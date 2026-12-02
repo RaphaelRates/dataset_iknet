@@ -1,0 +1,9 @@
+Atendido por: Cícero
+Diagnóstico: Instalação com ONT
+Procedimento:
+Realizada a passagem do cabo a partir da CTO (Ramal 3, Porta 1) até a residência do cliente. Foi necessário destelhar parte da estrutura para viabilizar a instalação, além de realizar a liberação do cabo devido à interferência de árvores no trajeto.
+Equipe: Germano / Lohan
+Materiais Utilizados:
+01 ONT Huawei 4083
+02 Conectores APC
+97 metros de cabo drop

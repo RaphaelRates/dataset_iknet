@@ -1,0 +1,10 @@
+Atendidos: Ana Lívia 
+Diagnóstico: Instalação com roteador 
+Procedimento: Colocar o cabo no PS e puxamos para casa da cliente.
+Equipe: Germano/Lohan 
+Material:
+01 C20 7566
+01 FONTE 48W 
+65M DE CABO UTP 
+03RJ45
+06 FIXA FIO 

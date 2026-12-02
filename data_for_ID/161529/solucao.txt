@@ -1,0 +1,24 @@
+LAUDO TÉCNICO DE INSTALAÇÃO
+
+Cliente: Claudio Marcos Ribeiro
+MATERIAIS UTILIZADOS:
+93 metros de cabo drop
+01 ONT Huawei (7646)
+03 fixa-fios
+02 conectores APC
+
+DESCRIÇÃO DO SERVIÇO:
+Ao chegarmos à residência do cliente, fomos recebidos por sua esposa, que autorizou a execução do serviço.
+Iniciamos a ordem de serviço realizando o lançamento do cabo, partindo da CTO até a residência do cliente. O imóvel possui forro, e para viabilizar a passagem do cabo drop, utilizamos como guia um cabo de outra operadora já existente no local.
+Após a conclusão da parte externa, o técnico João realizou a instalação interna, incluindo a fixação dos equipamentos na parede e a devida configuração dos mesmos.
+O sinal aferido foi de -16 dBm, estando dentro dos parâmetros estabelecidos. A instalação foi concluída com êxito, deixando o cliente com o link ativo e em pleno funcionamento.
+
+DOCUMENTAÇÃO:
+Etiqueta: 0228016
+Ramal: 6
+CTO: 5
+Porta: 3
+
+EQUIPE RESPONSÁVEL:
+João
+Lohan

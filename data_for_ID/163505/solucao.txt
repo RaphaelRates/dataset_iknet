@@ -1,0 +1,9 @@
+Atendidos por: GIJA 
+Diagnóstico: instalação com ROTEADOR 
+Procedimento: Tinha um cabo passado em uma casa de um antigo cliente, batemos na casa e não tinha ninguém na residência utilizando, tiramos o cabo e passamos para casa do cliente, após isso, realizamos as configurações necessárias, cliente on-line conforme os padrões da empresa.
+Equipe:Germano/Lohan 
+Material:
+01 C20 8029
+01 ONU THINK 8218
+02 APC 
+05 FIXA FIO

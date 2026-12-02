@@ -1,0 +1,10 @@
+Atendidos por: João 
+Diagnóstico: Instalação com roteador 
+Procedimento:  Chegamos no local, e cliente queria que colocasse na igreja, começamos a puxar da CTO até a residência. 
+Equipe: Germano/Lohan 
+Material:
+01 C20 
+01 ONU THINK 
+02 APC 
+143 DROP 
+07 FIXA FIOS 

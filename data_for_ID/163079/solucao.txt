@@ -1,0 +1,10 @@
+Atendidos por:Maria 
+Diagnóstico: instalação com ONT 
+Procedimento: Cliente queria colocar o roteador no quarto, começamos a puxar pela CTO, após realizamos a instalação, colocamos uma ONT e realizamos as configurações e os testes que estavam nos parâmetros da empresa.
+Equipe: Germano/Lohan 
+Material:
+63M de Drop 
+02 APC 
+01 ONT HUAWEI.
+09 FIXA FIO
+Não conseguir anexar as imagens 

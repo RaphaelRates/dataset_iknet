@@ -1,0 +1,10 @@
+Atendidos por:Maria 
+Diagnóstico: Instalação com C20
+Procedimento: cliente queria colocar os equipamentos na  sala, começamos a puxar do PS até a casa do cliente, tinha uma árvore na frente da residência, foi necessário livrar, após a instalação, realizamos as configurações necessárias e os testes.
+Equipe: Germano/Lohan 
+Material:
+02 RJ45 
+32M DE CABO UTP
+02 ESTICADOR DE CABO 
+01 C20 (8249)
+01 FONTE 48W

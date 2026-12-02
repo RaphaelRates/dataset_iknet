@@ -1,0 +1,10 @@
+Atendidos por: Maria Eduarda 
+Diagnóstico: Instalação com Roteador 
+Procedimento: Aguardamos a cliente chegar, após a cliente chegar, tinha um ps, no qual estava inativo, ligamos para Ian, e ele falou que tinha um EPON próximo da residência da cliente, puxamos e colocamos o cabo para dentro, após isso, realizamos as configurações necessárias e cliente ficou online.
+Equipe: Germano/Lohan/Gabriel 
+Material:
+02 APC 
+01 C20 
+01 ONU THINK 
+08 FIXA FIO 
+116M DE DROP

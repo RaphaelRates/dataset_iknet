@@ -1,0 +1,9 @@
+Atendidos: João Paulo 
+Diagnóstico: instalação com roteador 
+Procedimento: Puxamos o cabo até a casa do cliente, casa do cliente era um apartamento.
+CLIENTE JA TINHA EQUIPAMENTOS NO LOCAL
+Equipe:Germano/Lohan/Ruy 
+MATERIAL:
+144M de DROP
+02 APC
+10 FIXA FIO 

@@ -1,0 +1,18 @@
+INSTALAÇÃO A CABO 
+
+Instalação realizada, cabo conectado no PS mais próximo à residência. 
+Equipamentos fixados na sala a pedido do cliente, fizemos os testes e tudo está funcionando perfeitamente chegando o contratado. 
+Fomos atendidos pela titular Efigênia.
+
+
+utilizado 
+
+01 C20 
+01 fonte 48v
+60m cabo UTP 
+02 RJ45
+08 fixa fios 
+06 esticadores de cabo
+Foi retirado:
+01 ONT Huawei 
+Matias e Artur 

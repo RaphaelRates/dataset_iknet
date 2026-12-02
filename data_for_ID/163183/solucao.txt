@@ -1,0 +1,11 @@
+Ao chegar no local como recebido pela diretora, após informar sobre a instalação, fomos para CTO  mais próximo do local, fizemos a conferência completa com o Yan, em seguida puxamos o cabo até a escola, passamos o cabo para dentro organizamos o ponto antigo e o novo, pois estava muito desorganizado, passamos um cabo a pedido da diretora para o registro de ponto da escola, e depois fixamos tudo, fizemos os testes conforme o pdf e anexamos na os, fizemos o teste cliente online e ativo. 
+
+Foi utilizado 
+1 Huawei
+2 APC
+2 RJ4
+5 metro de UTP 
+10 fixa fios 
+150 metros de Drop
+
+José/ EDINALDO 
