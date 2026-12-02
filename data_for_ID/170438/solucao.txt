@@ -1,0 +1,7 @@
+FORAM ATENDIDOS POR: O mesmo 
+RAMAL:05
+CTO:05
+PORTA:01
+ETIQUETA:0224085
+BAIRRO: Barro Branco 
+OBSERVAÇÕES: casa não é forrada e roteador ficou na varanda pedido do cliente, do poste da CTO até a casa do cliente o cabo foi ancorado em 3 poste e passa por duas árvores grandes. Cabo foi fixado por cima do muro e passa por debaixo das telhas. Sinal aferiu -18dbm 
