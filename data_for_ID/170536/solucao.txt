@@ -1,0 +1,9 @@
+FORAM ATENDIDOS POR:pelo mesmo
+RAMAL:01
+CTO:07
+ETIQUETA:0230080
+BAIRRO: bairro branco 
+OBSERVAÇÕES:chegamos no cliente e identificamos que o drop estava rompido,ao analisarmos o percurso percebemos uma CTO mais próxima da casa do cliente mais estava lotada,fizemos conferência com Júnior,e tinha uma porta livre conectamos e passamos o drop percurso tranquilo,passamos o drop pra dentro e deixamos sobra para manutenção,testes ok conexão ok cliente online novamente -23dBm.
+FOI EXECUTADA DE ULTIMO INSTANTE POIS JUNIOR PRECISOU MUDAR O ASSUNTO DA ORDEM DE SERVIÇO,APÓS A TROCA COLOCOU EM EXECUÇÃO NOVAMENTE,POIS,JA TÍNHAMOS PASSADO O DROP E FEITO TODOS OS TESTES.ja estava em execução antes.
+
+Gabriel e Henrique 
