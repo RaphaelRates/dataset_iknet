@@ -1,0 +1,8 @@
+FORAM ATENDIDOS POR:pela mesma
+RAMAL: 04
+CTO: 02
+ETIQUETA:0228382
+BAIRRO: centro totonho filgueira 
+OBSERVAÇÕES: Ao chegarmos ao local, foi realizada a análise do ambiente para identificar o local onde seria instalado o roteador. A cliente informou que o equipamento ficaria no mesmo ponto onde anteriormente havia um equipamento da Brisanet, cujo serviço já havia sido cancelado.Em seguida, iniciamos a passagem do cabo drop. Utilizamos o cabo anteriormente instalado da Brisanet como guia para realizar a passagem, sendo que o percurso interno era feito por um conduíte que saía diretamente na tomada. Após a passagem, o cabo foi puxado pelo conduíte e devidamente fixado na parede, deixando a instalação organizada.Posteriormente, acessamos a ONT e realizamos toda a configuração do equipamento. Foram realizados os testes necessários, com testes OK e conexão OK, deixando o serviço funcionando normalmente para a cliente.
+
+Gabriel e Lohan 

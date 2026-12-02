@@ -1,0 +1,8 @@
+FORAM ATENDIDOS POR:pelo mesmo 
+RAMAL:
+CTO:
+ETIQUETA:
+BAIRRO: Santo André bela vista 
+OBSERVAÇÕES: Ao chegarmos ao local, identificamos que já havia um cabo previamente passado. Porém, ao realizar a conexão, não houve sinal. Foi necessário acessar o PS para identificar o cabo, constatando que o mesmo estava fora da caixa. Realizamos a reterminação do conector tanto na caixa quanto na fonte de 48 V, restabelecendo o sinal. Em seguida, acessamos e configuramos o C20 por completo. Foram realizados testes de conexão, todos com resultado satisfatório. Conexão OK e senha repassada ao cliente.
+
+Gabriel e lohan

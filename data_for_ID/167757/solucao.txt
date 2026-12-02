@@ -1,0 +1,10 @@
+FORAM ATENDIDOS POR:pela mesma
+RAMAL:
+CTO:
+ETIQUETA:
+BAIRRO: bairro do Rosário 
+OBSERVAÇÕES: Ao chegarmos ao local, iniciamos a passagem do cabo UTP. O percurso exigiu uma travessia sobre a avenida, sendo necessário realizar o lançamento do cabo com atenção devido às condições do local. Durante a passagem para o interior do imóvel, houve certa dificuldade, pois a escada disponível não alcançava o ponto previsto para acesso.
+Foi identificado um drop previamente passado, sendo realizada a emenda e utilizado o cabo como guia para auxiliar no lançamento do UTP. Após a passagem, o cabo foi direcionado para o interior do imóvel e realizada a conexão.
+Na sequência, acessamos o C20 e efetuamos todas as configurações necessárias. Foram realizados testes de conexão e funcionamento, todos com resultado satisfatório. Conexão OK, testes OK e cliente conectada.
+
+Gabriel e Lohan 

@@ -1,0 +1,12 @@
+FORAM ATENDIDOS POR: pela mesma
+RAMAL: 02
+CTO: 01
+ETIQUETA: 0230059 porta 3
+BAIRRO: sitio brejinho
+OBSERVAÇÕES: Claro. Segue o laudo padronizado em linguagem técnica para relatório de OS:
+
+LAUDO TÉCNICO - MUDANÇA DE ENDEREÇO
+
+Realizada instalação referente à mudança de endereço, sendo identificado que o local já possuía o drop passado. Foi realizada a confecção da ponta do drop e, após aferição, constatado sinal óptico de -24 dBm, dentro dos parâmetros de operação.A CTO encontrava-se em frente à residência da cliente. Durante a identificação do drop correspondente, foi necessário realizar a conferência dos cabos para localizar e identificar corretamente o cabo destinado à cliente. Durante o procedimento, um adaptador apresentou quebra, sendo realizada a substituição do componente.Após a substituição, foi realizado contato com Yan para validação do procedimento, sendo confirmado que estava tudo conforme o esperado. O drop da cliente foi devidamente localizado, identificado e documentado.Conexão estabelecida com sucesso, testes realizados e aprovados. Cliente conectada e serviço normalizado.
+
+Gabriel e Lohan 

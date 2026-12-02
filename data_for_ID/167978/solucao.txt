@@ -1,0 +1,6 @@
+FORAM ATENDIDOS POR: Kaio 
+RAMAL: 02 
+CTO:02 
+ETIQUETA:0230036
+BAIRRO: Bulandeira 
+OBSERVAÇÕES: Já tinha cabo passado, só foi refeito os conectores 

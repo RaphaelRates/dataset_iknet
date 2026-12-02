@@ -1,0 +1,8 @@
+FORAM ATENDIDOS POR:pela mesma
+RAMAL:
+CTO:
+ETIQUETA:
+BAIRRO: bela vista 
+OBSERVAÇÕES: Ao chegarmos ao local, iniciamos a passagem do cabo UTP até a residência da cliente. O percurso foi tranquilo, sendo necessária apenas uma travessia. Após a passagem do cabo, foi realizado um furo no canto do forro para condução do cabeamento para a parte interna da residência. Em seguida, o cabo foi fixado adequadamente até próximo à tomada.Após a fixação, foi realizada a conectorização da ponta do cabo, sendo identificado sinal de PON. Acessamos o roteador e verificamos que o WMM não estava habilitado, realizando a devida verificação da configuração. Também foi constatado que a fonte de 48 V ainda não estava lançada para o cliente.Ao final dos procedimentos, foram realizados os testes necessários, apresentando resultados satisfatórios. Testes OK, conexão OK.
+
+Gabriel e Lohan 

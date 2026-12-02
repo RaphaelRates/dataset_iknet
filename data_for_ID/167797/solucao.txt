@@ -1,0 +1,8 @@
+FORAM ATENDIDOS POR:O mesmo 
+RAMAL:04
+CTO:06
+PORTA: 01
+ETIQUETA:0228330
+BAIRRO:Alto da Alegria 
+OBSERVAÇÕES: não conseguimos fazer o teste de IPV6. E em questão de materiais usamos os mesmos fixa fio do cliente. 
+Equipe: Rafael e Romão 

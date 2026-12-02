@@ -1,0 +1,8 @@
+FORAM ATENDIDOS POR:pelo mesmo
+RAMAL:01
+CTO: 08
+ETIQUETA: 0230052 porta 10
+BAIRRO: cirolandia 
+OBSERVAÇÕES: Chegamos ao cliente e iniciamos o lançamento do cabo drop. O imóvel está localizado em um beco, onde todas as residências possuem a numeração 421, sendo diferenciadas pela sequência. Após a identificação do imóvel, realizamos a passagem do drop até a residência e a entrada do cabo no local. Em seguida, instalamos e conectamos a ONT, realizando sua configuração completa. Foram efetuados os testes de sinal e conectividade, todos com resultado satisfatório. Conexão OK, cliente conectado e serviço normalizado.
+
+Gabriel e Lohan 

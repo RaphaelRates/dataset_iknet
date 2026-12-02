@@ -1,0 +1,8 @@
+FORAM ATENDIDOS POR:pelo mesmo
+RAMAL: 05
+CTO: 06
+ETIQUETA: 0228363
+BAIRRO: Estrela 
+OBSERVAÇÕES: chegamos no cliente  foi Realizada tentativa de conferência na CTO localizada em frente à residência da cliente, porém a mesma encontrava-se com capacidade esgotada. Foi utilizada uma CTO adjacente, realizando a conexão e ancoragem do cabo drop. O percurso apresentava posteamento com excesso de cabos e baixa organização, porém o lançamento ocorreu sem intercorrências. Realizada travessia até a residência, passagem do drop para o interior e instalação da ONT, com acesso, configuração e provisionamento do equipamento. Após a conclusão, Yan entrou em contato informando que o nível óptico encontrava-se elevado. Foram refeitas as APCs, porém sem alteração significativa. Identificada uma CTO no poste em frente à residência; realizada conferência, constatada disponibilidade de porta e efetuada a transferência do drop para a referida CTO, eliminando o trecho anteriormente utilizado, que possivelmente apresentava atenuação. Após a nova conexão, o nível óptico ficou em -21 dBm. Realizados testes de conectividade, todos com resultado satisfatório. Cliente conectado e serviço normalizado.
+
+Gabriel e Lohan 

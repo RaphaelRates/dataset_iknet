@@ -1,0 +1,8 @@
+FORAM ATENDIDOS POR:pela mesma 
+RAMAL:
+CTO:
+ETIQUETA:
+BAIRRO: bela vista 
+OBSERVAÇÕES: Ao chegarmos ao local, inicialmente foi realizado o deslocamento até o antigo endereço para retirada do roteador da cliente. Em seguida, iniciamos a passagem do cabo até o novo ponto de instalação.O percurso apresentou dificuldades devido à distância entre o ponto de origem e o local desejado pela cliente, sendo necessário realizar um procedimento adicional para facilitar o lançamento do cabo. Foi utilizado um trecho de drop, devidamente emendado ao cabo, para auxiliar no puxamento e condução do cabeamento até o ponto final.Após a passagem, foi realizado o furo no forro para entrada do cabo no ambiente interno. Em seguida, acessamos o C20 para verificar as configurações existentes e confirmar o correto funcionamento do equipamento.Foram realizados testes de conectividade, apresentando testes OK e conexão OK, deixando o serviço em funcionamento adequado.
+
+Gabriel e Lohan 

@@ -1,0 +1,9 @@
+FORAM ATENDIDOS POR:pela mesma
+RAMAL: 04
+CTO: 01
+ETIQUETA: 0228365 porta 7
+BAIRRO: centro
+OBSERVAÇÃO: Ao chegarmos ao local, iniciamos imediatamente o lançamento do cabo drop. A CTO encontrava-se em frente à residência do cliente, porém o percurso exigia a realização de uma travessia de risco sobre a via.Para execução do serviço com segurança e viabilidade técnica, foi necessário realizar a travessia do drop por cima de outros cabos existentes, sendo necessário interromper momentaneamente o trânsito para possibilitar o lançamento e evitar riscos à equipe e a terceiros. Após a conclusão da travessia, o drop foi devidamente encaminhado até a residência do cliente.No imóvel, foi realizado um furo no forro para possibilitar a passagem do cabo para a parte interna da residência. Em seguida, o cabo foi encaminhado até o ponto de instalação e realizada a conexão da ONT.Posteriormente, acessamos a ONT e efetuamos a configuração completa do equipamento. Foram realizados os testes necessários, apresentando resultado satisfatório, conexão estável e funcionamento normal do serviço.
+testes OK, conexão OK e cliente conectada.
+
+Gabriel e Lohan 

@@ -1,0 +1,8 @@
+FORAM ATENDIDOS POR: pelo mesmo
+RAMAL:
+CTO:
+ETIQUETA:
+BAIRRO: bela vista
+OBSERVAÇÕES: Ao chegarmos ao cliente, verificamos que o PS estava localizado ao lado da residência. Foi realizado o lançamento do cabo UTP, com passagem para o interior da casa do cliente. Em seguida, acessamos o C20 e realizamos a configuração completa do equipamento. Inicialmente, os testes apresentaram conexão OK e cliente conectado.Durante os testes, foi identificado que a conexão estava apresentando quedas frequentes, com a sessão PPPoE subindo e caindo novamente. Diante da instabilidade, foi necessária a substituição do PS e a confecção de uma nova ponta no cabo do cliente junto ao PS.Após o procedimento, a conexão estabilizou e o cliente permaneceu conectado normalmente. O serviço foi testado sem a utilização do DNS da IKNET, não sendo identificadas novas perdas ou quedas aparentes. Ao final, o funcionamento foi considerado normalizado.
+
+Gabriel e alisson

@@ -1,0 +1,21 @@
+FORAM ATENDIDOS POR:
+Andre Cruz 
+
+RAMAL: 02
+CTO: 07
+PORTA: 01
+ETIQUETA: 0227570
+
+BAIRRO: Brejinho 
+
+OBSERVAÇÕES:
+O cliente antes morava em uma casa próximo a CTO e se mudou para uma casa mais acima, havia uma CTO próxima do novo endereço, mas estava lotada então tivemos que puxar da CTO que o cliente já era conectado mesmo, era um pouco mais distante, mas deu certo puxamos o drop até o novo endereço e concluímos a reinstalação cliente online.
+SSID:
+ISADORA E ISABELLY
+ISADORA E ISABELLY_5G
+
+SENHA:
+trc44hj10
+
+EQUIPE:
+Matias e Artur 

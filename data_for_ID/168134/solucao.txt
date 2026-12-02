@@ -1,0 +1,8 @@
+FORAM ATENDIDOS POR:pela mesma
+RAMAL:
+CTO:
+ETIQUETA:
+BAIRRO: bela vista 
+OBSERVAÇÕES: Ao chegarmos à residência da cliente, iniciamos o procedimento de instalação realizando a passagem do cabo UTP. O PS encontrava-se em frente à residência, facilitando o percurso do cabeamento. Após a passagem, o cabo foi conduzido para dentro da casa e conectado ao C20.Em seguida, acessamos o equipamento e realizamos toda a configuração necessária. Foram efetuados os testes de funcionamento, apresentando resultado OK, com conexão estabelecida e cliente conectada.Durante a configuração, a cliente informou que não sabia qual senha havia sido definida anteriormente pelo marido. Dessa forma, foi configurada temporariamente a senha 12345678. A cliente foi orientada de que, caso considere a senha muito simples ou queira realizar a alteração posteriormente, deverá entrar em contato com a IKNET para solicitar a troca da senha.
+
+Gabriel e Lohan 

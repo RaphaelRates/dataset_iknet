@@ -1,0 +1,7 @@
+FORAM ATENDIDOS POR: A mesma 
+RAMAL:02
+CTO:06
+PORTA:06
+ETIQUETA:046075
+BAIRRO: brejinho 
+OBSERVAÇÕES:A fibra e os fixa fios já estava na casa do cliente então do fizemos a instalação do C20 e da ONU think.(Patrimônio dos dois estão nos comodatos).

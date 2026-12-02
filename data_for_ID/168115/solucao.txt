@@ -1,0 +1,8 @@
+FORAM ATENDIDOS POR:pela mesma
+RAMAL: 10
+CTO: 03
+ETIQUETA: 0228387 porta 3
+BAIRRO: centro
+OBSERVAÇÕES: Ao chegarmos ao cliente, foi realizada a conferência na CTO mais próxima, juntamente com Yan, para verificar a disponibilidade e as condições necessárias para a instalação. Após a conferência, iniciamos a passagem do cabo Drop.Ao chegarmos próximo à barraca do cliente, foi necessária a realização de uma travessia em uma via com bastante movimento de veículos. O Drop foi passado com os devidos cuidados, mantendo-o bem esticado e em altura adequada, garantindo maior segurança e organização da instalação.Em seguida, realizamos a passagem do Drop até a parte interna do imóvel, procedimento que apresentou certa dificuldade durante a execução. Após a passagem, foi confeccionada a ponta do cabo, realizada a conexão na ONT e efetuada a configuração completa do equipamento.Foram realizados os testes necessários, apresentando testes OK, conexão OK e cliente conectado.
+
+Gabriel e Lohan 

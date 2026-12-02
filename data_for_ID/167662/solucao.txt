@@ -1,0 +1,8 @@
+FORAM ATENDIDOS POR:pela mesma
+RAMAL: 04
+CTO: 07
+ETIQUETA: 0230054 porta 1
+BAIRRO: sitio estrela
+OBSERVAÇÕES: Ao chegarmos ao local, realizamos a análise do percurso e identificação da CTO mais próxima. Após a localização, iniciamos a passagem do drop. O percurso apresentou elevado grau de dificuldade e demandou tempo adicional devido à grande quantidade de árvores, sendo necessário realizar o lançamento do cabo desviando dos obstáculos. A CTO estava localizada na rua adjacente, sendo necessário atravessar um terreno para viabilizar o percurso.Após a passagem do drop até a residência da cliente, realizamos a entrada e organização do cabo, instalação/acesso à ONT e configuração completa do equipamento. Foram realizados os testes de conectividade e funcionamento, com resultados satisfatórios. Conexão normalizada, testes OK e cliente conectado.
+
+Gabriel e Lohan 

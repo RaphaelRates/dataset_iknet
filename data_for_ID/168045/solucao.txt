@@ -1,0 +1,15 @@
+FORAM ATENDIDOS POR:
+John Lennon 
+
+RAMAL: 01
+CTO: 07
+PORTA: 01
+ETIQUETA: 0230022
+
+BAIRRO: Brejinho 
+
+OBSERVAÇÕES:
+A ordem de serviço foi finalizada hoje 21/09 por conta de um problema no patrimônio do C20 utilizado, já foi resolvido com Alan.
+
+EQUIPE:
+Matias e Artur 

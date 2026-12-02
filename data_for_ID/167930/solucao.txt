@@ -1,0 +1,8 @@
+FORAM ATENDIDOS POR: pelo mesmo
+RAMAL: 05
+CTO: 05
+ETIQUETA:0228363
+BAIRRO:sitio estrela 
+OBSERVAÇÕES: Foi realizada uma reinstalação de internet, sendo identificado que o novo endereço do cliente correspondia à residência vizinha. No local, verificamos que havia sobra de drop disponível, possibilitando o aproveitamento do cabeamento existente. Dessa forma, foi realizado apenas o recuo do drop até a residência ao lado, direcionando e passando o cabo para dentro do imóvel.Após a passagem do drop, foi realizada a conferência do equipamento, constatando-se que as configurações já estavam corretas, não sendo necessárias alterações. Foram realizados os testes de conexão, permanecendo o serviço em funcionamento adequado.
+
+Gabriel e alisson

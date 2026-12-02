@@ -1,0 +1,8 @@
+FORAM ATENDIDOS POR:pela mesma
+RAMAL:
+CTO:
+ETIQUETA:
+BAIRRO: bairro do Rosário 
+OBSERVAÇÕES: Ao chegarmos ao local, iniciamos a passagem do cabo UTP. Durante o percurso, foi necessário utilizar a vara de manobra, pois o cabo precisou ser lançado sobre algumas residências e uma árvore. A residência do cliente ficava próxima ao PS, facilitando o trajeto. Após a passagem, o cabo foi direcionado para dentro da residência e conectado ao equipamento. Em seguida, acessamos o C20 e realizamos toda a configuração necessária. Foram efetuados os testes, todos com resultado satisfatório, conexão verificada e cliente conectada e com o serviço em funcionamento.
+
+Gabriel e Lohan 

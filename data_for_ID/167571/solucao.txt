@@ -1,0 +1,9 @@
+FORAM ATENDIDOS POR: pela mesma
+RAMAL: 04
+CTO: 02
+ETIQUETA: 0230053 porta 8
+BAIRRO: sitio brejinho
+OBSERVAÇÕES: Realizado atendimento para lançamento do cabo drop. O percurso apresentava-se aparentemente tranquilo, porém havia uma árvore de grande porte no trajeto, sendo necessário passar o drop pelo meio da vegetação. Após o lançamento, o cabo foi direcionado para dentro da residência e conectado à ONT, sendo identificado sinal de -28 dBm.Foram refeitos os conectores APC, porém o nível óptico não normalizou. Devido ao encerramento do horário operacional, a cliente foi orientada sobre o retorno no dia seguinte para nova análise com ferramentas adequadas.
+No retorno, foram refeitos os APCs na residência e na CTO, obtendo sinal de -19 dBm na cliente. Entretanto, na CTO foi constatada saída de aproximadamente -23 dBm, apresentando divergência nas medições. A situação foi comunicada ao Yan para análise e verificação do enlace.
+
+Gabriel e Lohan 

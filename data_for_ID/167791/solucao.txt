@@ -1,0 +1,9 @@
+FORAM ATENDIDOS POR: pelo mesmo
+RAMAL: 05
+CTO: 08
+ETIQUETA: 0228388
+BAIRRO: Arajara sítio Melo 
+OBSERVAÇÕES:Ao chegarmos ao local, iniciamos a passagem do cabo drop, sendo necessária a realização de uma travessia sobre a pista, procedimento que apresentou risco devido ao fluxo de veículos. Após a travessia, seguimos com o lançamento do drop acompanhando a lateral da pista, utilizando o posteamento existente.Durante o percurso, foram encontradas algumas galhas interferindo na passagem do cabo. Foi utilizada a vara de manobra para realizar a liberação do trajeto, possibilitando a continuidade da instalação sem intercorrências.Ao chegar ao imóvel, o drop foi passado para a parte interna e realizada a instalação do C20 com ONU Datacom. Em seguida, acessamos e configuramos o equipamento por completo. Foram realizados os testes necessários, com testes OK, conexão OK e dispositivos conectados.
+Observação: devido à indisponibilidade de ONT Huawei em estoque, foi instalada provisoriamente a ONU Datacom. Como o plano contratado pelo cliente é de 250 Mbps, será necessária a substituição pela ONT Huawei, conforme compatibilidade e padrão do serviço contratado.
+
+Gabriel e Lohan 

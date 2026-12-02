@@ -1,0 +1,7 @@
+A EQUIPE FOI ATENDIDA POR:  direito da escola 
+QUAL FOI O DIAGNÓSTICO EVIDENCIADO? Instalação a rádio 
+QUAL FOI O PROCEDIMENTO DE CORREÇÃO EFETUADO?Foi feita a instalação da antena, resetado o roteador e a antena e reconfigurado os dois. Fizemos os testes de conexão e tudo ficou nos padrões.
+QUEM FAZIA PARTE DA EQUIPE? Rafael e Romão 
+QUAIS MATERIAIS FORAM UTILIZADOS? 4 buchas, 4 parafusos, 23 metros de cabo LAN utp 4 conectores Rj45 
+OBSERVAÇÕES PERTINENTES PARA FUTURAS VISITAS:nenhuma 
+

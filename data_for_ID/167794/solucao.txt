@@ -1,0 +1,8 @@
+FORAM ATENDIDOS POR: Samuel(funcionário)
+RAMAL:10
+CTO: 01
+PORTA:05
+ETIQUETA:0228356
+BAIRRO: Cabeceiras( em frente a barra de ferro)
+OBSERVAÇÕES:Foi feito a elevação do drop um pouco mais para cima por que estava ocorrendo muitos rompimentos na altura que estava anteriormente. 
+Equipe: Rafael/Romão 

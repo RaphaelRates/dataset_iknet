@@ -1,0 +1,9 @@
+FORAM ATENDIDOS POR:pela mesma 
+RAMAL: 01
+CTO: 04
+ETIQUETA: 0230057 porta 11
+BAIRRO: sitio Correntinho 
+OBSERVAÇÕES: Ao chegar ao local, foi iniciado o lançamento do cabo drop até a residência do cliente. O percurso apresentou alto grau de complexidade, devido à grande quantidade de árvores e galhos existentes no trajeto, sendo necessário realizar a poda e liberação de diversos pontos para permitir a passagem adequada do cabo, ocasionando maior tempo para conclusão da instalação.
+Próximo à residência do cliente, foi identificada outra árvore obstruindo o percurso, sendo necessário realizar a liberação de diversos galhos para finalizar o lançamento. Após a passagem, o drop foi direcionado para dentro da residência e realizada a instalação da ONT.Foi realizado acesso à ONT e efetuada a configuração completa do equipamento. Ao final, foram realizados testes de funcionamento, apresentando testes OK, conexão OK e cliente conectado, deixando o serviço devidamente operacional.
+
+Gabriel e Lohan 

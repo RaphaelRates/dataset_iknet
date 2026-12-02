@@ -1,0 +1,8 @@
+FORAM ATENDIDOS POR: erivan pai da cliente 
+RAMAL:
+CTO:
+ETIQUETA:
+BAIRRO: bela vista
+OBSERVAÇÕES: Ao chegarmos ao local, iniciamos a análise do percurso para passagem do cabo UTP. O trajeto apresentou-se tranquilo e sem dificuldades, visto que o PS estava localizado na calçada em frente à residência do cliente, facilitando a execução do serviço.Foi realizada a passagem do cabo UTP, utilizando o drop de fibra da Giga+ como guia, posteriormente realizada a emenda e conduzido o cabeamento até o interior da residência.Após a passagem, acessamos a C20, realizamos toda a configuração do equipamento e os ajustes necessários para ativação do serviço. Foram efetuados os testes de conectividade e funcionamento, apresentando conexão normal e testes OK.
+
+Gabriel e Lohan 

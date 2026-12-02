@@ -1,0 +1,9 @@
+FORAM ATENDIDOS POR:pela mesma
+RAMAL:
+CTO:
+ETIQUETA:
+BAIRRO: bela vista
+OBSERVAÇÕES: 
+Ao chegarmos ao local, deslocamo-nos até o endereço antigo da cliente para realizar a retirada do rádio, que posteriormente foi transportado para o novo endereço de instalação.No novo endereço, realizamos o alinhamento do rádio, obtendo sinal de -59 dBm, sendo o equipamento devidamente alinhado para transmissão PROURB 01. Após o alinhamento, o rádio foi fixado corretamente e, em seguida, iniciamos a passagem do cabo UTP pelas linhas da residência.Foram realizadas as terminações do cabo e a conexão ao roteador. Durante o procedimento, também foi realizada a substituição da fonte de alimentação e do cabo LAN. Após a instalação, foram efetuados todos os testes necessários, apresentando funcionamento e conexão normais.Segundo orientação do Kauan, foi identificado que estavam chegando apenas 10 Mbps na placa de rede. Dessa forma, a verificação e correção dessa limitação ficará a cargo de outra equipe.
+
+Gabriel e Lohan 
