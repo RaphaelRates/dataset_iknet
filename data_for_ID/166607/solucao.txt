@@ -1,0 +1,7 @@
+FORAM ATENDIDOS POR: O mesmos 
+RAMAL: 03 
+CTO: 05
+ETIQUETA: 0231669
+BAIRRO: sítio estrela 
+OBSERVAÇÕES: O motivo do roteador não estar organizando é por que o cliente informou que ele mesmo ia organizar, e a fibra passou por meio de árvores no trajeto até a casa do cliente 
+Emerson e Rafael 

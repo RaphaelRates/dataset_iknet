@@ -1,0 +1,13 @@
+FORAM ATENDIDOS POR: pela mesma
+RAMAL: 07
+CTO: 08
+ETIQUETA: 0231659 porta 9
+BAIRRO: centro
+OBSERVAÇÕES: chegamos na cliente já fomos passar o Drop o percurso foi aparentemente tranquilo pois seguimos o Drop onde tinha o da brisa net colocando do mesmo jeito pois a cliente era da brisa antigamente mas cancelou, passamos o Drop roçam para dentro do escritório acessamos a ONT e configuramos por completo, testes ok, conexão OK, todos conectados, CTO que esta conectada foi expandida, por isso levamos alguns minutos para terminar a instalação.
+
+Materiais 
+08 fixa fio
+02 apc 
+57m cabo drop 
+
+Gabriel e Lohan 

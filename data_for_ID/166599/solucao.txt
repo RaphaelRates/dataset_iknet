@@ -1,0 +1,20 @@
+FORAM ATENDIDOS POR:
+Fernando - diretor 
+
+RAMAL:
+02
+CTO:
+04
+PORTA:
+02
+BAIRRO:
+CIROLANDIA 
+OBSERVAÇÕES:
+Foi colocado uma ONT Huawei com autorização de Vinícius, pois no local só havia uma tomada e não tinha um T para ligar dois equipamentos, antes havia um drop no local, mas com a reforma o drop ficou por dentro da parede, então cortamos o drop e colocamos uma emenda no cabo e puxamos o restante, por causa do difícil acesso no telhado não havia como fazer um furo no fôrro para deixar o cabo o mais discreto possível, pois era um telhado de zinco e estava parafusado e vedado com cimento e uma chapa de metal, então passamos o drop por fora num cantinho da parede e fixamos até o local pedido pelo diretor, no final deu tudo certo e o sinal ficou -19dbm.
+Foi utilizado:
+01 ONT Huawei 
+90m de drop
+03 conectores APC 
+10 fixa fios 
+
+Matias e Artur 

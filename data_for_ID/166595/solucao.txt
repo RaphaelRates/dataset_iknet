@@ -1,0 +1,14 @@
+FORAM ATENDIDOS POR: pelo mesmo
+RAMAL: 01
+CTO: 05
+ETIQUETA: 0231690
+BAIRRO: avenida José bernadino
+OBSERVAÇÕES: chegamos no cliente e fomos passar o drop,percurso aparentemente tranquilo mais por onde o drop passou era um pouco complicado,mais deu certo cabo veio por fora do local ,e não muito exposto ,passamos para dentro acessamos o roteador,testes ok,conexão ok,cliente conectado.
+CTO QUE O CLIENTE ESTÁ CONECTADO ESTÁ COM ALGUNS DROP QUE NÃO ESTÃO NO PADRÃO DA IKNET
+
+materiais 
+06 fixa fio
+02 APC
+92m cabo drop 
+
+Gabriel e lohan

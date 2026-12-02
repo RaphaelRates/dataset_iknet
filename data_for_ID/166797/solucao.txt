@@ -1,0 +1,12 @@
+FORAM ATENDIDOS POR: pela mesma
+RAMAL: 02
+CTO: 02
+ETIQUETA: 0231684
+BAIRRO: alto da alegria 
+OBSERVAÇÕES: chegamos na cliente e já fomos passar o drop,na CTO,fizemos o padrão conforme a iknet nos pede,baixamos o cabo as e colocamos a fibra tudo no padrão,passamos o drop pra dentro livramos de uma árvore,ancoramos e passamos o cabo para dentro pelas linhas da casa,conectamos no c20 acessamos e configuramos fazendo algumas alterações,tivemos um pouco de dificuldade para subir o cliente pois o sinal tinha ficado alto pois tinha ficado um pouco mau encaixado lá na CTO,no spliter ajeitamos e ficou -15dBm,testes ok conectados,conexão ok
+
+Materiais 
+02apc
+07fixa fio
+54m drop
+Gabriel e lohan

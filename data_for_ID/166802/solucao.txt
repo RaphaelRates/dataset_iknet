@@ -1,0 +1,13 @@
+FORAM ATENDIDOS POR: pelo mesmo 
+RAMAL: 04
+CTO: 03
+ETIQUETA: 0231657
+BAIRRO: centro 
+OBSERVAÇÕES: chegamos no cliente e fomos passar o drop , ficava mesmo frente à casa do cliente mas do cliente queria o roteador era um pouco distante tivemos um pouco de dificuldade para passar o Drop pois era muito distante o quarto do cliente, cliente nos comunicou também que iria ser colocado um repetidor na sala para se distribuído na sala e na calçada, fiz umas duas pontas do cabo UTP com o rj45, e ele também nos pediu para fazer uma rede interna um cabo de rede do roteador para a televisão os dois cabos usado foram o da Huawei, fizemos os testes na casa do cliente e no celular dele e estava muito bom, conexão OK tudo OK e todos desconectado televisões conectados também, ONT foi usada a mesma do cliente e o repetidor é 1TP LINK, de três antenas ou seja não tem patrimônio testes em anexo tanto do repetidor quanto o do principal.
+
+Materiais
+09 fixa fio
+02 apc
+02 rj
+30 cabo utp
+76m cabo drop 

@@ -1,0 +1,11 @@
+FORAM ATENDIDOS POR: pela mesma
+RAMAL:
+CTO:
+ETIQUETA:
+BAIRRO:
+OBSERVAÇÕES:chegamos na cliente e fomos passar o cabo utp,estamos com um pouco de dúvida pois achamos que iria dar mais de 100m,mais fomos fazer o teste em passar e ver no que iria dar,deu 89cabo utp,passamos o cabo para dentro da casa da cliente passamos por dentro das linhas,acessamos o roteador e configuramos, o roteador estar com o ip 192.168.1.1,testes ok,conexão ok,tudo ok
+
+Materiais 
+02 rj
+89 cabo utp
+8 fixa fio

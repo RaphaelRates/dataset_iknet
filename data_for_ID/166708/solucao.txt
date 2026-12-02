@@ -1,0 +1,28 @@
+FORAM ATENDIDOS POR:
+Fernando 
+
+RAMAL:
+02
+CTO:
+04
+PORTA:
+08
+BAIRRO:
+Cirolandia
+OBSERVAÇÕES:
+Ponto da escola: 
+COORDENACAO
+COORDENACAO-5G
+
+SENHA:
+07252214
+
+Ponto 02: Associação 
+SECRETARIA
+SECRETARIA-5G
+
+SENHA:
+Secretaria22@
+
+EQUIPE:
+Matias e Artur 

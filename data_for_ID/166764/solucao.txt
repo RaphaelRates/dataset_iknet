@@ -1,0 +1,13 @@
+FORAM ATENDIDOS POR: pela mesma
+RAMAL: 01
+CTO: 01
+ETIQUETA: 0231689
+BAIRRO: cecasa Malvinas 
+OBSERVAÇÕES: chegamos na cliente e fomos passar o drop,de onde é a casa da cliente até a CTO é bastante distante pois o local é novo um loteamento,tivemos um pouco de dificuldade nos três primeiros postes pois tinha bastante árvore,mais deu certo,tivemos que fazer as ferragens com um arame de espinar nos postes pois eles eram novos,fizemos em todos até chegar na casa da cliente,chegamos passamos o drop para dentro ,acessamos o C20 com uma think,configuramos por completo,testes ok,conexão ok,conectados.
+
+Materiais 
+398drop
+09fix fio
+02apc
+
+Gabriel e Lohan 

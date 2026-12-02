@@ -1,0 +1,11 @@
+FORAM ATENDIDOS POR: pela mesma
+RAMAL: 02
+CTO: 02
+ETIQUETA: 0231687 porta 2
+BAIRRO: passagem de pedra 
+OBSERVAÇÕES: chegamos na cliente e a CTO era ao lado,passamos o cabo e livramos de uma árvore que tinha ao lado,e já passamos o cabo para dentro percurso tudo ok,nada difícil,passamos vínhemos fixando pela parede na quina,conectamos na think e acessamos o C20,configuramos por completo,testes ok,todos conectados 
+
+Materiais
+66m drop
+12 fixa fio
+02 apc 
