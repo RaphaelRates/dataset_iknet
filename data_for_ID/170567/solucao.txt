@@ -1,0 +1,21 @@
+Laudo técnico / instalação 
+
+Ao chegar no endereço fomos recebidos pelo mesmo 
+
+O drop é ancorado direto pro pontalete da casa do cliente pq o poste da CTO fica de frente a casa do cliente. Casa é forrada e o cabo passa por dentro da tubulação de conduíte por baixo do chão e sai na aérea de lazer último cômodo da casa onde ficou o roteador. Sinal da fibra -20dbm. Casa está em reforma
+
+Documentação:
+CTO:04
+RAMAL:01
+PORTA:06
+ETIQUETA:0224084
+CTO SPLITADA 
+
+Utilizado:
+0 fixa fio( usamos fita dupla face)
+2 conectores APC 
+68 de drop 
+1 ONT Huawei(9841)
+
+Equipe:
+Lohan / Rafael
