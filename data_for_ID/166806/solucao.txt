@@ -1,0 +1,11 @@
+FORAM ATENDIDOS POR: pela mesma
+RAMAL:
+CTO:
+ETIQUETA:
+BAIRRO:
+OBSERVAÇÕES: chegamos no cliente e já tinha um cabo passado aonde iria ficar o roteador,acessamos o roteador e as configurações estavam corretas,porém o cliente não tinha subido pois aqui era um ONU,puxei para mim e lancei uma fonte de 48v,e mesmo assim não estava subindo foi limpado o Mac e mesmo assim nada,então identificamos o cabo dele e o cabo dele não estava conectado no ps que tem em frente a sua casa então,cortamos e colocamos para o que tinha em frente sua casa,e subiu,aparentemente o ps que ele estava conectado poderia está com defeito ou conector rj muito Velho,conexão ok testes ok conectado 
+
+Materiais 
+
+06 fixa fio
+02 rj

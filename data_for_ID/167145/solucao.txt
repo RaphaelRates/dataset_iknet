@@ -1,0 +1,10 @@
+FORAM ATENDIDOS POR: pelo mesmo
+RAMAL: 01
+CTO: 04
+ETIQUETA: 0228394
+BAIRRO: barro branco b01
+OBSERVAÇÕES: chegamos no cliente e já fomos passar o drop,era um pouco distante foram 147m de cabo drop,percursso aparentemente tranquilo livramos de uma árvore e de uma travessia,foi um pouco complexo para passar para dentro,mais com um cano guia deu certo,colocamos a onu THINK e o C20,acessamos o roteador e configuramos por completo,testes ok,conexão ok,todos conectados.
+
+147drop 02 apc 08 fixa fio
+
+Gabriel e Lohan 

@@ -1,0 +1,18 @@
+FORAM ATENDIDOS POR:
+RAMAL: 04
+CTO: 03
+PORTA: 06
+ETIQUETA: 0233093
+BAIRRO: Brejinho
+
+OBSERVAÇÕES / PROCEDIMENTO REALIZADO:
+Ao chegarmos ao local, foi constatada a necessidade de realizar a liberação do cabo óptico, que se encontrava obstruído por uma árvore posicionada em frente à CTO. Após a liberação, foram realizados os procedimentos de conectorização e aferição do enlace, sendo identificado nível óptico acima do parâmetro esperado.
+
+Inicialmente, foram refeitos os conectores, porém não houve redução significativa do nível de sinal. Durante a análise, foi identificado que o adaptador óptico da CTO apresentava indícios de falha. Diante disso, foi realizada a substituição do componente por um novo adaptador, ocasionando uma redução parcial do nível óptico, porém ainda permanecendo acima do ideal.
+
+Na sequência, foi realizado o rastreamento físico do cabo ao longo do percurso, a fim de identificar possíveis pontos de atenuação, compressão ou irregularidades na instalação. Durante a inspeção, inclusive com acesso à parte superior da residência, foi identificado que o cabo óptico estava sofrendo atenuação devido à pressão exercida por uma telha sobre o cabo.
+
+Após a correção do ponto de atenuação e o devido reposicionamento do cabo, os níveis ópticos foram normalizados. Posteriormente, foram realizadas as configurações e validações padrão do atendimento, deixando o cliente devidamente online e em funcionamento.
+
+RECOMENDAÇÃO:
+Solicita-se, se possível, a abertura de uma O.S. para a equipe de infraestrutura, visando à análise e adequação do nível óptico da CTO, visto que os níveis aferidos permanecem elevados, aproximadamente -24 dBm na CTO e -25 dBm na porta 06. Recomenda-se a verificação da distribuição óptica e dos componentes da CTO para garantir maior estabilidade e margem operacional do enlace.

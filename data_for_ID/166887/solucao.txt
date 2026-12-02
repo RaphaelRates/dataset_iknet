@@ -1,0 +1,6 @@
+FORAM ATENDIDOS POR: Maria 
+RAMAL: 03
+CTO: 04
+PORTA: 2 
+BAIRRO: Sitio cruzinha
+OBSERVAÇÕES: não foi lançado produtos, pois foi apenas troca de titularidade 

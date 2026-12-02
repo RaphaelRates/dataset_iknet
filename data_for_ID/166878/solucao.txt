@@ -1,0 +1,13 @@
+FORAM ATENDIDOS POR: pela mesma
+RAMAL: 10
+CTO: 02
+ETIQUETA: 0231686 porta 1
+BAIRRO: cirolandia 
+OBSERVAÇÕES: chegamos na cliente e já fomos passar o drop,antes de fazermos a instalação fizemos o padrão da iknet que é derrubando o cabo as e juntando junto com a fibra,ficou no padrão,fizemos a travessia que tinha,passamos para dentro,acessamos a ONT,configuramos por completo,testes ok,conectados.
+
+Materiais 
+68m drop
+09 fixa fio
+02 apc 
+
+Gabriel e Lohan 

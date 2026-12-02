@@ -1,0 +1,8 @@
+FORAM ATENDIDOS POR: pelo mesmo
+RAMAL: 09
+CTO: 01
+ETIQUETA: 0228396
+BAIRRO: cirolandia 
+OBSERVAÇÕES: chegamos na cliente e já fomos passar o drop, cliente já já estava com o roteador da nova residência, cliente foi o primeiro a ser conectado na CTO que foi recentemente colocada , fizemos o padrão da IKNET, fizemos o Drop da giga + como guia emendamos e passamos para dentro, não foi possível realizar os testes na casa do cliente assim que chegamos o cliente estava de saída e pediu para que quando saísse fechasse a porta, infelizmente não conseguimos pegar a senha com ele do roteador, ligamos para Ian e Ian também não conseguiu ver a senha pois não tinha no laudo antigo.
+
+Gabriel e Lohan 

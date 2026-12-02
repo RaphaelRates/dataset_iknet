@@ -1,0 +1,8 @@
+FORAM ATENDIDOS POR: pelo mesmo
+RAMAL: 01
+CTO: 06
+ETIQUETA: 0231685 porta 5
+BAIRRO: conjunto nassau
+OBSERVAÇÕES: chegamos na cliente e fomos passar o cabo utp passamos o cabo utp chegamos na residência e passamos o cabo por dentro das linhas,mais depois de nos ter passado por completo yan nos ligou e disse que era pra fazer na fibra,mesmo depois de ter passado o cabo fomos passar a fibra também,passamos para dentro da casa do cliente,acessamos o C20 e configuramos por completo testes ok conexão ok conectados tudo em ordem.
+
+Gabriel e lohan

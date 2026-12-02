@@ -1,0 +1,7 @@
+FORAM ATENDIDOS POR: pela mesma
+RAMAL: 06
+CTO: 07
+ETIQUETA: 0231682
+BAIRRO: cirolandia 
+OBSERVAÇÕES: chegamos no cliente e a CTO era em frente a casa do cliente,passamos não tivemos nenhum tipo de dificuldade foi bem tranquilo de se fazer,acessamos a ONT e configuramos,testes ok,conectados,conexão ok também 
+Gabriel e lohan

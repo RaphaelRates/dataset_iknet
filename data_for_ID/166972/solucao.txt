@@ -1,0 +1,9 @@
+FORAM ATENDIDOS POR: pelo mesmo
+RAMAL:
+CTO:
+ETIQUETA:
+BAIRRO: Malvinas
+OBSERVAÇÃO: chegamos no cliente e fomos passar o cabo utp,o ps era em frente a casa do cliente,passamos o cabo deixamos ele bem esticado e alto para não ter nenhum tipo de rompimento pois na rua que o mesmo mora,passa bastante caminhonetes altas,emendamos o cabo na fibra da mob pra fazer de guia, pois o cliente teria cancelado,acessamos o C20,configuramos por completo,testes ok,conexão ok,cliente conectado.
+
+Materiais 
+04 fixa fio 02 rj. 24m cabo utp

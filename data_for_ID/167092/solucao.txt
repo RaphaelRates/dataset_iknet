@@ -1,0 +1,11 @@
+FORAM ATENDIDOS POR: pela mesma 
+RAMAL: 01
+CTO: 01
+ETIQUETA: 0228392 porta 5
+BAIRRO: rua Francisco Alves de Freitas 
+OBSERVAÇÕES: chegamos na cliente e fomos passar o drop,fizemos a conferência com yan pois a CTO que a cliente está conectada estava lotada,fizemos a conferência,porta 5 não tinha caído ninguém segundo yan,conectamos e passamos o drop,a CTO ficava quase em frente a casa da cliente,a residência da cliente tem várias casas ao lado,a casa dela era a última um pouco distante,passamos tivemos que furar a parede com a furadeira,passamos o drop para dentro e vinhemos fixando no canto da parede,acessamos a ONT configuramos por completo,conexão ok,testes ok,cliente conectada.
+
+Materiais 
+11 fixa fio 93m cabo drop 2 apc
+
+Gabriel e lohan

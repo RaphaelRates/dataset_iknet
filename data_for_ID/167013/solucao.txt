@@ -1,0 +1,9 @@
+FORAM ATENDIDOS POR: pela mesma
+RAMAL: 01
+CTO: 08
+ETIQUETA: 0228397
+BAIRRO: sitio estrela 
+OBSERVAÇÕES: Chegamos na cliente e já fomos passar o drop,a CTO ficava ao lado não muito distante,passamos o drop,primeira cliente conectada CTO tinha sido colocada recentemente aparentemente,sinal no roteador ficou -22dBm,acessamos a ONT configuramos por completo,testes ok, conexão ok,cliente conectada.
+
+Materiais 
+03 fixa fio 02 apc 56m cabo drop

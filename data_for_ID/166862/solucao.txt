@@ -1,0 +1,5 @@
+FORAM ATENDIDOS POR: Indrid
+RAMAL: 1
+CTO: 02
+BAIRRO: Lagoa Seca
+OBSERVAÇÕES: Cliente utilizou uma extensão para ligar o equipamento, pois no local não havia tomada disponível. Futuramente, será instalada uma tomada no local.

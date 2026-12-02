@@ -1,0 +1,11 @@
+Equipe foi atendida por:
+Josueh
+
+CTO 01
+RAMAL 01
+PORTA 02 
+Não foi adicionado etiqueta, pois as nossas haviam acabado.
+
+INFORMAÇÕES:
+Foi realizado a instalação do comitê de Juazeiro do Norte a pedido de josueh, puxamos o drop e foi tranquilo fizemos apenas uma travessia de uma rua, e ao chegar no local passamos o drop por um buraco que tinha na parede do final próximo a uma tomada, então deixamos a ONT Huawei nesse local e ao fazer o conector interno vimos que o sinal estava -26 dbm, e ao ir na CTO verificar fizemos a utilização do cordão óptico e estava saindo -26 dbm já na porta do adaptador, isso em todas as portas da CTO 01 do ramal 01 próximo a Manel do caldo.
+Matias e Artur 

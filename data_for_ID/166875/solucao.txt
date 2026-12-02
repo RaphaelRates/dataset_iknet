@@ -1,0 +1,7 @@
+FORAM ATENDIDOS POR:KARLA
+RAMAL:01
+CTO:03
+ETIQUETA:0228341
+BAIRRO:SANTA TEREZA
+OBSERVAÇÕES: Houve dificuldade no lançando pois tinha muita movimentação de carros e também carros estacionados obistruindo o poste, impossibilitando colocar a escada.
+Apos a configuração foi contatado o cabo sem sinal, retornamos para CTO para refazer o conector. O sinal no cliente encontrasse alto pois a CTO está -24, medindo direto no splinter.

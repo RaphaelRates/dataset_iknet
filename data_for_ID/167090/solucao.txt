@@ -1,0 +1,15 @@
+FORAM ATENDIDOS POR:pela mesma 
+RAMAL: 
+CTO: 04
+ETIQUETA: 0228370
+BAIRRO: rua São Pedro 
+OBSERVAÇÕES: Realizado lançamento do cabo Drop no dia anterior, em período noturno, devido ao menor fluxo de veículos e maior facilidade para estacionamento. A CTO está localizada na Rua Santa Luzia e o estabelecimento na Rua São Pedro, sendo necessária uma travessia de grande extensão.
+
+No dia seguinte, realizada a passagem interna pelo telhado. Identificado local com fiações elétricas soltas e telhas em condições que exigiram atenção durante a execução. Devido à grande travessia e ao fluxo de veículos, recomenda-se técnico adicional em futuras intervenções semelhantes.
+
+Drop deixado devidamente esticado e organizado, sem pontos de risco de rompimento. Cabo passado pelo telhado até o escritório, onde foi instalado o roteador. Acessada e configurada a ONT Huawei. Realizados testes de conexão, todos OK, com sinal e conexão estáveis. Cliente conectado e instalação concluída com sucesso. SOBRA EM CIMA DO TELHADO.
+
+Materiais 
+02 apc 03 fixa fio 320m cabo drop 
+
+Gabriel e lohan

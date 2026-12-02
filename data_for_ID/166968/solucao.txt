@@ -1,0 +1,13 @@
+FORAM ATENDIDOS POR: pela mesma
+RAMAL:
+CTO:
+ETIQUETA:
+BAIRRO:
+OBSERVAÇÕES: chegamos na cliente e fomos passar o cabo utp,o ps era em frente a casa da cliente,antes de passar o cabo para dentro do comércio da cliente pedimos autorização no andar de cima para poder ancorar,fomos autorizados,passamos o cabo para dentro conectados na fonte 48v,acessamos o C20 configuramos por completo,cliente conectada,testes ok,conexão ok
+
+Material 
+12 fixa fio
+02 rj
+35cabo utp
+
+Gabriel e Lohan 

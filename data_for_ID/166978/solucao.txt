@@ -1,0 +1,10 @@
+FORAM ATENDIDOS POR:
+Não havia ninguém acompanhando 
+
+BAIRRO:
+Romeirão 
+
+OBSERVAÇÕES:
+No local já havia drop passado de alguns eventos antigos, a gente verificou o sinal e estava -55 dbm, após refazer o conector do hack o sinal baixou para -30 dbm, então vimos que no cabo havia uma emenda e vimos quando estava chegando e estava chegando -23 dbm então refizemos o conector após a emenda e no final chegava -25 dbm e falamos com Vinícius e o mesmo informou que no local tem 2 emendas, então passamos para Yan e o mesmo provisionou os equipamentos e após os testes estava chegando 105mb.
+
+Matias e Artur 
