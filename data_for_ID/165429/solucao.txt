@@ -1,0 +1,7 @@
+FORAM ATENDIDOS POR: Jaqueline
+RAMAL:01
+CTO: 08
+Porta 11
+ETIQUETA: 0208002
+BAIRRO: correntinho 
+OBSERVAÇÕES:  já tinha um cabo passado, porém foi necessário fazer as 2 ponta do cabo drop , utilizamos a lanterna para descobrir a CTO chegando lá o cabo drop está cortado o conector, após refazer o conector.

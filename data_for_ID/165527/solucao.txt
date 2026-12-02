@@ -1,0 +1,30 @@
+Atendidos: 
+
+Diagnóstico: Instalação com ONT 
+ 
+Procedimento: Chegando no local, fomos recebidos pelo cliente, decidumos puxar da CTO até a residencia do cliente.
+
+INFORMAÇÕES PERTINENTES:
+ Nenhuma
+
+Equipe:Mateus/Lohan
+
+Material instalado:   
+01-ONT HW-8311
+82M-drop
+02-APC
+03-fixa fio
+
+Informações da instalação: 
+RAMAL:03
+RAMAL:08
+CTO:07
+PORTA:04
+Etiqueta:0233089
+
+SSID:
+IKNET-5G_LEVI
+IKNET-2.4G_LEVI
+
+SENHA SSID:
+Levi2026@

@@ -1,0 +1,27 @@
+Atendidos: cliente 
+
+Diagnóstico: Instalação com ONT 
+ 
+Procedimento: Chegando no local, fomos recebidos pelo cliente, já havia DROP passado.
+
+INFORMAÇÕES PERTINENTES:
+ Nenhuma
+
+Equipe:Mateus/Lohan
+
+Material instalado:   
+01-ONT HW-8295
+02-APC
+
+Informações da instalação: 
+
+
+Rede:
+IKNET-2.4G_SR ACAIZEIRO
+IKNET-5G_SR ACAIZEIRO
+
+Senha da 2.4G:
+Sracai2026@
+
+Senha da 5G:
+Sracai2026#

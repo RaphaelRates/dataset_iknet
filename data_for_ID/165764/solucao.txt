@@ -1,0 +1,17 @@
+FORAM ATENDIDOS POR: lana (mãe da cliente)
+RAMAL: 03
+CTO: 03
+ETIQUETA:0233024
+BAIRRO: sitio beijinho 
+OBSERVAÇÕES: chegamos na cliente e passamos o drop de 73m,colocamos onde a cliente nos pediu e não tivemos dificuldade para passar o cabo,colocamos o roteador e acessamos e configuramos,conexão ok conectamos em todos os dispositivos e funcionou perfeitamente,cliente satisfeita 
+ONU THINK(8188)
+C20 3 antenas (sem patrimônio)
+Tentei lançar mais não aparece para mim,aparece apenas C20 com patrimônio,irei falar com Germano e verificar 
+
+Materiais 
+05 fixa fio
+73m de cabo drop 
+
+Gabriel e Lohan
+
+(Senha em anexos)

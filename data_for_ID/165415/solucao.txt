@@ -1,0 +1,30 @@
+Atendidos: 
+
+Diagnóstico: Instalação com ONT 
+ 
+Procedimento: Chegando no local, fomos recebidos pelo responsável da obra, puxamos da CTO até a residencia da cliente.
+
+INFORMAÇÕES PERTINENTES:
+Um dos telefones, não estava conseguindo se conectar, tentamos resetar a ONT e reconfigurar porém não funcionou, tivemos que resetar novamente e deixar sem o IPV6, logo após deixar somente no ipv4 o smartphone fone conseguiu se conectar e permanecer na rede.
+ 
+
+Equipe:Mateus/Lohan
+
+Material instalado:   
+01-ONT HW-8297
+130M-drop
+03-APC
+05-fixa fio
+
+Informações da instalação: 
+RAMAL:09
+CTO:06
+PORTA:08
+ETIQUETA:0233080
+
+SSID:
+IKNET-5G_ VALDERI
+IKNET-2.4G_VALDERI
+
+SENHA SSID:
+Valderi2026@

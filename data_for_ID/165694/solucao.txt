@@ -1,0 +1,30 @@
+Atendidos: CLIENTE 
+
+Diagnóstico: Instalação com RITEADOR E THINK
+ 
+Procedimento: Chegando no local, fomos recebidos pela cliente, decidumos puxar da CTO até a residencia do cliente.
+
+INFORMAÇÕES PERTINENTES:
+ Nenhuma
+
+Equipe:Mateus/Lohan
+
+Material instalado:   
+01-C20-4317
+01-Onu think-8202
+220M-drop
+02-APC
+05-fixa fio
+
+Informações da instalação: 
+
+CTO:05-pp5
+Porta:02
+Etiqueta:0233069
+
+SSID:
+IKNET-2.4G_VELENTINA
+IKNET-5G_VALENTINA
+
+SENHA SSID:
+03032020

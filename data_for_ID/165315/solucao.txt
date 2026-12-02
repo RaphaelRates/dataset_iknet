@@ -1,0 +1,29 @@
+Atendidos: cliente 
+
+Diagnóstico: Instalação com ONT 
+ 
+Procedimento: Chegando no local, fomos recebidos pelo responsável da obra, puxamos da CTO até a residencia da cliente.
+
+INFORMAÇÕES PERTINENTES:
+Nenhuma 
+
+Equipe:Mateus/Lohan
+
+Material instalado:   
+01-ONT HW-8293
+120M-drop
+02-APC
+06-fixa fio
+
+Informações da instalação: 
+ramal:10
+CTO:05
+Porta:03
+Etiqueta:0233023
+
+SSID:
+IKNET-5G_ BETIM
+IKNET-2.4G_BETIM
+
+SENHA SSID:
+Betim2026@:

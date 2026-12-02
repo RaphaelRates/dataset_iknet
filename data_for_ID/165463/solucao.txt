@@ -1,0 +1,29 @@
+Atendidos: mãe do cliente 
+
+Diagnóstico: Instalação com ONT 
+ 
+Procedimento: Chegando no local, fomos recebidos pelo cliente, decidumos puxar da CTO até a residencia do cliente.
+
+INFORMAÇÕES PERTINENTES:
+ Nenhuma
+
+Equipe:Mateus/Lohan
+
+Material instalado:   
+01-ONT HW-8301
+151M-drop
+02-APC
+04-fixa fio
+
+Informações da instalação: 
+RAMAL-07
+CTO-2
+Porta-08
+Etiqueta:0233088
+
+SSID:
+IKNET-5G_JOSE
+IKNET-2.4G_JOSE
+
+SENHA SSID:
+Jose2026@

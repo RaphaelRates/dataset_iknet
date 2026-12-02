@@ -1,0 +1,27 @@
+Atendidos: EMANUEL(responsável pela obra)
+
+Diagnóstico: Instalação com ONT
+ 
+Procedimento: Chegando no local, fomos recebidos pelo CLIENTE  puxamos da CTO até a residencia da cliente.
+
+INFORMAÇÕES PERTINENTES: deixamos uma sobra pois o responsável da obra falou que a tubulação de rede vai ser subterrânea, e também até o momento a residência não tem telhado, porém o responsável da obra afirmou que será coberto hoje.
+
+Equipe:Mateus/LOHAN
+
+Material instalado:   
+01-ONT HW-8316
+03-APC
+6-FIXA FIO
+150M-drop
+
+Informações da instalação: 
+RAMAL:01
+CTO:05
+PORTA:01
+
+SSID:
+IKNET-2.4G_ALICE
+IKNET-5G_ALICE
+
+SENHA SSID:
+Alice2026@

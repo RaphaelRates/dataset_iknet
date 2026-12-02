@@ -1,0 +1,29 @@
+Atendidos: cliente, porém quem supervisionou foi a mãe da cliente 
+
+Diagnóstico: Instalação com ONT 
+ 
+Procedimento: Chegando no local, fomos recebidos pelo cliente, decidumos puxar da CTO até a residencia do cliente.
+
+INFORMAÇÕES PERTINENTES:
+ Nenhuma
+
+Equipe:Mateus/Lohan
+
+Material instalado:   
+01-ONT HW-8302
+152M-drop
+02-APC
+10-fixa fio
+
+Informações da instalação: 
+RAMAL-03
+CTO-5
+Porta-08
+Etiqueta: 0233070
+
+SSID:
+IKNET-5G_SUELENE
+IKNET-2.4G_SUELENE
+
+SENHA SSID:
+Maria2026@

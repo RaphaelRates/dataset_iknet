@@ -1,0 +1,28 @@
+Atendidos: 
+
+Diagnóstico: Instalação com ONT
+ 
+Procedimento: Chegando no local, fomos recebidos pela mãe de Yan, decidimos recuar um Drop que não estava em uso até a residencia do cliente.
+
+INFORMAÇÕES PERTINENTES:
+ Nenhuma
+
+Equipe:Mateus/Lohan
+
+Material instalado:   
+01-ONT HW-6744
+04-APC
+03-fixa fio
+
+Informações da instalação: 
+RAMAL:04
+CTO:04
+PORTA:04
+ETIQUETA:091928
+
+SSID:
+IKNET-5G_GABRIELY
+IKNET-2.4G_GABRIELY
+
+SENHA SSID:
+Gabriely2026@

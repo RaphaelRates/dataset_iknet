@@ -1,0 +1,5 @@
+Realizado instalação nos apps 1402 e 1403 do BLUE TOWER.
+O ap 03 ficou conectado na CTO 13 ramal 1 porta 2 e o ap02 ficou conectado na CTO 13 ramal 1 porta 3. 
+Foi usado 93 m de drop 4 conectores APC duas ONU Nokia (9298, 9299).
+
+Romão/Danilo 

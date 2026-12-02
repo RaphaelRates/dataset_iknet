@@ -1,0 +1,17 @@
+FORAM ATENDIDOS POR:
+Cícera Maria 
+
+RAMAL:
+03
+CTO:
+04
+ETIQUETA:
+0112419
+BAIRRO:
+Caldas
+
+OBSERVAÇÕES:
+Chegamos no local e estava LOS, utilizamos a lanterna para ver se chegava luz até a CTO, no meio do percurso havia uma emenda profissional e a gente baixou antes de ir para a CTO a luz estava chegando e passando após o adaptador, fomos na CTO, mas não chegava luz após fazer algumas averiguações rápidas e ver que não encontramos o ponto de rompimento a gente passou outro drop até a emenda profissional e verificamos o sinal e estava chegando -20 dbm na emenda e na residência após realizar a troca do conector o sinal chega -20 dbm, cliente online novamente.
+
+Equipe:
+Matias e Artur 

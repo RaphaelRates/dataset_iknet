@@ -1,0 +1,19 @@
+FORAM ATENDIDOS POR: Fernando (marido da cliente)
+RAMAL:
+CTO:
+ETIQUETA:
+BAIRRO:
+OBSERVAÇÕES: chegamos na cliente e percebemos que já tinha um cabo utp passado na casa do cliente,então conectamos,colocamos o roteador e resetamos e acessamos,configuramos por completo ligamos para yan e ele verificou e viu que estava tudo certo,conectamos no dispositivo em que nos atendeu,e ele se conectou normalmente,conexão ficou ok
+ Fonte 48v P.(8172)
+C20 P.(8631)
+
+Material usado 
+05 fixa fio
+
+Wi-Fi /senha
+IKNET-2G_ HELOISA 
+12345678
+IKNET-5G_HELOISA
+12345678
+
+Gabriel e Lohan 

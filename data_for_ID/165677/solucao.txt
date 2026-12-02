@@ -1,0 +1,27 @@
+Atendidos: cliente 
+
+Diagnóstico: Instalação com ONT 
+ 
+Procedimento: Chegando no local, fomos recebidos pelo cliente, já havia DROP passado.
+
+INFORMAÇÕES PERTINENTES:
+ Nenhuma
+
+Equipe:Mateus/Lohan
+
+Material instalado:   
+01-ONT HW-8289
+02-APC
+
+Informações da instalação: 
+R-10
+Cto-06
+Porta-02
+Etiqueta:02330083
+
+SSID:
+IKNET-5G_PLOY
+IKNET-2.4G_PLOY
+
+SENHA SSID:
+210507Davi!?

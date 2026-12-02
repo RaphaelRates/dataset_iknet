@@ -1,0 +1,29 @@
+Atendidos: 
+
+Diagnóstico: Instalação com ONT 
+ 
+Procedimento: Chegando no local, fomos recebidos pelo responsável da obra, puxamos da CTO até a residencia da cliente.
+
+INFORMAÇÕES PERTINENTES:
+O cliente não estava no local, porém mandou um funcionário abrir a porta e autorizou a gente fazer o serviço sem sua presença 
+
+Equipe:Mateus/Lohan
+
+Material instalado:   
+01-ONT HW-8296
+76M-drop
+02-APC
+12-fixa fio
+
+Informações da instalação: 
+RAMAL:09
+CTO:06
+PORTA:04
+ETIQUETA:0233090
+
+SSID:
+IKNET-5G_ FIP
+IKNET-2.4G_FIP
+
+SENHA SSID:
+Fip2026@

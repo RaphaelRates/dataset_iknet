@@ -1,0 +1,22 @@
+Atendidos: cliente
+ 
+Diagnóstico: Instalação com Roteador 
+
+Procedimento: Chegamos no local, puxamos do PS até a resistência.
+
+Equipe: mateus/
+Lohan 
+
+Material:
+03-RJ45 
+01-C20(já era do cliente)
+01-fonte48v(já era do cliente)
+95M- DE CABO UTP
+08-fixa fio 
+
+Nome da rede:
+MOA282CI_5G
+m991810ci
+
+SENHA:
+m991810ci

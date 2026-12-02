@@ -1,0 +1,29 @@
+Atendidos: 
+
+Diagnóstico: Instalação com ONT 
+ 
+Procedimento: Chegando no local, fomos recebidos pelo cliente, decidumos puxar da CTO até a residencia do cliente.
+
+INFORMAÇÕES PERTINENTES:
+ Nenhuma
+
+Equipe:Mateus/Lohan
+
+Material instalado:   
+01-ONT HW-7012(já era do cliente) 
+53M-drop
+02-APC
+04-fixa fio
+
+Informações da instalação: 
+RAMAL:03
+CTO:07
+PORTA:07
+ETIQUETA:0233081
+
+SSID:
+ANA PAULA_5G
+ANA PAULA
+
+SENHA SSID:
+03101987

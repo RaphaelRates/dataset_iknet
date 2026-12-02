@@ -1,0 +1,29 @@
+Atendidos: Dionízio (irmão do cliente)
+
+Diagnóstico: Instalação com ONT 
+ 
+Procedimento: Chegando no local, fomos recebidos pelo cliente, decidumos puxar da CTO até a residencia do cliente.
+
+INFORMAÇÕES PERTINENTES:
+ Nenhuma
+
+Equipe:Mateus/Lohan
+
+Material instalado:   
+01-ONT HW-8309
+190M-drop
+02-APC
+04-fixa fio
+
+Informações da instalação: 
+Ramal:01
+CTO:01
+Porta:15
+Etiqueta:0233082
+
+SSID:
+IKNET-2.4G_O DE CASA BARBALHA
+IKNET-5G_O DE CASA BARBALHA
+
+SENHA SSID:
+@Odecasa3636
